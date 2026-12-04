@@ -54,7 +54,7 @@ export function PrivateViewingSection() {
                 <div className="text-[11px] uppercase tracking-[0.18em] text-white/55">
                   Private Concierge Desk
                 </div>
-                <div className="font-medium text-white">+91 20 6789 4400 · concierge@krisalariverside.com</div>
+                <div className="font-medium text-white">+91 20 6789 4400 · concierge@krisalariverside.in</div>
               </div>
             </div>
           </div>

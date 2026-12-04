@@ -3,4 +3,4 @@ Allow: /
 Disallow: /api/
 Disallow: /admin/
 
-Sitemap: https://krisalariversidewakad.com/sitemap.xml
+Sitemap: https://krisalariverside.in/sitemap.xml

@@ -1,0 +1,7 @@
+# Enforce canonical apex domain krisalariverside.in
+https://www.krisalariverside.in/* https://krisalariverside.in/:splat 301!
+http://krisalariverside.in/* https://krisalariverside.in/:splat 301!
+http://www.krisalariverside.in/* https://krisalariverside.in/:splat 301!
+
+# SPA fallback
+/* /index.html 200
