@@ -10,6 +10,66 @@ export interface EcosystemPillar {
   corridors: string[];
 }
 
+export interface KrisalaPortfolioProject {
+  name: string;
+  microMarket: 'Wakad' | 'Tathawade' | 'Punawale';
+  configurations: string;
+  status: 'Flagship Riverfront' | 'Completed / Delivered' | 'Ongoing / Active';
+  highlight: string;
+}
+
+export const KRISALA_WAKAD_PORTFOLIO: KrisalaPortfolioProject[] = [
+  {
+    name: 'Krisala Riverside',
+    microMarket: 'Wakad',
+    configurations: '3 BHK, 3.5 BHK & 4 BHK Sky Villas',
+    status: 'Flagship Riverfront',
+    highlight: '4.5-acre Mula Riverfront enclave with 270° views, 40+ amenities & private lift foyers.',
+  },
+  {
+    name: '41 Presidency Towers',
+    microMarket: 'Wakad',
+    configurations: 'Serviced Studio Suites & Commercial',
+    status: 'Completed / Delivered',
+    highlight: 'Landmark Wakad Chowk Road hybrid development catering to IT executives & rental investors.',
+  },
+  {
+    name: 'Krisala 41 Luxovert',
+    microMarket: 'Tathawade',
+    configurations: '2, 3 & 4 BHK Luxury Residences',
+    status: 'Ongoing / Active',
+    highlight: 'Upscale sustainable residences along the Wakad–Tathawade growth corridor.',
+  },
+  {
+    name: 'Krisala Aventis',
+    microMarket: 'Tathawade',
+    configurations: '2, 2.5 & 3 BHK Smart Homes',
+    status: 'Ongoing / Active',
+    highlight: 'Wellness-themed tall towers near the Wakad–Hinjewadi bridge with Aluform precision.',
+  },
+  {
+    name: 'Krisala 41 Cosmo',
+    microMarket: 'Tathawade',
+    configurations: '2 BHK Neo-Cosmopolitan Homes',
+    status: 'Completed / Delivered',
+    highlight: 'Zero-wastage urban layouts minutes from Hinjewadi IT Park & Mumbai–Pune Expressway.',
+  },
+  {
+    name: 'Krisala 41 Elite',
+    microMarket: 'Tathawade',
+    configurations: '2 & 3 BHK Residences',
+    status: 'Completed / Delivered',
+    highlight: 'Established residential community close to top Pune West hospitals & schools.',
+  },
+  {
+    name: 'Krisala 41 Zillenia',
+    microMarket: 'Punawale',
+    configurations: '2 & 3 BHK Contemporary Homes',
+    status: 'Ongoing / Active',
+    highlight: 'Serene Punawale residential address with quick access to Wakad & Hinjewadi.',
+  },
+];
+
 export interface FaqItem {
   question: string;
   answer: string;

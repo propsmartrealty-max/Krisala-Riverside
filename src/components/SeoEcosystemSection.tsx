@@ -1,6 +1,11 @@
 import { useState } from 'react';
-import { Building2, TrendingUp, Award, ArrowUpRight } from 'lucide-react';
-import { ECOSYSTEM_PILLARS, type EcosystemPillar } from '../data/seoEcosystem';
+import { Building2, TrendingUp, Award, ArrowUpRight, MapPin } from 'lucide-react';
+import {
+  ECOSYSTEM_PILLARS,
+  KRISALA_WAKAD_PORTFOLIO,
+  type EcosystemPillar,
+  type KrisalaPortfolioProject,
+} from '../data/seoEcosystem';
 import { useSeoHead } from '../seo/useSeoHead';
 
 interface SeoEcosystemSectionProps {
@@ -13,9 +18,22 @@ const ICONS: Record<EcosystemPillar['id'], typeof Building2> = {
   'krisala-legacy': Award,
 };
 
+const PORTFOLIO_FILTERS: Array<'All' | KrisalaPortfolioProject['microMarket']> = [
+  'All',
+  'Wakad',
+  'Tathawade',
+  'Punawale',
+];
+
 export function SeoEcosystemSection({ onOpenInquiry }: SeoEcosystemSectionProps) {
   const [activeId, setActiveId] = useState<EcosystemPillar['id']>('wakad-micro');
+  const [marketFilter, setMarketFilter] = useState<'All' | KrisalaPortfolioProject['microMarket']>('All');
   const current = ECOSYSTEM_PILLARS.find((p) => p.id === activeId) ?? ECOSYSTEM_PILLARS[0];
+
+  const filteredPortfolio =
+    marketFilter === 'All'
+      ? KRISALA_WAKAD_PORTFOLIO
+      : KRISALA_WAKAD_PORTFOLIO.filter((item) => item.microMarket === marketFilter);
 
   useSeoHead({
     title: current.seoTitle,
@@ -142,6 +160,100 @@ export function SeoEcosystemSection({ onOpenInquiry }: SeoEcosystemSectionProps)
             </div>
           </div>
         </article>
+
+        {/* Krisala Developers Wakad & Pune West Portfolio Grid */}
+        <div className="mt-14 pt-12 border-t border-[#E2DDD3]">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-8">
+            <div>
+              <span className="text-[11px] uppercase tracking-[0.24em] text-[#C5A059] font-semibold">
+                Krisala Developers Footprint
+              </span>
+              <h3 className="font-serif text-2xl sm:text-3xl text-[#0E1619] mt-1">
+                Wakad, Tathawade &amp; Punawale Residential Ecosystem
+              </h3>
+            </div>
+
+            <div className="flex flex-wrap gap-2">
+              {PORTFOLIO_FILTERS.map((market) => (
+                <button
+                  key={market}
+                  type="button"
+                  onClick={() => setMarketFilter(market)}
+                  className={`px-4 py-1.5 rounded-full text-xs font-medium border transition-all cursor-pointer ${
+                    marketFilter === market
+                      ? 'bg-[#0E1619] text-white border-[#0E1619]'
+                      : 'bg-[#F7F5F0] text-[#5D6B68] border-[#E2DDD3] hover:border-[#C5A059]'
+                  }`}
+                >
+                  {market === 'All' ? 'All Corridors' : market}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {filteredPortfolio.map((proj) => {
+              const isFlagship = proj.status === 'Flagship Riverfront';
+              return (
+                <div
+                  key={proj.name}
+                  className={`p-6 rounded-2xl border flex flex-col justify-between gap-4 transition-colors ${
+                    isFlagship
+                      ? 'bg-[#0E1619] text-white border-[#C5A059]'
+                      : 'bg-[#F7F5F0] text-[#0E1619] border-[#E2DDD3] hover:border-[#C5A059]'
+                  }`}
+                >
+                  <div className="space-y-2">
+                    <div className="flex items-center justify-between gap-2">
+                      <span
+                        className={`inline-flex items-center gap-1 text-[10px] uppercase tracking-[0.18em] font-semibold ${
+                          isFlagship ? 'text-[#DEC185]' : 'text-[#C5A059]'
+                        }`}
+                      >
+                        <MapPin className="w-3 h-3" />
+                        {proj.microMarket}, Pune
+                      </span>
+                      <span
+                        className={`text-[10px] px-2.5 py-0.5 rounded-full border ${
+                          isFlagship
+                            ? 'border-[#C5A059]/60 text-[#DEC185]'
+                            : 'border-[#E2DDD3] bg-white text-[#5D6B68]'
+                        }`}
+                      >
+                        {proj.status}
+                      </span>
+                    </div>
+                    <h4 className="font-serif text-2xl">{proj.name}</h4>
+                    <p
+                      className={`text-xs font-medium ${
+                        isFlagship ? 'text-white/85' : 'text-[#0E1619]/80'
+                      }`}
+                    >
+                      {proj.configurations}
+                    </p>
+                    <p
+                      className={`text-xs leading-relaxed font-light ${
+                        isFlagship ? 'text-white/70' : 'text-[#5D6B68]'
+                      }`}
+                    >
+                      {proj.highlight}
+                    </p>
+                  </div>
+
+                  {isFlagship && (
+                    <a
+                      href="#residences"
+                      className="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.16em] text-[#DEC185] hover:text-white font-semibold pt-2 border-t border-white/10"
+                    >
+                      Explore 3 &amp; 4 BHK Floor Plans
+                      <ArrowUpRight className="w-3.5 h-3.5" />
+                    </a>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        </div>
       </div>
     </section>
   );
