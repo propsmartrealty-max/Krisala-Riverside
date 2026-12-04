@@ -1,0 +1,148 @@
+import { useState } from 'react';
+import { Building2, TrendingUp, Award, ArrowUpRight } from 'lucide-react';
+import { ECOSYSTEM_PILLARS, type EcosystemPillar } from '../data/seoEcosystem';
+import { useSeoHead } from '../seo/useSeoHead';
+
+interface SeoEcosystemSectionProps {
+  onOpenInquiry: (context: string) => void;
+}
+
+const ICONS: Record<EcosystemPillar['id'], typeof Building2> = {
+  'wakad-micro': Building2,
+  'pune-west': TrendingUp,
+  'krisala-legacy': Award,
+};
+
+export function SeoEcosystemSection({ onOpenInquiry }: SeoEcosystemSectionProps) {
+  const [activeId, setActiveId] = useState<EcosystemPillar['id']>('wakad-micro');
+  const current = ECOSYSTEM_PILLARS.find((p) => p.id === activeId) ?? ECOSYSTEM_PILLARS[0];
+
+  useSeoHead({
+    title: current.seoTitle,
+    description: current.seoDescription,
+  });
+
+  return (
+    <section
+      id="pune-ecosystem"
+      aria-labelledby="pune-ecosystem-heading"
+      className="py-24 lg:py-28 bg-white text-[#0E1619] border-t border-[#E2DDD3]"
+    >
+      <div className="max-w-7xl mx-auto px-6 lg:px-10">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12">
+          <div className="max-w-2xl space-y-4">
+            <div className="flex items-center gap-3">
+              <span className="h-px w-8 bg-[#C5A059]" />
+              <span className="text-[11px] uppercase tracking-[0.26em] text-[#5D6B68] font-semibold">
+                Pune Real Estate Intelligence
+              </span>
+            </div>
+            <h2
+              id="pune-ecosystem-heading"
+              className="font-serif text-3xl sm:text-5xl leading-[1.1]"
+            >
+              The Wakad, Pune West &amp; Krisala Developers Ecosystem.
+            </h2>
+          </div>
+
+          <div className="inline-flex flex-wrap gap-2 p-1.5 rounded-full bg-[#F7F5F0] border border-[#E2DDD3]">
+            {ECOSYSTEM_PILLARS.map((pillar) => {
+              const Icon = ICONS[pillar.id];
+              const isSelected = pillar.id === activeId;
+              return (
+                <button
+                  key={pillar.id}
+                  onClick={() => setActiveId(pillar.id)}
+                  className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-xs font-semibold uppercase tracking-[0.12em] transition-all cursor-pointer ${
+                    isSelected
+                      ? 'bg-[#0E1619] text-white shadow-sm'
+                      : 'text-[#5D6B68] hover:text-[#0E1619]'
+                  }`}
+                >
+                  <Icon className="w-3.5 h-3.5 text-[#C5A059]" />
+                  <span>
+                    {pillar.id === 'wakad-micro'
+                      ? 'Wakad Riverfront'
+                      : pillar.id === 'pune-west'
+                        ? 'Pune West Corridor'
+                        : 'Krisala Developers'}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* Active Ecosystem Article */}
+        <article className="grid lg:grid-cols-12 gap-8 lg:gap-12 p-6 sm:p-10 rounded-3xl bg-[#F7F5F0] border border-[#E2DDD3]">
+          <div className="lg:col-span-7 space-y-6">
+            <div>
+              <span className="text-[11px] uppercase tracking-[0.22em] text-[#C5A059] font-semibold">
+                {current.eyebrow}
+              </span>
+              <h3 className="font-serif text-2xl sm:text-4xl text-[#0E1619] mt-1.5">
+                {current.title}
+              </h3>
+              <p className="text-sm sm:text-base text-[#3D494C] font-light leading-relaxed mt-4">
+                {current.summary}
+              </p>
+            </div>
+
+            <div className="grid sm:grid-cols-2 gap-5 pt-2">
+              {current.highlights.map((item) => (
+                <div
+                  key={item.heading}
+                  className="p-5 rounded-2xl bg-white border border-[#E2DDD3]"
+                >
+                  <h4 className="font-serif text-xl text-[#0E1619] mb-2">{item.heading}</h4>
+                  <p className="text-xs sm:text-sm text-[#5D6B68] leading-relaxed font-light">
+                    {item.body}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="lg:col-span-5 flex flex-col justify-between gap-6">
+            <div className="grid grid-cols-1 gap-3">
+              {current.metrics.map((metric) => (
+                <div
+                  key={metric.label}
+                  className="flex items-center justify-between px-5 py-4 rounded-2xl bg-[#0E1619] text-white"
+                >
+                  <span className="text-xs uppercase tracking-[0.14em] text-white/70">
+                    {metric.label}
+                  </span>
+                  <span className="font-serif text-2xl text-[#DEC185]">{metric.value}</span>
+                </div>
+              ))}
+            </div>
+
+            <div className="p-5 rounded-2xl bg-white border border-[#E2DDD3] space-y-3">
+              <div className="text-[10px] uppercase tracking-[0.2em] text-[#5D6B68] font-semibold">
+                Key Search &amp; Investment Corridors
+              </div>
+              <div className="flex flex-wrap gap-2">
+                {current.corridors.map((tag) => (
+                  <span
+                    key={tag}
+                    className="px-3 py-1.5 rounded-full bg-[#F7F5F0] border border-[#E2DDD3] text-xs text-[#0E1619]"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+              <button
+                onClick={() => onOpenInquiry(`Market Dossier — ${current.title}`)}
+                className="mt-2 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#0E1619] hover:text-[#C5A059] transition-colors cursor-pointer"
+              >
+                Request Pune West Investment Dossier
+                <ArrowUpRight className="w-3.5 h-3.5 text-[#C5A059]" />
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  );
+}
