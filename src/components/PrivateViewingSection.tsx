@@ -1,16 +1,40 @@
 import { useState, type FormEvent } from 'react';
-import { Calendar, CheckCircle2, PhoneCall } from 'lucide-react';
+import { Calendar, CheckCircle2, PhoneCall, ExternalLink, QrCode } from 'lucide-react';
+import { submitLeadToApi, trackEvent } from '../utils/analytics';
 
 export function PrivateViewingSection() {
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
   const [unitType, setUnitType] = useState('4 BHK Sky Villa');
   const [visitDate, setVisitDate] = useState('');
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState('');
+  const [referenceId, setReferenceId] = useState('');
   const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = (e: FormEvent) => {
+  const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
+    setSubmitting(true);
+    setError('');
+
+    const res = await submitLeadToApi({
+      name,
+      phone,
+      config: unitType,
+      visitDate,
+      context: 'Private Viewing Appointment',
+    });
+
+    setSubmitting(false);
+
+    if (!res.ok) {
+      setError(res.error || 'Unable to schedule viewing. Please try again.');
+      return;
+    }
+
+    setReferenceId(res.referenceId || '');
     setSubmitted(true);
+    trackEvent('schedule_viewing', { unitType, visitDate });
   };
 
   return (
@@ -56,7 +80,9 @@ export function PrivateViewingSection() {
                 <div className="text-[11px] uppercase tracking-[0.18em] text-white/55">
                   Private Concierge Desk
                 </div>
-                <div className="font-medium text-white">+91 20 6789 4400 · concierge@krisalariverside.in</div>
+                <div className="font-medium text-white">
+                  +91 20 6789 4400 · concierge@krisalariverside.in
+                </div>
               </div>
             </div>
           </div>
@@ -67,6 +93,11 @@ export function PrivateViewingSection() {
                 <div className="text-center py-8 space-y-4">
                   <CheckCircle2 className="w-12 h-12 text-[#C5A059] mx-auto" />
                   <h3 className="font-serif text-3xl text-white">Viewing Scheduled</h3>
+                  {referenceId && (
+                    <div className="inline-block px-3 py-1 rounded-full bg-[#0E1619] border border-white/15 text-[11px] font-mono text-[#DEC185]">
+                      Pass ID: {referenceId}
+                    </div>
+                  )}
                   <p className="text-sm text-white/75 max-w-sm mx-auto leading-relaxed">
                     Thank you, <strong className="text-white">{name}</strong>. Your private
                     appointment for the <strong className="text-[#DEC185]">{unitType}</strong>{' '}
@@ -76,6 +107,8 @@ export function PrivateViewingSection() {
                   <button
                     onClick={() => {
                       setSubmitted(false);
+                      setError('');
+                      setReferenceId('');
                       setName('');
                       setPhone('');
                     }}
@@ -153,11 +186,18 @@ export function PrivateViewingSection() {
                     </div>
                   </div>
 
+                  {error && (
+                    <p className="text-xs text-red-200 bg-red-950/60 border border-red-500/40 rounded-xl px-3.5 py-2.5">
+                      {error}
+                    </p>
+                  )}
+
                   <button
                     type="submit"
-                    className="w-full py-3.5 rounded-full bg-[#C5A059] hover:bg-[#DEC185] text-[#0E1619] text-xs font-semibold uppercase tracking-[0.18em] transition-colors cursor-pointer mt-2"
+                    disabled={submitting}
+                    className="w-full py-3.5 rounded-full bg-[#C5A059] hover:bg-[#DEC185] disabled:opacity-60 text-[#0E1619] text-xs font-semibold uppercase tracking-[0.18em] transition-colors cursor-pointer mt-2"
                   >
-                    Confirm Private Viewing
+                    {submitting ? 'Scheduling...' : 'Confirm Private Viewing'}
                   </button>
                 </form>
               )}
@@ -165,20 +205,35 @@ export function PrivateViewingSection() {
           </div>
         </div>
 
-        {/* Architectural Footer */}
-        <footer className="mt-20 pt-10 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 text-xs text-white/50">
-          <div>
-            <span className="font-serif text-lg text-white tracking-[0.12em] uppercase block">
-              Krisala Riverside · Wakad
-            </span>
-            <span className="mt-1 block">
-              MahaRERA Registration: P521000XXXXX (Indicative Showcase) · Pune West
-            </span>
+        {/* Architectural Footer + MahaRERA Verification Block */}
+        <footer className="mt-20 pt-10 border-t border-white/10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 text-xs text-white/55">
+          <div className="flex items-start gap-4">
+            <div className="p-2.5 rounded-xl bg-white/5 border border-white/15 shrink-0" title="MahaRERA Verification QR Slot">
+              <QrCode className="w-9 h-9 text-[#DEC185]" />
+            </div>
+            <div>
+              <span className="font-serif text-lg text-white tracking-[0.12em] uppercase block">
+                Krisala Riverside · Wakad
+              </span>
+              <span className="mt-1 block text-white/75">
+                MahaRERA Registration: <strong className="text-[#DEC185]">P521000XXXXX</strong> (Update with official certificate ID)
+              </span>
+              <a
+                href="https://maharerait.mahaonline.gov.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-[11px] text-[#DEC185] hover:underline mt-1"
+              >
+                Verify on maharerait.mahaonline.gov.in
+                <ExternalLink className="w-3 h-3" />
+              </a>
+            </div>
           </div>
-          <p className="max-w-md text-[11px] leading-relaxed">
-            Disclaimer: Architectural renders, dimensions, and specifications are artistic
-            representations for preview purposes. Final offerings are governed by the registered
-            agreement for sale.
+
+          <p className="max-w-lg text-[11px] leading-relaxed">
+            Disclaimer: Architectural renders, 2D floor plan schematics, dimensions, and specifications
+            are artistic representations for preview purposes. Final offerings are governed by the
+            registered agreement for sale.
           </p>
         </footer>
       </div>

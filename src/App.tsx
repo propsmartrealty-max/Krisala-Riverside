@@ -9,6 +9,7 @@ import { SeoEcosystemSection } from './components/SeoEcosystemSection';
 import { FaqSection } from './components/FaqSection';
 import { PrivateViewingSection } from './components/PrivateViewingSection';
 import { InquiryModal } from './components/InquiryModal';
+import { FloatingConcierge } from './components/FloatingConcierge';
 
 export function App() {
   const [modalOpen, setModalOpen] = useState(false);
@@ -37,6 +38,7 @@ export function App() {
         context={modalContext}
         onClose={() => setModalOpen(false)}
       />
+      <FloatingConcierge />
     </div>
   );
 }

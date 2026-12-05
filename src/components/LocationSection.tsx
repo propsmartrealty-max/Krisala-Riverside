@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { MapPin, Clock, Navigation } from 'lucide-react';
+import { MapPin, Clock, Navigation, ExternalLink } from 'lucide-react';
 import { CONNECTIVITY_ITEMS, type ConnectivityItem } from '../data/projectData';
 
 const CATEGORIES: Array<'All' | ConnectivityItem['category']> = [
@@ -54,6 +54,25 @@ export function LocationSection() {
               <p className="text-xs text-[#5D6B68]">
                 Private valet parking &amp; chauffeur-driven site tour available daily (10 AM – 7 PM).
               </p>
+              <div className="pt-2 flex flex-wrap gap-3">
+                <a
+                  href="https://maps.google.com/?q=18.5987,73.7688"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#0E1619] text-white text-xs font-medium hover:bg-[#152125] transition-colors"
+                >
+                  Open in Google Maps
+                  <ExternalLink className="w-3.5 h-3.5 text-[#DEC185]" />
+                </a>
+                <a
+                  href="https://www.google.com/maps/dir/?api=1&origin=Hinjewadi+Phase+1+Pune&destination=18.5987,73.7688"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#F7F5F0] border border-[#E2DDD3] text-[#0E1619] text-xs font-medium hover:border-[#C5A059] transition-colors"
+                >
+                  Route from Hinjewadi
+                </a>
+              </div>
             </div>
           </div>
 

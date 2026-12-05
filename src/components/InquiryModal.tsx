@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react';
-import { X, CheckCircle2, ShieldCheck } from 'lucide-react';
+import { X, CheckCircle2, ShieldCheck, Printer } from 'lucide-react';
+import { submitLeadToApi, trackEvent } from '../utils/analytics';
 
 interface InquiryModalProps {
   isOpen: boolean;
@@ -12,17 +13,42 @@ export function InquiryModal({ isOpen, context, onClose }: InquiryModalProps) {
   const [phone, setPhone] = useState('');
   const [email, setEmail] = useState('');
   const [config, setConfig] = useState('3 BHK Luxury');
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState('');
+  const [referenceId, setReferenceId] = useState('');
   const [submitted, setSubmitted] = useState(false);
 
   if (!isOpen) return null;
 
-  const handleSubmit = (e: FormEvent) => {
+  const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
+    setSubmitting(true);
+    setError('');
+
+    const res = await submitLeadToApi({
+      name,
+      phone,
+      email,
+      config,
+      context,
+    });
+
+    setSubmitting(false);
+
+    if (!res.ok) {
+      setError(res.error || 'Unable to submit. Please try again.');
+      return;
+    }
+
+    setReferenceId(res.referenceId || '');
     setSubmitted(true);
+    trackEvent('lead_submit', { form: 'inquiry_modal', config, context });
   };
 
   const handleResetAndClose = () => {
     setSubmitted(false);
+    setError('');
+    setReferenceId('');
     setName('');
     setPhone('');
     setEmail('');
@@ -51,18 +77,33 @@ export function InquiryModal({ isOpen, context, onClose }: InquiryModalProps) {
               <h3 className="font-serif text-3xl text-[#0E1619]">
                 Thank You, {name || 'Guest'}
               </h3>
+              {referenceId && (
+                <div className="inline-block px-3 py-1 rounded-full bg-white border border-[#E2DDD3] text-[11px] font-mono text-[#5D6B68]">
+                  Ref: {referenceId}
+                </div>
+              )}
               <p className="text-sm text-[#5D6B68] leading-relaxed max-w-sm mx-auto">
                 Our Private Client Relations team has received your request for{' '}
                 <strong className="text-[#0E1619]">{context}</strong> ({config}). The
                 digital brochure and floor plans have been queued for{' '}
                 <span className="text-[#0E1619] font-medium">{email || phone}</span>.
               </p>
-              <button
-                onClick={handleResetAndClose}
-                className="mt-4 px-7 py-3 rounded-full bg-[#0E1619] text-white text-xs uppercase tracking-[0.18em] font-semibold hover:bg-[#152125] transition-colors cursor-pointer"
-              >
-                Return to Website
-              </button>
+              <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+                <button
+                  type="button"
+                  onClick={() => window.print()}
+                  className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white border border-[#E2DDD3] text-[#0E1619] text-xs uppercase tracking-[0.16em] font-semibold hover:border-[#C5A059] transition-colors cursor-pointer"
+                >
+                  <Printer className="w-3.5 h-3.5 text-[#C5A059]" />
+                  Save Fact Sheet
+                </button>
+                <button
+                  onClick={handleResetAndClose}
+                  className="px-7 py-3 rounded-full bg-[#0E1619] text-white text-xs uppercase tracking-[0.18em] font-semibold hover:bg-[#152125] transition-colors cursor-pointer"
+                >
+                  Return to Website
+                </button>
+              </div>
             </div>
           ) : (
             <>
@@ -142,11 +183,18 @@ export function InquiryModal({ isOpen, context, onClose }: InquiryModalProps) {
                   </div>
                 </div>
 
+                {error && (
+                  <p className="text-xs text-red-700 bg-red-50 border border-red-200 rounded-xl px-3.5 py-2.5">
+                    {error}
+                  </p>
+                )}
+
                 <button
                   type="submit"
-                  className="w-full py-3.5 rounded-full bg-[#C5A059] hover:bg-[#DEC185] text-[#0E1619] text-xs font-semibold uppercase tracking-[0.18em] transition-colors cursor-pointer mt-2"
+                  disabled={submitting}
+                  className="w-full py-3.5 rounded-full bg-[#C5A059] hover:bg-[#DEC185] disabled:opacity-60 text-[#0E1619] text-xs font-semibold uppercase tracking-[0.18em] transition-colors cursor-pointer mt-2"
                 >
-                  Confirm &amp; Request Details
+                  {submitting ? 'Submitting Request...' : 'Confirm & Request Details'}
                 </button>
 
                 <div className="flex items-center justify-center gap-1.5 text-[11px] text-[#5D6B68] pt-1">

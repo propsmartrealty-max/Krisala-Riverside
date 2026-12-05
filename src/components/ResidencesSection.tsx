@@ -1,6 +1,7 @@
 import { useState } from 'react';
-import { ArrowUpRight, Check, Maximize2, Compass, Sparkles } from 'lucide-react';
+import { ArrowUpRight, Check, Maximize2, Compass, Sparkles, Image as ImageIcon, Layers } from 'lucide-react';
 import { RESIDENCE_PLANS } from '../data/projectData';
+import { FloorPlanBlueprint } from './FloorPlanBlueprint';
 
 interface ResidencesSectionProps {
   onOpenInquiry: (context: string) => void;
@@ -8,6 +9,7 @@ interface ResidencesSectionProps {
 
 export function ResidencesSection({ onOpenInquiry }: ResidencesSectionProps) {
   const [activeId, setActiveId] = useState(RESIDENCE_PLANS[0].id);
+  const [viewMode, setViewMode] = useState<'photo' | 'blueprint'>('photo');
   const activePlan = RESIDENCE_PLANS.find((p) => p.id === activeId) ?? RESIDENCE_PLANS[0];
 
   return (
@@ -52,26 +54,65 @@ export function ResidencesSection({ onOpenInquiry }: ResidencesSectionProps) {
           {/* Left Visual & Quick Specs */}
           <div className="lg:col-span-6 space-y-6">
             <div className="relative rounded-2xl overflow-hidden aspect-[16/11] bg-[#0E1619] shadow-xl">
-              <img
-                src={activePlan.image}
-                alt={`${activePlan.name} at Krisala Riverside Wakad, Pune`}
-                width={1600}
-                height={900}
-                loading="lazy"
-                decoding="async"
-                className="w-full h-full object-cover transition-all duration-500"
-              />
-              <div className="absolute top-4 left-4 px-3.5 py-1.5 rounded-full bg-[#0E1619]/85 backdrop-blur-md border border-white/15 text-[11px] uppercase tracking-[0.18em] text-[#DEC185] font-medium">
-                {activePlan.tag}
+              {viewMode === 'photo' ? (
+                <>
+                  <img
+                    src={activePlan.image}
+                    alt={`${activePlan.name} at Krisala Riverside Wakad, Pune`}
+                    width={1600}
+                    height={900}
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-full object-cover transition-all duration-500"
+                  />
+                  <div className="absolute top-4 left-4 px-3.5 py-1.5 rounded-full bg-[#0E1619]/85 backdrop-blur-md border border-white/15 text-[11px] uppercase tracking-[0.18em] text-[#DEC185] font-medium">
+                    {activePlan.tag}
+                  </div>
+                  <div className="absolute bottom-4 right-4 px-4 py-2 rounded-xl bg-white/95 backdrop-blur-md text-[#0E1619] shadow-md">
+                    <div className="text-[10px] uppercase tracking-[0.18em] text-[#5D6B68]">
+                      Indicative Pricing
+                    </div>
+                    <div className="font-serif text-xl font-semibold text-[#0E1619]">
+                      {activePlan.priceGuide}
+                    </div>
+                  </div>
+                </>
+              ) : (
+                <FloorPlanBlueprint plan={activePlan} />
+              )}
+            </div>
+
+            {/* View Switcher: Interior Photo vs 2D Blueprint */}
+            <div className="flex items-center justify-between gap-3">
+              <div className="inline-flex p-1 rounded-full bg-[#F7F5F0] border border-[#E2DDD3]">
+                <button
+                  type="button"
+                  onClick={() => setViewMode('photo')}
+                  className={`inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs font-medium transition-all cursor-pointer ${
+                    viewMode === 'photo'
+                      ? 'bg-[#0E1619] text-white'
+                      : 'text-[#5D6B68] hover:text-[#0E1619]'
+                  }`}
+                >
+                  <ImageIcon className="w-3.5 h-3.5" />
+                  Interior View
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setViewMode('blueprint')}
+                  className={`inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs font-medium transition-all cursor-pointer ${
+                    viewMode === 'blueprint'
+                      ? 'bg-[#0E1619] text-white'
+                      : 'text-[#5D6B68] hover:text-[#0E1619]'
+                  }`}
+                >
+                  <Layers className="w-3.5 h-3.5 text-[#C5A059]" />
+                  2D Floor Plan
+                </button>
               </div>
-              <div className="absolute bottom-4 right-4 px-4 py-2 rounded-xl bg-white/95 backdrop-blur-md text-[#0E1619] shadow-md">
-                <div className="text-[10px] uppercase tracking-[0.18em] text-[#5D6B68]">
-                  Indicative Pricing
-                </div>
-                <div className="font-serif text-xl font-semibold text-[#0E1619]">
-                  {activePlan.priceGuide}
-                </div>
-              </div>
+              <span className="text-[11px] text-[#5D6B68]">
+                {activePlan.facing}
+              </span>
             </div>
 
             {/* Area Breakdown Cards */}
