@@ -13,6 +13,10 @@ export function Hero({ onOpenInquiry }: HeroProps) {
         <img
           src="/images/hero-twilight.jpg"
           alt="Krisala Riverside Wakad Twin Luxury Towers at Twilight"
+          width={1600}
+          height={900}
+          fetchPriority="high"
+          decoding="async"
           className="w-full h-full object-cover animate-slow-zoom"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0E1619] via-[#0E1619]/45 to-[#0E1619]/40" />

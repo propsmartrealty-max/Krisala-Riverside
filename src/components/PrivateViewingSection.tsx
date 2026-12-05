@@ -20,6 +20,8 @@ export function PrivateViewingSection() {
         <img
           src="/images/riverfront-promenade.jpg"
           alt="Mula Riverfront Promenade at Krisala Riverside Wakad"
+          width={1600}
+          height={900}
           loading="lazy"
           decoding="async"
           className="w-full h-full object-cover"

@@ -47,6 +47,8 @@ export function ArchitecturalVision() {
               <img
                 src="/images/living-riverview.jpg"
                 alt="Krisala Riverside Wakad 4 BHK Living Room overlooking Mula riverfront deck"
+                width={1600}
+                height={900}
                 loading="lazy"
                 decoding="async"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"

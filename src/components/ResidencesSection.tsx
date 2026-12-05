@@ -55,6 +55,8 @@ export function ResidencesSection({ onOpenInquiry }: ResidencesSectionProps) {
               <img
                 src={activePlan.image}
                 alt={`${activePlan.name} at Krisala Riverside Wakad, Pune`}
+                width={1600}
+                height={900}
                 loading="lazy"
                 decoding="async"
                 className="w-full h-full object-cover transition-all duration-500"

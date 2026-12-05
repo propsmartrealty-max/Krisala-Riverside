@@ -1,0 +1,16 @@
+{
+  "name": "Krisala Riverside, Wakad",
+  "short_name": "Krisala Riverside",
+  "description": "3 & 4 BHK Ultra-Luxury Riverfront Residences in Wakad, Pune West by Krisala Developers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0E1619",
+  "theme_color": "#0E1619",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -59,6 +59,8 @@ export function AmenitiesSection() {
               <img
                 src={current.image}
                 alt={`${current.title} at Krisala Riverside Wakad`}
+                width={1600}
+                height={900}
                 loading="lazy"
                 decoding="async"
                 className="w-full h-full object-cover"
