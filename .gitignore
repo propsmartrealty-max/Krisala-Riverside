@@ -4,6 +4,7 @@ node_modules/
 # Build output
 dist/
 dist-ssr/
+*.tsbuildinfo
 
 # Local & Editor files
 .DS_Store
