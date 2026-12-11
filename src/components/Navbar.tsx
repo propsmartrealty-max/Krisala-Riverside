@@ -10,6 +10,7 @@ const NAV_LINKS = [
   { label: 'Residences', href: '#residences' },
   { label: 'Amenities', href: '#amenities' },
   { label: 'Location', href: '#location' },
+  { label: 'Launch Guide', href: '#launch-guide' },
   { label: 'Pune Ecosystem', href: '#pune-ecosystem' },
   { label: 'FAQ', href: '#faq' },
 ];

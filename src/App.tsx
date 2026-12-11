@@ -5,6 +5,7 @@ import { ArchitecturalVision } from './components/ArchitecturalVision';
 import { ResidencesSection } from './components/ResidencesSection';
 import { AmenitiesSection } from './components/AmenitiesSection';
 import { LocationSection } from './components/LocationSection';
+import { LaunchContentHub } from './components/LaunchContentHub';
 import { SeoEcosystemSection } from './components/SeoEcosystemSection';
 import { FaqSection } from './components/FaqSection';
 import { PrivateViewingSection } from './components/PrivateViewingSection';
@@ -29,6 +30,7 @@ export function App() {
         <ResidencesSection onOpenInquiry={handleOpenInquiry} />
         <AmenitiesSection />
         <LocationSection />
+        <LaunchContentHub onOpenInquiry={handleOpenInquiry} />
         <SeoEcosystemSection onOpenInquiry={handleOpenInquiry} />
         <FaqSection />
         <PrivateViewingSection />
