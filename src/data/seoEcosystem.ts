@@ -70,6 +70,57 @@ export const KRISALA_WAKAD_PORTFOLIO: KrisalaPortfolioProject[] = [
   },
 ];
 
+export interface KeywordClusterGroup {
+  category: string;
+  headline: string;
+  terms: string[];
+}
+
+export const WEST_PUNE_3_4_BHK_MATRIX: KeywordClusterGroup[] = [
+  {
+    category: '3 BHK Luxury · West Pune',
+    headline: '3 BHK Luxury Flats in Pune & West Pune Corridors',
+    terms: [
+      '3 BHK Luxury Flats in Wakad',
+      '3 BHK Riverfront Apartments Pune',
+      '3 BHK Luxury Homes West Pune',
+      '3 BHK Flats Near Hinjewadi IT Park',
+      '3 BHK + Study Residences Wakad',
+      '3 BHK Luxury Apartments Baner–Wakad Belt',
+      '3 BHK Vastu Compliant Flats Pune West',
+      '3 BHK Corner Luxury Homes Tathawade–Wakad',
+    ],
+  },
+  {
+    category: '4 BHK Luxury · Sky Villas',
+    headline: '4 BHK Sky Villas & Ultra-Luxury Homes in Pune',
+    terms: [
+      '4 BHK Sky Villas in Wakad, Pune',
+      '4 BHK Luxury Flats in West Pune',
+      '4 BHK Riverfront Residences Pune',
+      '4 BHK Ultra-Luxury Apartments Pune West',
+      '4 BHK Penthouse-Style Homes Wakad',
+      '4 BHK Luxury Homes Near Balewadi High Street',
+      '4 BHK Private-Foyer Residences Pune',
+      '4 BHK NRI Investment Homes Pune West',
+    ],
+  },
+  {
+    category: 'Pune Real Estate · Micro-Markets',
+    headline: 'Prime West Pune & PCMC Luxury Residential Hubs',
+    terms: [
+      'Wakad Luxury Real Estate',
+      'West Pune New Launch 3 & 4 BHK',
+      'Mula Riverfront Luxury Homes Pune',
+      'Hinjewadi Phase 1 Luxury Residences',
+      'Baner–Balewadi–Wakad Luxury Corridor',
+      'Punawale & Tathawade Premium Homes',
+      'Aundh–Wakad Expressway Luxury Flats',
+      'Pune Metro Line 3 Luxury Apartments',
+    ],
+  },
+];
+
 export interface FaqItem {
   question: string;
   answer: string;

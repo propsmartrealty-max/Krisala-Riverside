@@ -3,6 +3,7 @@ import { Building2, TrendingUp, Award, ArrowUpRight, MapPin } from 'lucide-react
 import {
   ECOSYSTEM_PILLARS,
   KRISALA_WAKAD_PORTFOLIO,
+  WEST_PUNE_3_4_BHK_MATRIX,
   type EcosystemPillar,
   type KrisalaPortfolioProject,
 } from '../data/seoEcosystem';
@@ -252,6 +253,52 @@ export function SeoEcosystemSection({ onOpenInquiry }: SeoEcosystemSectionProps)
                 </div>
               );
             })}
+          </div>
+        </div>
+
+        {/* West Pune & Pune Luxury 3 & 4 BHK Keyword Directory */}
+        <div className="mt-14 pt-12 border-t border-[#E2DDD3]">
+          <div className="mb-8 max-w-2xl">
+            <span className="text-[11px] uppercase tracking-[0.24em] text-[#C5A059] font-semibold">
+              Pune &amp; West Pune Real Estate Directory
+            </span>
+            <h3 className="font-serif text-2xl sm:text-3xl text-[#0E1619] mt-1">
+              Luxury 3 BHK &amp; 4 BHK Homes Across West Pune
+            </h3>
+            <p className="text-xs sm:text-sm text-[#5D6B68] font-light mt-1.5">
+              Explore Krisala Riverside’s 3 &amp; 4 BHK riverfront inventory tailored for Pune West
+              homebuyers across Wakad, Baner, Balewadi, Hinjewadi, Aundh, Tathawade, and Punawale.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-6">
+            {WEST_PUNE_3_4_BHK_MATRIX.map((group) => (
+              <div
+                key={group.category}
+                className="p-6 rounded-2xl bg-[#F7F5F0] border border-[#E2DDD3] space-y-4"
+              >
+                <div>
+                  <span className="text-[10px] uppercase tracking-[0.2em] text-[#C5A059] font-semibold">
+                    {group.category}
+                  </span>
+                  <h4 className="font-serif text-xl text-[#0E1619] mt-1 leading-snug">
+                    {group.headline}
+                  </h4>
+                </div>
+                <div className="flex flex-wrap gap-2">
+                  {group.terms.map((term) => (
+                    <button
+                      key={term}
+                      type="button"
+                      onClick={() => onOpenInquiry(term)}
+                      className="text-left px-3 py-1.5 rounded-full bg-white border border-[#E2DDD3] hover:border-[#C5A059] text-[11px] text-[#3D494C] hover:text-[#0E1619] transition-colors cursor-pointer"
+                    >
+                      {term}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </div>
