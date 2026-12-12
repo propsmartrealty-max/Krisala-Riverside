@@ -3,6 +3,7 @@ import {
   COMPARISON_ROWS,
   LAUNCH_CONTENT_ARTICLES,
   LAUNCH_MILESTONES,
+  PUNE_CORRIDOR_COMPARISON,
 } from '../data/launchContentPlan';
 
 interface LaunchContentHubProps {
@@ -156,6 +157,46 @@ export function LaunchContentHub({ onOpenInquiry }: LaunchContentHubProps) {
               </ul>
             </article>
           ))}
+        </div>
+
+        {/* Pune Micro-Market Comparison Table (Central Wakad vs Baner vs Pune East Townships) */}
+        <div className="rounded-3xl bg-white border border-[#E2DDD3] shadow-xs overflow-hidden">
+          <div className="px-6 sm:px-8 py-6 border-b border-[#E2DDD3]">
+            <span className="text-[10px] uppercase tracking-[0.22em] text-[#C5A059] font-semibold">
+              Pune Homebuyer Comparison
+            </span>
+            <h3 className="font-serif text-2xl sm:text-3xl text-[#0E1619] mt-0.5">
+              Central Wakad (Krisala Riverside) vs. Baner &amp; Pune East Townships
+            </h3>
+            <p className="text-xs sm:text-sm text-[#5D6B68] font-light mt-1">
+              Objective comparison for buyers evaluating West Pune riverfront residences against
+              Baner–Balewadi pockets and Pune East mega-townships like Pride World City.
+            </p>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full text-left border-collapse">
+              <thead>
+                <tr className="bg-[#F7F5F0] text-[11px] uppercase tracking-[0.16em] text-[#5D6B68] border-b border-[#E2DDD3]">
+                  <th className="py-4 px-6 font-semibold">Parameter</th>
+                  <th className="py-4 px-5 font-semibold text-[#0E1619]">
+                    Krisala Riverside (Central Wakad)
+                  </th>
+                  <th className="py-4 px-5 font-semibold">Baner–Balewadi</th>
+                  <th className="py-4 px-6 font-semibold">Pune East (e.g. Pride World City)</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[#E2DDD3]/70 text-xs sm:text-sm">
+                {PUNE_CORRIDOR_COMPARISON.map((row) => (
+                  <tr key={row.dimension} className="hover:bg-[#F7F5F0]/60 transition-colors">
+                    <td className="py-4 px-6 font-medium text-[#0E1619]">{row.dimension}</td>
+                    <td className="py-4 px-5 font-medium text-[#0E1619]">{row.krisala}</td>
+                    <td className="py-4 px-5 text-[#3D494C]">{row.baner}</td>
+                    <td className="py-4 px-6 text-[#3D494C]">{row.eastTownship}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
     </section>

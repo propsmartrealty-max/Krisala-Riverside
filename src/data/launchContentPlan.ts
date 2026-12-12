@@ -124,3 +124,36 @@ export const COMPARISON_ROWS = [
     price: '₹3.35 Cr* Onwards',
   },
 ];
+
+export const PUNE_CORRIDOR_COMPARISON = [
+  {
+    dimension: 'Primary Location',
+    krisala: 'Central Wakad (Mula Riverfront, Pune West)',
+    baner: 'Baner–Balewadi High Street Belt (Pune West)',
+    eastTownship: 'Charholi / Pune East (e.g. Pride World City)',
+  },
+  {
+    dimension: 'IT & Business Access',
+    krisala: '7 mins to Hinjewadi IT Park · 9 mins to Baner',
+    baner: '12–18 mins to Hinjewadi · 5 mins to Balewadi',
+    eastTownship: '20–30 mins to Kharadi / Viman Nagar / Airport',
+  },
+  {
+    dimension: 'Project Format & Density',
+    krisala: '4.5-Acre Boutique Riverfront (2–4 Homes / Floor)',
+    baner: 'High-Density Urban Plots (4–6 Homes / Floor)',
+    eastTownship: 'Large Multi-Phase Integrated Township',
+  },
+  {
+    dimension: 'Transit & Expressway',
+    krisala: '4 mins to Wakad Metro · 5 mins to Mumbai–Pune Expy',
+    baner: '8–12 mins to Metro Line 3 · Arterial Baner Rd',
+    eastTownship: 'Ring Road & Lohegaon Airport Corridor',
+  },
+  {
+    dimension: 'Ideal Buyer Profile',
+    krisala: 'West Pune CXOs, Hinjewadi Leaders & Riverfront Seekers',
+    baner: 'Urban Lifestyle Buyers & Fine-Dining Enthusiasts',
+    eastTownship: 'East Pune Township Families & Airport Commuters',
+  },
+];
