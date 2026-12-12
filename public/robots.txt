@@ -1,14 +1,50 @@
-# Search Engine & AI Answer Engine Crawlers — Krisala Riverside, Central Wakad
+# ==============================================================================
+# Krisala Riverside, Central Wakad — Full Search & AI Model Crawler Whitelist
+# Canonical: https://krisalariverside.in/
+# ==============================================================================
+
+# --- Google Search, Gemini, AI Overviews & Inspection ---
 User-agent: Googlebot
 Allow: /
 
 User-agent: Googlebot-Image
 Allow: /
 
+User-agent: Googlebot-News
+Allow: /
+
+User-agent: Googlebot-Video
+Allow: /
+
 User-agent: Google-Extended
 Allow: /
 
+User-agent: GoogleOther
+Allow: /
+
+User-agent: GoogleOther-Image
+Allow: /
+
+User-agent: Google-InspectionTool
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+User-agent: Mediapartners-Google
+Allow: /
+
+# --- Microsoft Bing, Yahoo & DuckDuckGo ---
 User-agent: Bingbot
+Allow: /
+
+User-agent: msnbot
+Allow: /
+
+User-agent: BingPreview
+Allow: /
+
+User-agent: AdIdxBot
 Allow: /
 
 User-agent: Slurp
@@ -17,12 +53,10 @@ Allow: /
 User-agent: DuckDuckBot
 Allow: /
 
-User-agent: Applebot
+User-agent: DuckAssistBot
 Allow: /
 
-User-agent: Applebot-Extended
-Allow: /
-
+# --- OpenAI / ChatGPT ---
 User-agent: GPTBot
 Allow: /
 
@@ -32,19 +66,90 @@ Allow: /
 User-agent: ChatGPT-User
 Allow: /
 
+# --- Anthropic / Claude ---
 User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
 Allow: /
 
 User-agent: anthropic-ai
 Allow: /
 
+# --- Perplexity AI ---
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
+# --- Apple / Siri / Apple Intelligence ---
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# --- Meta AI, xAI / Grok, Amazon, Cohere, Mistral, You.com & Global Engines ---
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: meta-externalfetcher
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: GrokBot
+Allow: /
+
+User-agent: xAI-Bot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: cohere-training-data-crawler
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+# --- Default Rule ---
 User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /admin/
 
 Sitemap: https://krisalariverside.in/sitemap.xml
-# AI Knowledge Files: https://krisalariverside.in/llms.txt | https://krisalariverside.in/llms-full.txt
+# AI Knowledge Base: https://krisalariverside.in/llms.txt | https://krisalariverside.in/llms-full.txt
