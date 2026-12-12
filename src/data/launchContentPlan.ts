@@ -125,35 +125,93 @@ export const COMPARISON_ROWS = [
   },
 ];
 
-export const PUNE_CORRIDOR_COMPARISON = [
+export interface WestPuneComparisonRow {
+  market: string;
+  typicalSize: string;
+  densityAndView: string;
+  commuteAndTransit: string;
+  krisalaEdge: string;
+}
+
+export const WEST_PUNE_7_MARKET_COMPARISON: WestPuneComparisonRow[] = [
   {
-    dimension: 'Primary Location',
-    krisala: 'Central Wakad (Mula Riverfront, Pune West)',
-    baner: 'Baner–Balewadi High Street Belt (Pune West)',
-    eastTownship: 'Charholi / Pune East (e.g. Pride World City)',
+    market: 'Wakad Central · Krisala Riverside',
+    typicalSize: '1,505 – 2,620 sq.ft. (3, 3.5 & 4 BHK)',
+    densityAndView: '2–4 Homes/Floor · 270° Mula Riverfront · 78% Open Greens',
+    commuteAndTransit: '4m Metro · 5m Expressway · 7m Hinjewadi · 6m Phoenix Mall',
+    krisalaEdge: 'Flagship Riverfront Benchmark · Largest Decks & Zero-Vehicle Podium',
   },
   {
-    dimension: 'IT & Business Access',
-    krisala: '7 mins to Hinjewadi IT Park · 9 mins to Baner',
-    baner: '12–18 mins to Hinjewadi · 5 mins to Balewadi',
-    eastTownship: '20–30 mins to Kharadi / Viman Nagar / Airport',
+    market: 'Baner',
+    typicalSize: '1,250 – 2,100 sq.ft. (3 & 4 BHK)',
+    densityAndView: '4–6 Homes/Floor · Urban Skyline / Arterial Road',
+    commuteAndTransit: '12–18m to Hinjewadi · Heavy Baner Rd Peak Traffic',
+    krisalaEdge: '20–30% Larger Usable Carpet & Riverfront Calm at Better Entry Value',
   },
   {
-    dimension: 'Project Format & Density',
-    krisala: '4.5-Acre Boutique Riverfront (2–4 Homes / Floor)',
-    baner: 'High-Density Urban Plots (4–6 Homes / Floor)',
-    eastTownship: 'Large Multi-Phase Integrated Township',
+    market: 'Balewadi',
+    typicalSize: '1,300 – 2,200 sq.ft. (3 & 4 BHK)',
+    densityAndView: '4–6 Homes/Floor · Dense High-Rise Clusters',
+    commuteAndTransit: '10–14m to Hinjewadi · 5m to Balewadi High Street',
+    krisalaEdge: '8 mins from High Street with Lower Density & 450m Private Promenade',
   },
   {
-    dimension: 'Transit & Expressway',
-    krisala: '4 mins to Wakad Metro · 5 mins to Mumbai–Pune Expy',
-    baner: '8–12 mins to Metro Line 3 · Arterial Baner Rd',
-    eastTownship: 'Ring Road & Lohegaon Airport Corridor',
+    market: 'Aundh',
+    typicalSize: '1,400 – 2,400 sq.ft. (Redevelopment / Boutique)',
+    densityAndView: 'Scarce New Launches · Limited Modern Club Amenities',
+    commuteAndTransit: '18–25m to Hinjewadi · Older Civic Grid',
+    krisalaEdge: 'Modern 32-Storey Sky Club, EV Subterranean Parking & Vastu Layouts',
   },
   {
-    dimension: 'Ideal Buyer Profile',
-    krisala: 'West Pune CXOs, Hinjewadi Leaders & Riverfront Seekers',
-    baner: 'Urban Lifestyle Buyers & Fine-Dining Enthusiasts',
-    eastTownship: 'East Pune Township Families & Airport Commuters',
+    market: 'Hinjewadi (Phases 1–3)',
+    typicalSize: '1,050 – 1,750 sq.ft. (Compact 3 BHK)',
+    densityAndView: '6–10 Homes/Floor · High-Density Township Towers',
+    commuteAndTransit: 'Walk/5m to IT Campuses · Limited Luxury Retail Inside Phases',
+    krisalaEdge: '7 mins to Phase 1 with True Ultra-Luxury 4 BHK Sky Villas & River Views',
+  },
+  {
+    market: 'Pimple Nilakh',
+    typicalSize: '1,150 – 1,850 sq.ft. (3 BHK & Select 4 BHK)',
+    densityAndView: '4–6 Homes/Floor · Compact Urban Land Parcels',
+    commuteAndTransit: '10–15m to Hinjewadi · 12m to Aundh & Wakad',
+    krisalaEdge: '4.5-Acre Riverfront Masterplan vs. Fragmented Smaller Plots',
+  },
+  {
+    market: 'Pimple Saudagar',
+    typicalSize: '1,100 – 1,700 sq.ft. (Mature Mid-Rise)',
+    densityAndView: 'Saturated Resale Inventory · Limited New 4 BHK Supply',
+    commuteAndTransit: '12–18m to Hinjewadi · 10m to Wakad Chowk',
+    krisalaEdge: 'Brand-New 11.6-ft Ceiling Sky Villas & 32nd-Level Heated Infinity Pool',
+  },
+];
+
+export interface BuyerPersonaPlaybook {
+  fromMarkets: string;
+  headline: string;
+  whyUpgrade: string;
+  keyWin: string;
+}
+
+export const WEST_PUNE_UPGRADE_PLAYBOOKS: BuyerPersonaPlaybook[] = [
+  {
+    fromMarkets: 'Upgrading from Aundh, Baner & Balewadi',
+    headline: 'More Carpet, Zero Shared Walls & True Riverfront Stillness',
+    whyUpgrade:
+      'Legacy Aundh apartments lack modern 40+ amenity sky clubs, while new Baner–Balewadi towers command steep PSF with tighter floor plates. Krisala Riverside in Wakad Central delivers 2,620 sq.ft. 4 BHK Sky Villas with private elevator foyers just 8–10 minutes away.',
+    keyWin: '11.6 ft clear ceilings + 340 sq.ft. sky verandah deck',
+  },
+  {
+    fromMarkets: 'Upgrading from Pimple Saudagar & Pimple Nilakh',
+    headline: 'Step Up to PCMC–West Pune’s Only 4.5-Acre Riverfront Landmark',
+    whyUpgrade:
+      'Families in Pimple Saudagar and Pimple Nilakh seeking larger 3 & 4 BHK homes often hit a ceiling of older mid-rise societies. Krisala Riverside offers a generational upgrade right along the Mula Riverfront near Bhujbal Chowk.',
+    keyWin: 'Only 2–4 residences per floor · 100% EV subterranean parking',
+  },
+  {
+    fromMarkets: 'Hinjewadi CXOs & Global Tech Leaders',
+    headline: '7-Minute Commute Without Compromising on Luxury Scale',
+    whyUpgrade:
+      'Skip compact Hinjewadi Phase 2/3 apartments. Live in Wakad Central—6 minutes from Phoenix Mall of the Millennium, 5 minutes from the Mumbai–Pune Expressway, and 4 minutes from Wakad Chowk Metro.',
+    keyWin: 'Dedicated executive study option (3.5 BHK) + acoustic glazing',
   },
 ];

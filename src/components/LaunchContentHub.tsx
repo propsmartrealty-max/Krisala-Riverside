@@ -3,7 +3,8 @@ import {
   COMPARISON_ROWS,
   LAUNCH_CONTENT_ARTICLES,
   LAUNCH_MILESTONES,
-  PUNE_CORRIDOR_COMPARISON,
+  WEST_PUNE_7_MARKET_COMPARISON,
+  WEST_PUNE_UPGRADE_PLAYBOOKS,
 } from '../data/launchContentPlan';
 
 interface LaunchContentHubProps {
@@ -159,44 +160,95 @@ export function LaunchContentHub({ onOpenInquiry }: LaunchContentHubProps) {
           ))}
         </div>
 
-        {/* Pune Micro-Market Comparison Table (Central Wakad vs Baner vs Pune East Townships) */}
+        {/* 7-Micro-Market West Pune Luxury 3 & 4 BHK Comparison Table */}
         <div className="rounded-3xl bg-white border border-[#E2DDD3] shadow-xs overflow-hidden">
           <div className="px-6 sm:px-8 py-6 border-b border-[#E2DDD3]">
             <span className="text-[10px] uppercase tracking-[0.22em] text-[#C5A059] font-semibold">
-              Pune Homebuyer Comparison
+              West Pune 7-Market Benchmark
             </span>
             <h3 className="font-serif text-2xl sm:text-3xl text-[#0E1619] mt-0.5">
-              Central Wakad (Krisala Riverside) vs. Baner &amp; Pune East Townships
+              Large-Format 3 &amp; 4 BHKs: Wakad Central vs. Baner, Balewadi, Aundh, Hinjewadi, Pimple Nilakh &amp; Pimple Saudagar
             </h3>
             <p className="text-xs sm:text-sm text-[#5D6B68] font-light mt-1">
-              Objective comparison for buyers evaluating West Pune riverfront residences against
-              Baner–Balewadi pockets and Pune East mega-townships like Pride World City.
+              Side-by-side comparison of usable apartment scale, density, riverfront access, and
+              commute efficiency across every premier West Pune residential market.
             </p>
           </div>
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse">
               <thead>
                 <tr className="bg-[#F7F5F0] text-[11px] uppercase tracking-[0.16em] text-[#5D6B68] border-b border-[#E2DDD3]">
-                  <th className="py-4 px-6 font-semibold">Parameter</th>
-                  <th className="py-4 px-5 font-semibold text-[#0E1619]">
-                    Krisala Riverside (Central Wakad)
-                  </th>
-                  <th className="py-4 px-5 font-semibold">Baner–Balewadi</th>
-                  <th className="py-4 px-6 font-semibold">Pune East (e.g. Pride World City)</th>
+                  <th className="py-4 px-6 font-semibold">West Pune Market</th>
+                  <th className="py-4 px-5 font-semibold">Typical 3 &amp; 4 BHK Scale</th>
+                  <th className="py-4 px-5 font-semibold">Density &amp; Views</th>
+                  <th className="py-4 px-5 font-semibold">Transit &amp; IT Access</th>
+                  <th className="py-4 px-6 font-semibold">Krisala Riverside Advantage</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-[#E2DDD3]/70 text-xs sm:text-sm">
-                {PUNE_CORRIDOR_COMPARISON.map((row) => (
-                  <tr key={row.dimension} className="hover:bg-[#F7F5F0]/60 transition-colors">
-                    <td className="py-4 px-6 font-medium text-[#0E1619]">{row.dimension}</td>
-                    <td className="py-4 px-5 font-medium text-[#0E1619]">{row.krisala}</td>
-                    <td className="py-4 px-5 text-[#3D494C]">{row.baner}</td>
-                    <td className="py-4 px-6 text-[#3D494C]">{row.eastTownship}</td>
-                  </tr>
-                ))}
+                {WEST_PUNE_7_MARKET_COMPARISON.map((row, idx) => {
+                  const isHome = idx === 0;
+                  return (
+                    <tr
+                      key={row.market}
+                      className={
+                        isHome
+                          ? 'bg-[#0E1619] text-white'
+                          : 'hover:bg-[#F7F5F0]/60 transition-colors'
+                      }
+                    >
+                      <td
+                        className={`py-4 px-6 font-serif text-base sm:text-lg font-medium ${
+                          isHome ? 'text-[#DEC185]' : 'text-[#0E1619]'
+                        }`}
+                      >
+                        {row.market}
+                      </td>
+                      <td className={`py-4 px-5 ${isHome ? 'text-white font-medium' : 'text-[#3D494C]'}`}>
+                        {row.typicalSize}
+                      </td>
+                      <td className={`py-4 px-5 ${isHome ? 'text-white/90' : 'text-[#3D494C]'}`}>
+                        {row.densityAndView}
+                      </td>
+                      <td className={`py-4 px-5 ${isHome ? 'text-white/90' : 'text-[#3D494C]'}`}>
+                        {row.commuteAndTransit}
+                      </td>
+                      <td
+                        className={`py-4 px-6 font-medium ${
+                          isHome ? 'text-[#DEC185]' : 'text-[#0E1619]'
+                        }`}
+                      >
+                        {row.krisalaEdge}
+                      </td>
+                    </tr>
+                  );
+                })}
               </tbody>
             </table>
           </div>
+        </div>
+
+        {/* West Pune Buyer Upgrade Playbooks */}
+        <div className="grid md:grid-cols-3 gap-6">
+          {WEST_PUNE_UPGRADE_PLAYBOOKS.map((play) => (
+            <div
+              key={play.fromMarkets}
+              className="p-7 rounded-3xl bg-[#0E1619] text-white border border-white/10 flex flex-col justify-between gap-5"
+            >
+              <div className="space-y-3">
+                <span className="text-[10px] uppercase tracking-[0.22em] text-[#DEC185] font-semibold block">
+                  {play.fromMarkets}
+                </span>
+                <h4 className="font-serif text-2xl text-white leading-snug">{play.headline}</h4>
+                <p className="text-xs sm:text-sm text-white/75 font-light leading-relaxed">
+                  {play.whyUpgrade}
+                </p>
+              </div>
+              <div className="pt-4 border-t border-white/10 text-xs font-medium text-[#DEC185]">
+                Key Advantage: {play.keyWin}
+              </div>
+            </div>
+          ))}
         </div>
       </div>
     </section>
