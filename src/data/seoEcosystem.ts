@@ -119,6 +119,20 @@ export const WEST_PUNE_3_4_BHK_MATRIX: KeywordClusterGroup[] = [
       'Pune Metro Line 3 Luxury Apartments',
     ],
   },
+  {
+    category: 'Wakad Luxury Homes · Landmarks',
+    headline: 'Central Wakad, Bhujbal Chowk & Micro-Landmark Homes',
+    terms: [
+      'Luxury Homes in Central Wakad',
+      'Ultra-Luxury Flats Near Bhujbal Chowk Wakad',
+      'Flats Near Phoenix Mall of the Millennium',
+      'Luxury Apartments Near Wakad Chowk Metro',
+      'Homes Near Datta Mandir Road & Kaspate Wasti',
+      'Wakad–Hinjewadi Bridge Luxury Residences',
+      'Low-Density Luxury Projects in Wakad',
+      'Best 3 & 4 BHK Project in Wakad Pune',
+    ],
+  },
 ];
 
 export interface FaqItem {
