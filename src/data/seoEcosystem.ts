@@ -133,6 +133,20 @@ export const WEST_PUNE_3_4_BHK_MATRIX: KeywordClusterGroup[] = [
       'Best 3 & 4 BHK Project in Wakad Pune',
     ],
   },
+  {
+    category: 'Krisala Brand · Intent Matrix',
+    headline: 'Krisala Riverside & Krisala Developers Search Guide',
+    terms: [
+      'Krisala Riverside Wakad Price & Cost Sheet',
+      'Krisala Riverside Floor Plan & Carpet Area',
+      'Krisala Riverside Brochure & Sample Flat',
+      'Krisala Riverside Central Wakad RERA',
+      'Krisala 3 & 4 BHK Luxury Flats in Wakad',
+      'Krisala Developers New Launch Wakad Pune',
+      'Krisala Wakad, Tathawade & Punawale Projects',
+      'Krisala Riverside Reviews & Possession',
+    ],
+  },
 ];
 
 export interface FaqItem {
@@ -273,5 +287,17 @@ export const SEO_FAQS: FaqItem[] = [
     question: 'Are private site visits and digital floor plan walkthroughs available for NRI and outstation buyers?',
     answer:
       'Yes. Krisala Riverside’s Private Client Relations desk provides chauffeur-driven site tours in Wakad as well as live virtual walkthroughs, digital e-brochures, and detailed cost sheets for NRI and outstation buyers.',
+  },
+  {
+    topic: 'Krisala Riverside',
+    question: 'Where can I get the Krisala Riverside Wakad brochure, floor plans, price list, and sample flat tour?',
+    answer:
+      'You can request the official Krisala Riverside, Central Wakad e-brochure, 2D/3D floor plans, all-inclusive cost sheet (3 BHK from ₹1.85 Cr*, 3.5 BHK from ₹2.28 Cr*, 4 BHK Sky Villa from ₹3.35 Cr*), and book a private sample flat tour directly on krisalariverside.in or via +91 20 6789 4400.',
+  },
+  {
+    topic: 'Krisala Developers',
+    question: 'What are all the Krisala Developers projects across Wakad, Tathawade, and Punawale in Pune West?',
+    answer:
+      'Krisala Developers’ Pune West residential portfolio includes Krisala Riverside (Central Wakad, 3 & 4 BHK Riverfront), 41 Presidency Towers (Wakad), Krisala 41 Luxovert, Krisala Aventis, Krisala 41 Cosmo, Krisala 41 Elite (Tathawade), and Krisala 41 Zillenia (Punawale).',
   },
 ];
