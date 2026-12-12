@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://krisalariverside.in/</loc>
+    <image:image>
+      <image:loc>https://krisalariverside.in/images/hero-twilight.jpg</image:loc>
+      <image:title>Krisala Riverside Central Wakad 3 and 4 BHK Luxury Riverfront Towers</image:title>
+      <image:caption>Twin 32-storey glass and limestone luxury residential towers along the Mula River in Central Wakad, Pune</image:caption>
+      <image:geo_location>Wakad, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://krisalariverside.in/images/living-riverview.jpg</image:loc>
+      <image:title>Krisala Riverside Wakad 4 BHK Living Room and Cantilevered River Deck</image:title>
+      <image:caption>Italian travertine living lounge opening onto a cantilevered timber river deck</image:caption>
+      <image:geo_location>Wakad, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://krisalariverside.in/images/infinity-club.jpg</image:loc>
+      <image:title>Krisala Riverside 32nd-Level Rooftop Infinity Pool and Sky Club</image:title>
+      <image:caption>Heated rooftop infinity pool and clubhouse lounge at Krisala Riverside Central Wakad</image:caption>
+      <image:geo_location>Wakad, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://krisalariverside.in/images/riverfront-promenade.jpg</image:loc>
+      <image:title>Mula Riverfront Promenade at Krisala Riverside Wakad</image:title>
+      <image:caption>450-meter private landscaped riverfront promenade and zen water courts in Central Wakad</image:caption>
+      <image:geo_location>Wakad, Pune, Maharashtra, India</image:geo_location>
+    </image:image>
+  </url>
+</urlset>

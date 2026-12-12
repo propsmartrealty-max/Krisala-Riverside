@@ -12,10 +12,12 @@
 /
   Cache-Control: public, max-age=0, must-revalidate
   X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  Link: <https://krisalariverside.in/>; rel="canonical", <https://krisalariverside.in/sitemap-index.xml>; rel="sitemap"; type="application/xml", <https://krisalariverside.in/llms.txt>; rel="alternate"; type="text/plain"
 
 /index.html
   Cache-Control: public, max-age=0, must-revalidate
   X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  Link: <https://krisalariverside.in/>; rel="canonical", <https://krisalariverside.in/sitemap-index.xml>; rel="sitemap"; type="application/xml", <https://krisalariverside.in/llms.txt>; rel="alternate"; type="text/plain"
 
 /llms.txt
   Cache-Control: public, max-age=3600
@@ -34,6 +36,14 @@
   Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
 
 /sitemap.xml
+  Cache-Control: public, max-age=3600
+  Content-Type: application/xml; charset=utf-8
+
+/sitemap-index.xml
+  Cache-Control: public, max-age=3600
+  Content-Type: application/xml; charset=utf-8
+
+/sitemap-images.xml
   Cache-Control: public, max-age=3600
   Content-Type: application/xml; charset=utf-8
 

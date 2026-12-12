@@ -151,5 +151,6 @@ Allow: /
 Disallow: /api/
 Disallow: /admin/
 
+Sitemap: https://krisalariverside.in/sitemap-index.xml
 Sitemap: https://krisalariverside.in/sitemap.xml
 # AI Knowledge Base: https://krisalariverside.in/llms.txt | https://krisalariverside.in/llms-full.txt
