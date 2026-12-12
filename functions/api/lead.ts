@@ -18,6 +18,19 @@ const JSON_HEADERS = {
   'Cache-Control': 'no-store',
 };
 
+export const onRequest = async (context: { request: Request }) => {
+  if (context.request.method !== 'POST') {
+    return new Response(JSON.stringify({ ok: false, error: 'Method Not Allowed' }), {
+      status: 405,
+      headers: { ...JSON_HEADERS, Allow: 'POST' },
+    });
+  }
+  return new Response(JSON.stringify({ ok: false, error: 'Method Not Allowed' }), {
+    status: 405,
+    headers: { ...JSON_HEADERS, Allow: 'POST' },
+  });
+};
+
 export const onRequestPost = async (context: { request: Request; env: Env }) => {
   try {
     const body = (await context.request.json()) as LeadPayload;
