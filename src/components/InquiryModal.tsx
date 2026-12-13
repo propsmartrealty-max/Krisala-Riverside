@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import { X, CheckCircle2, ShieldCheck, Printer, FileDown } from 'lucide-react';
+import { X, CheckCircle2, ShieldCheck, Printer, FileDown, MessageCircle } from 'lucide-react';
 import { submitLeadToApi, trackEvent } from '../utils/analytics';
 import { TurnstileWidget } from './TurnstileWidget';
 
@@ -210,6 +210,17 @@ export function InquiryModal({ isOpen, context, onClose }: InquiryModalProps) {
                 >
                   {submitting ? 'Submitting Request...' : 'Confirm & Request Details'}
                 </button>
+
+                <a
+                  href={`https://wa.me/917744009295?text=${encodeURIComponent(`Hello, I am interested in ${config} at Krisala Riverside, Wakad Central (${context}).${name ? ` Name: ${name}` : ''}`)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackEvent('whatsapp_click', { source: 'inquiry_modal', config })}
+                  className="w-full py-3 rounded-full bg-[#0E1619] hover:bg-[#152125] text-white text-xs font-semibold uppercase tracking-[0.16em] transition-colors inline-flex items-center justify-center gap-2"
+                >
+                  <MessageCircle className="w-4 h-4 text-[#DEC185]" />
+                  WhatsApp Enquiry (77440 09295)
+                </a>
 
                 <div className="flex items-center justify-center gap-1.5 text-[11px] text-[#5D6B68] pt-1">
                   <ShieldCheck className="w-3.5 h-3.5 text-[#C5A059]" />

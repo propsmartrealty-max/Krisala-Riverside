@@ -362,7 +362,7 @@ export const SEO_FAQS: FaqItem[] = [
     topic: 'Krisala Riverside',
     question: 'Where can I get the Krisala Riverside Wakad brochure, floor plans, price list, and sample flat tour?',
     answer:
-      'You can request the official Krisala Riverside, Central Wakad e-brochure, 2D/3D floor plans, all-inclusive cost sheet (3 BHK from ₹1.85 Cr*, 3.5 BHK from ₹2.28 Cr*, 4 BHK Sky Villa from ₹3.35 Cr*), and book a private sample flat tour directly on krisalariverside.in or via +91 20 6789 4400.',
+      'You can request the official Krisala Riverside, Central Wakad e-brochure, 2D/3D floor plans, all-inclusive cost sheet (3 BHK from ₹1.85 Cr*, 3.5 BHK from ₹2.28 Cr*, 4 BHK Sky Villa from ₹3.35 Cr*), and book a private sample flat tour directly on krisalariverside.in or via +91 77440 09295.',
   },
   {
     topic: 'Krisala Developers',

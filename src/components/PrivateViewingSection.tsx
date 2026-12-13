@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import { Calendar, CheckCircle2, PhoneCall, ExternalLink, QrCode } from 'lucide-react';
+import { Calendar, CheckCircle2, PhoneCall, ExternalLink, QrCode, MessageCircle } from 'lucide-react';
 import { submitLeadToApi, trackEvent } from '../utils/analytics';
 import { TurnstileWidget } from './TurnstileWidget';
 import { KrisalaLogo } from './KrisalaLogo';
@@ -85,7 +85,7 @@ export function PrivateViewingSection() {
                   Private Concierge Desk
                 </div>
                 <div className="font-medium text-white">
-                  +91 20 6789 4400 · concierge@krisalariverside.in
+                  +91 77440 09295 · propsmartrealty@gmail.com
                 </div>
               </div>
             </div>
@@ -205,6 +205,17 @@ export function PrivateViewingSection() {
                   >
                     {submitting ? 'Scheduling...' : 'Confirm Private Viewing'}
                   </button>
+
+                  <a
+                    href={`https://wa.me/917744009295?text=${encodeURIComponent(`Hello, I want to schedule a private viewing for ${unitType} at Krisala Riverside, Wakad Central.`)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => trackEvent('whatsapp_click', { source: 'private_viewing_form', unitType })}
+                    className="w-full py-3 rounded-full bg-[#0E1619] border border-white/15 hover:border-[#C5A059] text-white text-xs font-semibold uppercase tracking-[0.16em] transition-colors inline-flex items-center justify-center gap-2"
+                  >
+                    <MessageCircle className="w-4 h-4 text-[#DEC185]" />
+                    WhatsApp Instant Enquiry (77440 09295)
+                  </a>
                 </form>
               )}
             </div>

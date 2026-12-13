@@ -8,7 +8,7 @@ export function FloatingConcierge() {
       aria-label="Quick Concierge Contact"
     >
       <a
-        href="tel:+912067894400"
+        href="tel:+917744009295"
         onClick={() => trackEvent('click_to_call', { source: 'floating_bar' })}
         aria-label="Call Krisala Riverside Concierge"
         className="inline-flex items-center gap-2 px-4 py-3 rounded-full bg-[#0E1619]/95 hover:bg-[#152125] text-white border border-white/20 shadow-xl backdrop-blur-md text-xs font-medium tracking-[0.12em] uppercase transition-all"
@@ -18,7 +18,7 @@ export function FloatingConcierge() {
       </a>
 
       <a
-        href="https://wa.me/912067894400?text=Hello%2C%20I%20would%20like%20details%20and%20floor%20plans%20for%20Krisala%20Riverside%2C%20Wakad%20(3%20%26%204%20BHK)."
+        href="https://wa.me/917744009295?text=Hello%2C%20I%20would%20like%20details%2C%20pricing%20and%20floor%20plans%20for%20Krisala%20Riverside%2C%20Wakad%20Central%20(3%20%26%204%20BHK)."
         target="_blank"
         rel="noopener noreferrer"
         onClick={() => trackEvent('whatsapp_click', { source: 'floating_bar' })}

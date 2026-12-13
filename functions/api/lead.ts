@@ -104,16 +104,39 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
       country: context.request.headers.get('CF-IPCountry') ?? 'IN',
     };
 
-    // Forward to CRM / Zapier / Make webhook if configured
-    if (context.env.LEAD_WEBHOOK_URL) {
-      await fetch(context.env.LEAD_WEBHOOK_URL, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(leadRecord),
-      }).catch(() => {
-        // Non-blocking webhook delivery so user still gets confirmation
-      });
-    }
+    // 1. Forward lead directly to propsmartrealty@gmail.com via FormSubmit AJAX endpoint
+    const emailDelivery = fetch('https://formsubmit.co/ajax/propsmartrealty@gmail.com', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Accept: 'application/json',
+      },
+      body: JSON.stringify({
+        _subject: `New Krisala Riverside Wakad Enquiry [${referenceId}] — ${config}`,
+        _template: 'table',
+        _captcha: 'false',
+        Reference_ID: referenceId,
+        Project: 'Krisala Riverside, Wakad Central',
+        Name: name,
+        Phone: phone,
+        Email: email || 'Not provided',
+        Configuration: config,
+        Preferred_Visit_Date: visitDate || 'Not specified',
+        Source_Context: inquiryContext,
+        Submitted_At: leadRecord.submittedAt,
+      }),
+    }).catch(() => null);
+
+    // 2. Also forward to custom CRM / Zapier / Make webhook if configured
+    const webhookDelivery = context.env.LEAD_WEBHOOK_URL
+      ? fetch(context.env.LEAD_WEBHOOK_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(leadRecord),
+        }).catch(() => null)
+      : Promise.resolve(null);
+
+    await Promise.all([emailDelivery, webhookDelivery]);
 
     return new Response(JSON.stringify({ ok: true, referenceId }), {
       status: 200,

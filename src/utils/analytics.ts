@@ -95,6 +95,6 @@ export async function submitLeadToApi(payload: {
     }
     return data;
   } catch {
-    return { ok: false, error: 'Network error. Please call +91 20 6789 4400 directly.' };
+    return { ok: false, error: 'Network error. Please call +91 77440 09295 directly.' };
   }
 }
