@@ -211,8 +211,43 @@ export function PrivateViewingSection() {
           </div>
         </div>
 
+        {/* Internal Programmatic SEO Route Links (Internal Link Equity) */}
+        <nav
+          aria-label="Krisala Riverside Wakad & West Pune Guides"
+          className="mt-16 pt-8 border-t border-white/10"
+        >
+          <div className="text-[10px] uppercase tracking-[0.22em] text-[#C5A059] font-semibold mb-3">
+            Explore Dedicated Wakad Central &amp; West Pune Guides
+          </div>
+          <div className="flex flex-wrap gap-2.5 text-xs">
+            {[
+              { label: '3 BHK Wakad Central', href: '/3-bhk-wakad-central/' },
+              { label: '4 BHK Sky Villas Wakad', href: '/4-bhk-sky-villa-wakad/' },
+              { label: 'Wakad New Launch', href: '/wakad-new-launch-luxury-homes/' },
+              { label: 'Pune Luxury Real Estate', href: '/pune-luxury-real-estate/' },
+              { label: 'Price & 2D Floor Plans', href: '/krisala-riverside-price-floor-plan/' },
+              { label: 'Krisala Developers Pune', href: '/krisala-developers-pune/' },
+              { label: 'West Pune Luxury Homes', href: '/west-pune-luxury-homes/' },
+              { label: 'Hinjewadi, Baner & Balewadi', href: '/hinjewadi-baner-balewadi-luxury-homes/' },
+              { label: 'Aundh & Pimple Nilakh Upgrade', href: '/aundh-pimple-nilakh-pimple-saudagar-upgrade/' },
+              { label: 'Digital E-Brochure', href: '/krisala-riverside-wakad-brochure.html' },
+            ].map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                className="px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-white/75 hover:text-[#DEC185] hover:border-[#C5A059]/60 transition-colors"
+              >
+                {item.label}
+              </a>
+            ))}
+          </div>
+        </nav>
+
         {/* Architectural Footer + MahaRERA Verification Block */}
-        <footer className="mt-20 pt-10 border-t border-white/10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 text-xs text-white/55">
+        <footer
+          role="contentinfo"
+          className="mt-10 pt-10 border-t border-white/10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 text-xs text-white/55"
+        >
           <div className="flex items-start gap-4">
             <div className="p-2.5 rounded-xl bg-white/5 border border-white/15 shrink-0" title="MahaRERA Verification QR Slot">
               <QrCode className="w-9 h-9 text-[#DEC185]" />
