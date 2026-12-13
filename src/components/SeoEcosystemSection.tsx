@@ -24,6 +24,8 @@ const PORTFOLIO_FILTERS: Array<'All' | KrisalaPortfolioProject['microMarket']> =
   'Wakad',
   'Tathawade',
   'Punawale',
+  'Ravet & Kiwale',
+  'Hinjewadi & Balewadi',
 ];
 
 export function SeoEcosystemSection({ onOpenInquiry }: SeoEcosystemSectionProps) {
@@ -170,7 +172,7 @@ export function SeoEcosystemSection({ onOpenInquiry }: SeoEcosystemSectionProps)
                 Krisala Developers Footprint
               </span>
               <h3 className="font-serif text-2xl sm:text-3xl text-[#0E1619] mt-1">
-                Wakad, Tathawade &amp; Punawale Residential Ecosystem
+                Krisala Developers Entire Pune &amp; PCMC Ecosystem
               </h3>
             </div>
 

@@ -12,7 +12,7 @@ export interface EcosystemPillar {
 
 export interface KrisalaPortfolioProject {
   name: string;
-  microMarket: 'Wakad' | 'Tathawade' | 'Punawale';
+  microMarket: 'Wakad' | 'Tathawade' | 'Punawale' | 'Ravet & Kiwale' | 'Hinjewadi & Balewadi';
   configurations: string;
   status: 'Flagship Riverfront' | 'Completed / Delivered' | 'Ongoing / Active';
   highlight: string;
@@ -24,7 +24,7 @@ export const KRISALA_WAKAD_PORTFOLIO: KrisalaPortfolioProject[] = [
     microMarket: 'Wakad',
     configurations: '3 BHK, 3.5 BHK & 4 BHK Sky Villas',
     status: 'Flagship Riverfront',
-    highlight: '4.5-acre Mula Riverfront enclave with 270° views, 40+ amenities & private lift foyers.',
+    highlight: '4.5-acre Central Wakad Mula Riverfront enclave with 270° views, 40+ amenities & private lift foyers.',
   },
   {
     name: '41 Presidency Towers',
@@ -34,23 +34,44 @@ export const KRISALA_WAKAD_PORTFOLIO: KrisalaPortfolioProject[] = [
     highlight: 'Landmark Wakad Chowk Road hybrid development catering to IT executives & rental investors.',
   },
   {
+    name: '41 Commune (Wakad)',
+    microMarket: 'Wakad',
+    configurations: 'Furnished Smart Studios & Co-Working',
+    status: 'Ongoing / Active',
+    highlight: 'Turnkey smart studio apartments and commercial co-working spaces engineered for high rental yields.',
+  },
+  {
+    name: '41 Estasha',
+    microMarket: 'Wakad',
+    configurations: 'Furnished Studio Residences',
+    status: 'Completed / Delivered',
+    highlight: 'Delivered boutique studio community in Wakad near Hinjewadi & Expressway connectivity.',
+  },
+  {
     name: 'Krisala 41 Luxovert',
     microMarket: 'Tathawade',
     configurations: '2, 3 & 4 BHK Luxury Residences',
     status: 'Ongoing / Active',
-    highlight: 'Upscale sustainable residences along the Wakad–Tathawade growth corridor.',
+    highlight: 'High-rise luxury apartments along the Wakad–Tathawade growth corridor with rooftop amenities.',
   },
   {
     name: 'Krisala Aventis',
     microMarket: 'Tathawade',
-    configurations: '2, 2.5 & 3 BHK Smart Homes',
+    configurations: '2, 2.5 & 3.25 BHK Smart Homes',
     status: 'Ongoing / Active',
-    highlight: 'Wellness-themed tall towers near the Wakad–Hinjewadi bridge with Aluform precision.',
+    highlight: 'Wellness-led tall towers on Aundh–Ravet BRTS Road with Aluform construction precision.',
   },
   {
-    name: 'Krisala 41 Cosmo',
+    name: 'Krisala Shakai & Big Heart',
     microMarket: 'Tathawade',
-    configurations: '2 BHK Neo-Cosmopolitan Homes',
+    configurations: 'Japanese-Themed Studios & 2.25/3.25 BHK',
+    status: 'Ongoing / Active',
+    highlight: 'Themed urban residences, co-living formats, and retail on the Aundh–Ravet BRTS corridor.',
+  },
+  {
+    name: '41 Cosmo / 41 Cosmo NXT',
+    microMarket: 'Tathawade',
+    configurations: '2, 2.25 & 2.75 BHK Homes',
     status: 'Completed / Delivered',
     highlight: 'Zero-wastage urban layouts minutes from Hinjewadi IT Park & Mumbai–Pune Expressway.',
   },
@@ -62,11 +83,32 @@ export const KRISALA_WAKAD_PORTFOLIO: KrisalaPortfolioProject[] = [
     highlight: 'Established residential community close to top Pune West hospitals & schools.',
   },
   {
-    name: 'Krisala 41 Zillenia',
+    name: '41 Zillenia (Phase 1 & 2)',
     microMarket: 'Punawale',
     configurations: '2 & 3 BHK Contemporary Homes',
     status: 'Ongoing / Active',
     highlight: 'Serene Punawale residential address with quick access to Wakad & Hinjewadi.',
+  },
+  {
+    name: '41 Estera & 41 Rizz',
+    microMarket: 'Punawale',
+    configurations: '2, 2.5 & 3 BHK Residences',
+    status: 'Completed / Delivered',
+    highlight: 'Modern residential communities in Punawale blending lifestyle amenities and highway connectivity.',
+  },
+  {
+    name: '41 Evoke & 41 Magia',
+    microMarket: 'Ravet & Kiwale',
+    configurations: '1, 2 & 3 BHK Towers',
+    status: 'Ongoing / Active',
+    highlight: 'G+19 landmark near Mukai Chowk alongside completed Palash, Krisanta Skyline & 41 Adora.',
+  },
+  {
+    name: 'Krisala Zoy+ & 41 Commune',
+    microMarket: 'Hinjewadi & Balewadi',
+    configurations: 'IT-Corridor Homes & Studios',
+    status: 'Ongoing / Active',
+    highlight: 'Hinjewadi Phase 1 residential & studio hubs plus 41 West World commercial spaces in West Pune.',
   },
 ];
 
@@ -145,6 +187,20 @@ export const WEST_PUNE_3_4_BHK_MATRIX: KeywordClusterGroup[] = [
       'Krisala Developers New Launch Wakad Pune',
       'Krisala Wakad, Tathawade & Punawale Projects',
       'Krisala Riverside Reviews & Possession',
+    ],
+  },
+  {
+    category: 'Krisala Developers · Pune Portfolio',
+    headline: 'Krisala 41 Series Across West Pune & PCMC',
+    terms: [
+      'Krisala 41 Luxovert & Aventis Tathawade',
+      'Krisala 41 Commune Wakad & Hinjewadi',
+      'Krisala 41 Zillenia & 41 Estera Punawale',
+      'Krisala 41 Evoke & 41 Magia Ravet',
+      'Krisala Zoy+ Hinjewadi & 41 West World',
+      'Krisala Shakai & Big Heart Tathawade',
+      'Krisala 41 Presidency Towers & Estasha Wakad',
+      'Krisala Developers Pune Completed & Ongoing',
     ],
   },
 ];
