@@ -3,6 +3,7 @@ import { Building2, TrendingUp, Award, ArrowUpRight, MapPin } from 'lucide-react
 import {
   ECOSYSTEM_PILLARS,
   KRISALA_WAKAD_PORTFOLIO,
+  WEST_PUNE_14_LOCATIONS,
   WEST_PUNE_3_4_BHK_MATRIX,
   type EcosystemPillar,
   type KrisalaPortfolioProject,
@@ -301,6 +302,32 @@ export function SeoEcosystemSection({ onOpenInquiry }: SeoEcosystemSectionProps)
                 </div>
               </div>
             ))}
+          </div>
+
+          {/* 14-Location West Pune 3 & 4 BHK Matrix */}
+          <div className="mt-10 rounded-3xl bg-[#F7F5F0] border border-[#E2DDD3] overflow-hidden">
+            <div className="px-6 py-5 border-b border-[#E2DDD3]">
+              <span className="text-[10px] uppercase tracking-[0.22em] text-[#C5A059] font-semibold">
+                14 West Pune Residential Hubs
+              </span>
+              <h4 className="font-serif text-xl sm:text-2xl text-[#0E1619] mt-0.5">
+                3 BHK &amp; 4 BHK Luxury Coverage Across West Pune
+              </h4>
+            </div>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 p-5">
+              {WEST_PUNE_14_LOCATIONS.map((loc) => (
+                <button
+                  key={loc.location}
+                  type="button"
+                  onClick={() => onOpenInquiry(`${loc.kw3Bhk} / ${loc.kw4Bhk}`)}
+                  className="text-left p-4 rounded-2xl bg-white border border-[#E2DDD3] hover:border-[#C5A059] transition-colors cursor-pointer"
+                >
+                  <div className="font-serif text-lg text-[#0E1619] font-medium">{loc.location}</div>
+                  <div className="text-[11px] text-[#5D6B68] mt-1">{loc.kw3Bhk}</div>
+                  <div className="text-[11px] text-[#C5A059] font-medium">{loc.kw4Bhk}</div>
+                </button>
+              ))}
+            </div>
           </div>
         </div>
       </div>

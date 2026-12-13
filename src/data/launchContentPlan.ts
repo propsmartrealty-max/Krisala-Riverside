@@ -281,3 +281,49 @@ export const WEST_PUNE_UPGRADE_PLAYBOOKS: BuyerPersonaPlaybook[] = [
     keyWin: 'Dedicated executive study option (3.5 BHK) + acoustic glazing',
   },
 ];
+
+export interface WakadCompetitorRow {
+  project: string;
+  microMarket: string;
+  configurations: string;
+  positioning: string;
+}
+
+export const WAKAD_PROJECT_COMPARISONS: WakadCompetitorRow[] = [
+  {
+    project: 'Krisala Riverside (Flagship)',
+    microMarket: 'Central Wakad · Mula Riverfront',
+    configurations: '3, 3.5 & 4 BHK Sky Villas (1,505–2,620 sq.ft.)',
+    positioning: '270° riverfront views, 2–4 homes/floor, private lift foyers & 32nd-level infinity pool',
+  },
+  {
+    project: 'Chandrarang The Embercrest',
+    microMarket: 'Wakad',
+    configurations: '3 & 4 BHK Residences',
+    positioning: 'Inland Wakad luxury high-rise positioning',
+  },
+  {
+    project: 'Divya Austin Aurus',
+    microMarket: 'Wakad',
+    configurations: '3 & 4 BHK Layouts',
+    positioning: 'Urban Wakad residential cluster',
+  },
+  {
+    project: 'PK Canopus & Paranjape Broadway',
+    microMarket: 'Wakad',
+    configurations: '3 & 4 BHK Apartments',
+    positioning: 'Established Wakad gated residential developments',
+  },
+  {
+    project: 'Saheel Luxton & Kasturi Epitome',
+    microMarket: 'Wakad',
+    configurations: '3 & 4 BHK Luxury Flats',
+    positioning: 'Contemporary Wakad lifestyle towers',
+  },
+  {
+    project: 'Mantra Meridian & VTP Luxe',
+    microMarket: 'Balewadi & Mahalunge',
+    configurations: '3 & 4 BHK Residences',
+    positioning: 'Adjacent Balewadi–Mahalunge corridor options vs. Central Wakad riverfront',
+  },
+];

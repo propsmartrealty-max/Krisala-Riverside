@@ -3,6 +3,7 @@ import {
   COMPARISON_ROWS,
   LAUNCH_CONTENT_ARTICLES,
   LAUNCH_MILESTONES,
+  WAKAD_PROJECT_COMPARISONS,
   WEST_PUNE_7_MARKET_COMPARISON,
   WEST_PUNE_UPGRADE_PLAYBOOKS,
 } from '../data/launchContentPlan';
@@ -247,6 +248,45 @@ export function LaunchContentHub({ onOpenInquiry }: LaunchContentHubProps) {
                     </tr>
                   );
                 })}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        {/* Wakad & West Pune Project Comparison Table */}
+        <div className="rounded-3xl bg-white border border-[#E2DDD3] shadow-xs overflow-hidden">
+          <div className="px-6 sm:px-8 py-6 border-b border-[#E2DDD3]">
+            <span className="text-[10px] uppercase tracking-[0.22em] text-[#C5A059] font-semibold">
+              Wakad &amp; West Pune Project Comparison
+            </span>
+            <h3 className="font-serif text-2xl sm:text-3xl text-[#0E1619] mt-0.5">
+              How Krisala Riverside Compares with Top Wakad &amp; Balewadi Projects
+            </h3>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full text-left border-collapse">
+              <thead>
+                <tr className="bg-[#F7F5F0] text-[11px] uppercase tracking-[0.16em] text-[#5D6B68] border-b border-[#E2DDD3]">
+                  <th className="py-4 px-6 font-semibold">Project</th>
+                  <th className="py-4 px-5 font-semibold">Micro-Market</th>
+                  <th className="py-4 px-5 font-semibold">Configurations</th>
+                  <th className="py-4 px-6 font-semibold">Key Positioning</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[#E2DDD3]/70 text-xs sm:text-sm">
+                {WAKAD_PROJECT_COMPARISONS.map((row, idx) => (
+                  <tr
+                    key={row.project}
+                    className={idx === 0 ? 'bg-[#0E1619] text-white' : 'hover:bg-[#F7F5F0]/60'}
+                  >
+                    <td className={`py-4 px-6 font-serif text-base font-medium ${idx === 0 ? 'text-[#DEC185]' : 'text-[#0E1619]'}`}>
+                      {row.project}
+                    </td>
+                    <td className={`py-4 px-5 ${idx === 0 ? 'text-white/90' : 'text-[#3D494C]'}`}>{row.microMarket}</td>
+                    <td className={`py-4 px-5 ${idx === 0 ? 'text-white font-medium' : 'text-[#3D494C]'}`}>{row.configurations}</td>
+                    <td className={`py-4 px-6 ${idx === 0 ? 'text-[#DEC185]' : 'text-[#3D494C]'}`}>{row.positioning}</td>
+                  </tr>
+                ))}
               </tbody>
             </table>
           </div>

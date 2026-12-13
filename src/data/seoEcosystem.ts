@@ -219,6 +219,29 @@ export const WEST_PUNE_3_4_BHK_MATRIX: KeywordClusterGroup[] = [
   },
 ];
 
+export interface WestPune14MarketRow {
+  location: string;
+  kw3Bhk: string;
+  kw4Bhk: string;
+}
+
+export const WEST_PUNE_14_LOCATIONS: WestPune14MarketRow[] = [
+  { location: 'Wakad (Central)', kw3Bhk: '3 BHK luxury Wakad', kw4Bhk: '4 BHK luxury Wakad' },
+  { location: 'Baner', kw3Bhk: 'Luxury 3 BHK flats Baner', kw4Bhk: 'Luxury 4 BHK flats Baner' },
+  { location: 'Balewadi', kw3Bhk: 'Premium 3 BHK Balewadi', kw4Bhk: 'Premium 4 BHK Balewadi' },
+  { location: 'Hinjewadi', kw3Bhk: 'Luxury 3 BHK Hinjewadi', kw4Bhk: 'Luxury 4 BHK Hinjewadi' },
+  { location: 'Mahalunge', kw3Bhk: '3 BHK flats Mahalunge', kw4Bhk: '4 BHK flats Mahalunge' },
+  { location: 'Tathawade', kw3Bhk: 'Premium 3 BHK Tathawade', kw4Bhk: 'Premium 4 BHK Tathawade' },
+  { location: 'Punawale', kw3Bhk: '3 BHK flats Punawale', kw4Bhk: '4 BHK flats Punawale' },
+  { location: 'Pimple Nilakh', kw3Bhk: 'Luxury 3 BHK Pimple Nilakh', kw4Bhk: 'Luxury 4 BHK Pimple Nilakh' },
+  { location: 'Pimple Saudagar', kw3Bhk: 'Premium 3 BHK Pimple Saudagar', kw4Bhk: 'Premium 4 BHK Pimple Saudagar' },
+  { location: 'Aundh', kw3Bhk: 'Luxury 3 BHK Aundh', kw4Bhk: 'Luxury 4 BHK Aundh' },
+  { location: 'Bavdhan', kw3Bhk: 'Premium 3 BHK Bavdhan', kw4Bhk: 'Premium 4 BHK Bavdhan' },
+  { location: 'Kothrud', kw3Bhk: 'Luxury 3 BHK Kothrud', kw4Bhk: 'Luxury 4 BHK Kothrud' },
+  { location: 'Sus', kw3Bhk: '3 BHK flats Sus Pune', kw4Bhk: '4 BHK flats Sus Pune' },
+  { location: 'Ravet', kw3Bhk: 'Premium 3 BHK Ravet', kw4Bhk: 'Premium 4 BHK Ravet' },
+];
+
 export interface FaqItem {
   question: string;
   answer: string;
@@ -369,5 +392,17 @@ export const SEO_FAQS: FaqItem[] = [
     question: 'What are all the Krisala Developers projects across Wakad, Tathawade, and Punawale in Pune West?',
     answer:
       'Krisala Developers’ Pune West residential portfolio includes Krisala Riverside (Central Wakad, 3 & 4 BHK Riverfront), 41 Presidency Towers (Wakad), Krisala 41 Luxovert, Krisala Aventis, Krisala 41 Cosmo, Krisala 41 Elite (Tathawade), and Krisala 41 Zillenia (Punawale).',
+  },
+  {
+    topic: 'Wakad Market',
+    question: 'Which is better for buying a luxury 3 or 4 BHK home in West Pune — Baner or Central Wakad?',
+    answer:
+      'Central Wakad offers 20–30% larger usable carpet areas, faster 5–7 minute access to Hinjewadi IT Park and the Mumbai–Pune Expressway, and unobstructed Mula Riverfront living at Krisala Riverside compared to denser, higher-PSF Baner pockets.',
+  },
+  {
+    topic: 'Pune Real Estate',
+    question: 'What is the price of luxury 3 BHK and 4 BHK flats in Wakad Central near Hinjewadi IT Park?',
+    answer:
+      'At Krisala Riverside in Wakad Central, large 3 BHK residences (1,505 sq.ft. total usable) start at ₹1.85 Cr* onwards, 3.5 BHK + Study residences (1,840 sq.ft.) start at ₹2.28 Cr* onwards, and 4 BHK Sky Villas (2,620 sq.ft.) start at ₹3.35 Cr* onwards.',
   },
 ];

@@ -61,6 +61,54 @@ const PROGRAMMATIC_ROUTES = [
     description:
       'Upgrade from older Aundh, Pimple Nilakh & Pimple Saudagar flats to 4.5-acre Mula Riverfront 3 & 4 BHK Sky Villas at Krisala Riverside, Wakad Central.',
   },
+  {
+    slug: 'krisala-riverside-wakad',
+    title: 'Krisala Riverside Wakad Pune | Price, Floor Plans & Location',
+    description:
+      'Explore Krisala Riverside Wakad, Pune: 3 & 4 BHK riverfront flats, floor plans, 40+ amenities, Mula Riverfront location, pricing & priority booking.',
+  },
+  {
+    slug: 'luxury-3-bhk-flats-wakad',
+    title: 'Luxury 3 BHK Flats in Wakad Pune | Krisala Riverside',
+    description:
+      'Buy luxury 3 BHK & 3.5 BHK flats in Central Wakad (1,505–1,840 sq.ft.) with private river decks, clubhouse & Hinjewadi connectivity from ₹1.85 Cr*.',
+  },
+  {
+    slug: 'luxury-4-bhk-flats-wakad',
+    title: 'Luxury 4 BHK Flats in Wakad Pune | Krisala Sky Villas',
+    description:
+      'Ultra-luxury 4 BHK apartments in Wakad Central: 2,620 sq.ft. usable, 2 residences per floor, 11.6-ft ceilings & 340 sq.ft. deck from ₹3.35 Cr*.',
+  },
+  {
+    slug: 'luxury-apartments-west-pune',
+    title: 'Luxury Apartments in West Pune | Krisala Riverside Wakad',
+    description:
+      'Discover ultra-luxury riverfront apartments in West Pune across Wakad, Baner, Balewadi, Hinjewadi, Aundh, Tathawade & Pimple Nilakh.',
+  },
+  {
+    slug: '3-bhk-flats-west-pune',
+    title: '3 BHK Flats in West Pune | Wakad, Baner & Hinjewadi Homes',
+    description:
+      'Spacious 3 BHK luxury apartments in West Pune with cantilevered river decks, private lift foyers & 7-minute Hinjewadi IT Park connectivity.',
+  },
+  {
+    slug: '4-bhk-flats-west-pune',
+    title: '4 BHK Flats in West Pune | Riverfront Sky Villas Wakad',
+    description:
+      'Exclusive 4 BHK luxury homes in West Pune featuring 2,280 sq.ft. carpet, dual master suites & 32nd-level heated infinity pool in Wakad Central.',
+  },
+  {
+    slug: 'luxury-projects-wakad',
+    title: 'Best Luxury Residential Projects in Wakad | Krisala Riverside',
+    description:
+      'Compare top luxury residential projects in Wakad Central: 4.5-acre Mula Riverfront living, 78% open greens & 40+ amenities at Krisala Riverside.',
+  },
+  {
+    slug: 'premium-projects-baner-balewadi',
+    title: 'Premium Projects Near Baner & Balewadi | Wakad Riverfront',
+    description:
+      'Explore premium 3 & 4 BHK residences 8 mins from Balewadi High Street & Baner with larger floor plates and Mula Riverfront views in Wakad Central.',
+  },
 ];
 
 function escapeHtml(str) {
