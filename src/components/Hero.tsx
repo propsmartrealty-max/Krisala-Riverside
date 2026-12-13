@@ -34,6 +34,9 @@ export function Hero({ onOpenInquiry }: HeroProps) {
           </div>
 
           <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl font-normal leading-[1.03] tracking-[-0.01em] text-white mb-6">
+            <span className="block text-xl sm:text-2xl tracking-[0.14em] uppercase text-[#DEC185] font-sans font-medium mb-2">
+              Krisala Riverside, Wakad Central
+            </span>
             Where the River Meets{' '}
             <span className="italic text-shimmer-gold">Architectural Stillness.</span>
           </h1>
