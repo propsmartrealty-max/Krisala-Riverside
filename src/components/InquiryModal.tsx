@@ -120,7 +120,7 @@ export function InquiryModal({ isOpen, context, onClose }: InquiryModalProps) {
           ) : (
             <>
               <div className="mb-6">
-                <span className="text-[11px] uppercase tracking-[0.24em] text-[#C5A059] font-semibold">
+                <span className="text-[11px] uppercase tracking-[0.24em] text-[#855F18] font-semibold">
                   Krisala Riverside · Wakad
                 </span>
                 <h3 className="font-serif text-3xl text-[#0E1619] mt-1">{context}</h3>

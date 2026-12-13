@@ -77,7 +77,15 @@
     <meta name="twitter:image" content="https://krisalariverside.in/images/hero-twilight.jpg" />
 
     <!-- Preload LCP Hero Asset & Non-Blocking Fonts -->
-    <link rel="preload" as="image" href="/images/hero-twilight.webp" type="image/webp" fetchpriority="high" />
+    <link
+      rel="preload"
+      as="image"
+      href="/images/hero-twilight.webp"
+      imagesrcset="/images/hero-twilight-mobile.webp 800w, /images/hero-twilight.webp 1440w"
+      imagesizes="100vw"
+      type="image/webp"
+      fetchpriority="high"
+    />
     <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
     <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />

@@ -43,7 +43,7 @@ export function LocationSection() {
 
             {/* Riverfront Address Card */}
             <div className="p-6 rounded-2xl bg-white border border-[#E2DDD3] space-y-3 shadow-xs">
-              <div className="flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-[#C5A059] font-semibold">
+              <div className="flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-[#855F18] font-semibold">
                 <Navigation className="w-4 h-4" />
                 Experience Center Address
               </div>

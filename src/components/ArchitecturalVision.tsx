@@ -72,7 +72,7 @@ export function ArchitecturalVision() {
               key={pillar.code}
               className="p-7 rounded-2xl bg-white border border-[#E2DDD3] hover:border-[#C5A059] transition-colors shadow-xs"
             >
-              <span className="font-serif text-2xl text-[#C5A059] block mb-4">
+              <span className="font-serif text-2xl text-[#855F18] block mb-4">
                 {pillar.code}
               </span>
               <h3 className="font-serif text-xl font-medium text-[#0E1619] mb-2.5">

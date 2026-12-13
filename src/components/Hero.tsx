@@ -12,6 +12,8 @@ export function Hero({ onOpenInquiry }: HeroProps) {
       <div className="absolute inset-0">
         <img
           src="/images/hero-twilight.webp"
+          srcSet="/images/hero-twilight-mobile.webp 800w, /images/hero-twilight.webp 1440w"
+          sizes="100vw"
           alt="Krisala Riverside Wakad Twin Luxury Towers at Twilight"
           width={1600}
           height={900}

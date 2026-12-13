@@ -99,7 +99,7 @@ export function SeoEcosystemSection({ onOpenInquiry }: SeoEcosystemSectionProps)
         <article className="grid lg:grid-cols-12 gap-8 lg:gap-12 p-6 sm:p-10 rounded-3xl bg-[#F7F5F0] border border-[#E2DDD3]">
           <div className="lg:col-span-7 space-y-6">
             <div>
-              <span className="text-[11px] uppercase tracking-[0.22em] text-[#C5A059] font-semibold">
+              <span className="text-[11px] uppercase tracking-[0.22em] text-[#855F18] font-semibold">
                 {current.eyebrow}
               </span>
               <h3 className="font-serif text-2xl sm:text-4xl text-[#0E1619] mt-1.5">
@@ -169,7 +169,7 @@ export function SeoEcosystemSection({ onOpenInquiry }: SeoEcosystemSectionProps)
         <div className="mt-14 pt-12 border-t border-[#E2DDD3]">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-8">
             <div>
-              <span className="text-[11px] uppercase tracking-[0.24em] text-[#C5A059] font-semibold">
+              <span className="text-[11px] uppercase tracking-[0.24em] text-[#855F18] font-semibold">
                 Krisala Developers Footprint
               </span>
               <h3 className="font-serif text-2xl sm:text-3xl text-[#0E1619] mt-1">
@@ -211,7 +211,7 @@ export function SeoEcosystemSection({ onOpenInquiry }: SeoEcosystemSectionProps)
                     <div className="flex items-center justify-between gap-2">
                       <span
                         className={`inline-flex items-center gap-1 text-[10px] uppercase tracking-[0.18em] font-semibold ${
-                          isFlagship ? 'text-[#DEC185]' : 'text-[#C5A059]'
+                          isFlagship ? 'text-[#DEC185]' : 'text-[#855F18]'
                         }`}
                       >
                         <MapPin className="w-3 h-3" />
@@ -281,7 +281,7 @@ export function SeoEcosystemSection({ onOpenInquiry }: SeoEcosystemSectionProps)
                 className="p-6 rounded-2xl bg-[#F7F5F0] border border-[#E2DDD3] space-y-4"
               >
                 <div>
-                  <span className="text-[10px] uppercase tracking-[0.2em] text-[#C5A059] font-semibold">
+                  <span className="text-[10px] uppercase tracking-[0.2em] text-[#855F18] font-semibold">
                     {group.category}
                   </span>
                   <h4 className="font-serif text-xl text-[#0E1619] mt-1 leading-snug">
@@ -324,7 +324,7 @@ export function SeoEcosystemSection({ onOpenInquiry }: SeoEcosystemSectionProps)
                 >
                   <div className="font-serif text-lg text-[#0E1619] font-medium">{loc.location}</div>
                   <div className="text-[11px] text-[#5D6B68] mt-1">{loc.kw3Bhk}</div>
-                  <div className="text-[11px] text-[#C5A059] font-medium">{loc.kw4Bhk}</div>
+                  <div className="text-[11px] text-[#855F18] font-medium">{loc.kw4Bhk}</div>
                 </button>
               ))}
             </div>
