@@ -203,6 +203,20 @@ export const WEST_PUNE_3_4_BHK_MATRIX: KeywordClusterGroup[] = [
       'Krisala Developers Pune Completed & Ongoing',
     ],
   },
+  {
+    category: 'High-End Luxury · Entire Pune',
+    headline: 'Ultra-Luxury Real Estate & Bespoke Sky Villas in Pune',
+    terms: [
+      'Ultra-Luxury Real Estate in Pune',
+      'Luxury Homes ₹2 Cr to ₹4 Cr in Pune',
+      'Private Elevator Foyer Apartments Pune',
+      'Italian Travertine Luxury Residences Pune',
+      'Riverfront Sky Villas & Penthouses Pune',
+      'Wakad New Launch Ultra-Luxury Towers',
+      'NRI Luxury Real Estate Investment Pune',
+      'Low-Density Boutique Luxury Homes Pune',
+    ],
+  },
 ];
 
 export interface FaqItem {

@@ -5,8 +5,13 @@ const INDEX_URLS = [
   'https://krisalariverside.in/',
   'https://krisalariverside.in/3-bhk-wakad-central/',
   'https://krisalariverside.in/4-bhk-sky-villa-wakad/',
+  'https://krisalariverside.in/wakad-new-launch-luxury-homes/',
+  'https://krisalariverside.in/pune-luxury-real-estate/',
+  'https://krisalariverside.in/krisala-riverside-price-floor-plan/',
   'https://krisalariverside.in/krisala-developers-pune/',
   'https://krisalariverside.in/west-pune-luxury-homes/',
+  'https://krisalariverside.in/hinjewadi-baner-balewadi-luxury-homes/',
+  'https://krisalariverside.in/aundh-pimple-nilakh-pimple-saudagar-upgrade/',
 ];
 const SITEMAPS = [
   'https://krisalariverside.in/sitemap-index.xml',
