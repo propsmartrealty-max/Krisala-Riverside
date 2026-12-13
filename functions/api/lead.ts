@@ -110,6 +110,9 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
       headers: {
         'Content-Type': 'application/json',
         Accept: 'application/json',
+        Origin: 'https://krisalariverside.in',
+        Referer: 'https://krisalariverside.in/',
+        'User-Agent': 'KrisalaRiverside-LeadRouter/1.0',
       },
       body: JSON.stringify({
         _subject: `New Krisala Riverside Wakad Enquiry [${referenceId}] — ${config}`,
