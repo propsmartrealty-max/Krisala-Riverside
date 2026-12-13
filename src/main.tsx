@@ -3,8 +3,10 @@ import { createRoot, hydrateRoot } from 'react-dom/client';
 import './index.css';
 import { App } from './App';
 import { initAnalytics } from './utils/analytics';
+import { initDynamicFavicon } from './utils/dynamicFavicon';
 
 initAnalytics();
+initDynamicFavicon();
 
 const rootEl = document.getElementById('root')!;
 const app = (
