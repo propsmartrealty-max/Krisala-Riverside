@@ -13,7 +13,7 @@ export function FaqSection() {
     >
       <div className="max-w-4xl mx-auto px-6 lg:px-10">
         <div className="text-center space-y-3 mb-12">
-          <span className="text-[11px] uppercase tracking-[0.26em] text-[#C5A059] font-semibold">
+          <span className="text-[11px] uppercase tracking-[0.26em] text-[#855F18] font-semibold">
             Buyer &amp; Investor Guide
           </span>
           <h2 id="faq-heading" className="font-serif text-3xl sm:text-5xl text-[#0E1619]">
@@ -40,7 +40,7 @@ export function FaqSection() {
                   className="w-full px-6 py-5 text-left flex items-center justify-between gap-4 cursor-pointer hover:bg-[#F7F5F0]/50 transition-colors"
                 >
                   <div>
-                    <span className="text-[10px] uppercase tracking-[0.2em] text-[#C5A059] font-semibold block mb-1">
+                    <span className="text-[10px] uppercase tracking-[0.2em] text-[#855F18] font-semibold block mb-1">
                       {faq.topic}
                     </span>
                     <h3 className="font-serif text-lg sm:text-xl text-[#0E1619] font-medium">

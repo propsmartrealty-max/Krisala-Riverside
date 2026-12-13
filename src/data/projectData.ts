@@ -62,7 +62,7 @@ export const RESIDENCE_PLANS: ResidencePlan[] = [
       { label: 'Suite III (Studio / Kids)', dimensions: "12'0\" × 10'6\"" },
       { label: 'Modular Chef Kitchen + Utility', dimensions: "12'6\" × 9'6\"" },
     ],
-    image: '/images/living-riverview.jpg',
+    image: '/images/living-riverview.webp',
   },
   {
     id: '3bhk-riverfront',
@@ -89,7 +89,7 @@ export const RESIDENCE_PLANS: ResidencePlan[] = [
       { label: 'Bedroom II & III', dimensions: "13'6\" × 11'6\"" },
       { label: 'Gourmet Kitchen + Dry Balcony', dimensions: "13'6\" × 10'0\"" },
     ],
-    image: '/images/hero-twilight.jpg',
+    image: '/images/hero-twilight.webp',
   },
   {
     id: '4bhk-sky-villa',
@@ -116,7 +116,7 @@ export const RESIDENCE_PLANS: ResidencePlan[] = [
       { label: 'Suites III & IV', dimensions: "13'6\" × 12'0\"" },
       { label: 'Show Kitchen + Wet Kitchen', dimensions: "16'0\" × 11'0\"" },
     ],
-    image: '/images/infinity-club.jpg',
+    image: '/images/infinity-club.webp',
   },
 ];
 
@@ -125,7 +125,7 @@ export const AMENITY_CATEGORIES: AmenityCategory[] = [
     id: 'sky-club',
     title: 'The Horizon Sky Club',
     tagline: '32nd-level rooftop sanctuary suspended above Wakad',
-    image: '/images/infinity-club.jpg',
+    image: '/images/infinity-club.webp',
     items: [
       { name: 'Temperature-Controlled Infinity Pool', detail: 'Heated lap & leisure pool overlooking the river bend' },
       { name: 'Sunken Sunset Firepit Lounge', detail: 'Private cabanas & curated evening seating' },
@@ -137,7 +137,7 @@ export const AMENITY_CATEGORIES: AmenityCategory[] = [
     id: 'riverfront',
     title: 'Mula Riverfront Promenade',
     tagline: '450 meters of private landscaped waterfront',
-    image: '/images/riverfront-promenade.jpg',
+    image: '/images/riverfront-promenade.webp',
     items: [
       { name: 'Elevated Stone Boardwalk', detail: 'Traffic-free morning jog & sunset stroll path' },
       { name: 'Zen Reflecting Water Courts', detail: 'Sculptural olive groves & meditation pavilions' },
@@ -149,7 +149,7 @@ export const AMENITY_CATEGORIES: AmenityCategory[] = [
     id: 'wellness',
     title: 'The Atelier Wellness & Spa',
     tagline: 'Restorative rituals curated for mind & body',
-    image: '/images/living-riverview.jpg',
+    image: '/images/living-riverview.webp',
     items: [
       { name: 'Technogym Performance Studio', detail: 'AI-guided strength, cardio & pilates reformer zone' },
       { name: 'Hydrotherapy & Himalayan Salt Sauna', detail: 'Separate men’s & women’s thermal suites' },

@@ -46,7 +46,7 @@ export function PrivateViewingSection() {
       {/* Subtle Background Image */}
       <div className="absolute inset-0 opacity-20">
         <img
-          src="/images/riverfront-promenade.jpg"
+          src="/images/riverfront-promenade.webp"
           alt="Mula Riverfront Promenade at Krisala Riverside Wakad"
           width={1600}
           height={900}
@@ -132,42 +132,45 @@ export function PrivateViewingSection() {
 
                   <div className="grid sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-[11px] uppercase tracking-[0.16em] text-white/65 mb-1.5">
+                      <label htmlFor="pv-name" className="block text-[11px] uppercase tracking-[0.16em] text-white/85 mb-1.5">
                         Your Name
                       </label>
                       <input
+                        id="pv-name"
                         required
                         type="text"
                         value={name}
                         onChange={(e) => setName(e.target.value)}
                         placeholder="Full Name"
-                        className="w-full px-4 py-3 rounded-xl bg-[#0E1619] border border-white/15 focus:border-[#C5A059] focus:outline-none text-sm text-white placeholder:text-white/35"
+                        className="w-full px-4 py-3 rounded-xl bg-[#0E1619] border border-white/20 focus:border-[#C5A059] focus:outline-none text-sm text-white placeholder:text-white/55"
                       />
                     </div>
                     <div>
-                      <label className="block text-[11px] uppercase tracking-[0.16em] text-white/65 mb-1.5">
+                      <label htmlFor="pv-phone" className="block text-[11px] uppercase tracking-[0.16em] text-white/85 mb-1.5">
                         Phone Number
                       </label>
                       <input
+                        id="pv-phone"
                         required
                         type="tel"
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
                         placeholder="+91 98XXX XXXXX"
-                        className="w-full px-4 py-3 rounded-xl bg-[#0E1619] border border-white/15 focus:border-[#C5A059] focus:outline-none text-sm text-white placeholder:text-white/35"
+                        className="w-full px-4 py-3 rounded-xl bg-[#0E1619] border border-white/20 focus:border-[#C5A059] focus:outline-none text-sm text-white placeholder:text-white/55"
                       />
                     </div>
                   </div>
 
                   <div className="grid sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-[11px] uppercase tracking-[0.16em] text-white/65 mb-1.5">
+                      <label htmlFor="pv-unit" className="block text-[11px] uppercase tracking-[0.16em] text-white/85 mb-1.5">
                         Residence Interest
                       </label>
                       <select
+                        id="pv-unit"
                         value={unitType}
                         onChange={(e) => setUnitType(e.target.value)}
-                        className="w-full px-4 py-3 rounded-xl bg-[#0E1619] border border-white/15 focus:border-[#C5A059] focus:outline-none text-sm text-white"
+                        className="w-full px-4 py-3 rounded-xl bg-[#0E1619] border border-white/20 focus:border-[#C5A059] focus:outline-none text-sm text-white"
                       >
                         <option>The Atelier 3 BHK</option>
                         <option>The Promenade 3.5 BHK</option>
@@ -175,17 +178,18 @@ export function PrivateViewingSection() {
                       </select>
                     </div>
                     <div>
-                      <label className="block text-[11px] uppercase tracking-[0.16em] text-white/65 mb-1.5">
+                      <label htmlFor="pv-date" className="block text-[11px] uppercase tracking-[0.16em] text-white/85 mb-1.5">
                         Preferred Date
                       </label>
                       <div className="relative">
                         <input
+                          id="pv-date"
                           type="date"
                           value={visitDate}
                           onChange={(e) => setVisitDate(e.target.value)}
-                          className="w-full px-4 py-3 rounded-xl bg-[#0E1619] border border-white/15 focus:border-[#C5A059] focus:outline-none text-sm text-white"
+                          className="w-full px-4 py-3 rounded-xl bg-[#0E1619] border border-white/20 focus:border-[#C5A059] focus:outline-none text-sm text-white"
                         />
-                        <Calendar className="w-4 h-4 text-white/40 absolute right-3.5 top-3.5 pointer-events-none" />
+                        <Calendar className="w-4 h-4 text-white/65 absolute right-3.5 top-3.5 pointer-events-none" />
                       </div>
                     </div>
                   </div>

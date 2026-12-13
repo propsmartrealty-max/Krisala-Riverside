@@ -307,7 +307,7 @@ export function SeoEcosystemSection({ onOpenInquiry }: SeoEcosystemSectionProps)
           {/* 14-Location West Pune 3 & 4 BHK Matrix */}
           <div className="mt-10 rounded-3xl bg-[#F7F5F0] border border-[#E2DDD3] overflow-hidden">
             <div className="px-6 py-5 border-b border-[#E2DDD3]">
-              <span className="text-[10px] uppercase tracking-[0.22em] text-[#C5A059] font-semibold">
+              <span className="text-[10px] uppercase tracking-[0.22em] text-[#855F18] font-semibold">
                 14 West Pune Residential Hubs
               </span>
               <h4 className="font-serif text-xl sm:text-2xl text-[#0E1619] mt-0.5">

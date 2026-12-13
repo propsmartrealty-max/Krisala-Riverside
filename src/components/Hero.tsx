@@ -11,7 +11,7 @@ export function Hero({ onOpenInquiry }: HeroProps) {
       {/* Background Twilight Render */}
       <div className="absolute inset-0">
         <img
-          src="/images/hero-twilight.jpg"
+          src="/images/hero-twilight.webp"
           alt="Krisala Riverside Wakad Twin Luxury Towers at Twilight"
           width={1600}
           height={900}
@@ -73,7 +73,7 @@ export function Hero({ onOpenInquiry }: HeroProps) {
               <div className="font-serif text-2xl sm:text-3xl text-[#DEC185] font-medium">
                 {stat.value}
               </div>
-              <div className="text-xs uppercase tracking-[0.16em] text-white/65">
+              <div className="text-xs uppercase tracking-[0.16em] text-white/85">
                 {stat.label}
               </div>
             </div>

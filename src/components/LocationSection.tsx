@@ -101,7 +101,7 @@ export function LocationSection() {
                   className="p-5 rounded-2xl bg-white border border-[#E2DDD3] hover:border-[#C5A059] transition-colors flex flex-col justify-between gap-4"
                 >
                   <div>
-                    <span className="text-[10px] uppercase tracking-[0.2em] text-[#C5A059] font-semibold">
+                    <span className="text-[10px] uppercase tracking-[0.2em] text-[#855F18] font-semibold">
                       {item.category}
                     </span>
                     <h3 className="font-serif text-xl text-[#0E1619] mt-1 leading-snug">

@@ -131,10 +131,11 @@ export function InquiryModal({ isOpen, context, onClose }: InquiryModalProps) {
 
               <form onSubmit={handleSubmit} className="space-y-4">
                 <div>
-                  <label className="block text-[11px] uppercase tracking-[0.16em] text-[#5D6B68] mb-1.5 font-medium">
+                  <label htmlFor="inq-name" className="block text-[11px] uppercase tracking-[0.16em] text-[#3D494C] mb-1.5 font-medium">
                     Full Name
                   </label>
                   <input
+                    id="inq-name"
                     required
                     type="text"
                     value={name}
@@ -146,10 +147,11 @@ export function InquiryModal({ isOpen, context, onClose }: InquiryModalProps) {
 
                 <div className="grid sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-[11px] uppercase tracking-[0.16em] text-[#5D6B68] mb-1.5 font-medium">
+                    <label htmlFor="inq-phone" className="block text-[11px] uppercase tracking-[0.16em] text-[#3D494C] mb-1.5 font-medium">
                       Mobile Number
                     </label>
                     <input
+                      id="inq-phone"
                       required
                       type="tel"
                       value={phone}
@@ -159,10 +161,11 @@ export function InquiryModal({ isOpen, context, onClose }: InquiryModalProps) {
                     />
                   </div>
                   <div>
-                    <label className="block text-[11px] uppercase tracking-[0.16em] text-[#5D6B68] mb-1.5 font-medium">
+                    <label htmlFor="inq-email" className="block text-[11px] uppercase tracking-[0.16em] text-[#3D494C] mb-1.5 font-medium">
                       Email Address
                     </label>
                     <input
+                      id="inq-email"
                       required
                       type="email"
                       value={email}

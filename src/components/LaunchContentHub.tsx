@@ -55,7 +55,7 @@ export function LaunchContentHub({ onOpenInquiry }: LaunchContentHubProps) {
         <div className="rounded-3xl bg-white border border-[#E2DDD3] shadow-xs overflow-hidden">
           <div className="px-6 sm:px-8 py-6 border-b border-[#E2DDD3] flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <div>
-              <span className="text-[10px] uppercase tracking-[0.22em] text-[#C5A059] font-semibold">
+              <span className="text-[10px] uppercase tracking-[0.22em] text-[#855F18] font-semibold">
                 2026 New Launch Inventory Matrix
               </span>
               <h3 className="font-serif text-2xl sm:text-3xl text-[#0E1619] mt-0.5">
