@@ -1,9 +1,9 @@
 # ==============================================================================
-# Krisala Riverside, Central Wakad — Full Search & AI Model Crawler Whitelist
+# Krisala Riverside, Central Wakad — Enterprise Search & AI Crawler Whitelist
 # Canonical: https://krisalariverside.in/
 # ==============================================================================
 
-# --- Google Search, Gemini, AI Overviews & Inspection ---
+# --- Google Search, Images, News, Video, Gemini, Inspection & Ads ---
 User-agent: Googlebot
 Allow: /
 
@@ -25,13 +25,31 @@ Allow: /
 User-agent: GoogleOther-Image
 Allow: /
 
+User-agent: GoogleOther-Video
+Allow: /
+
 User-agent: Google-InspectionTool
+Allow: /
+
+User-agent: Google-Read-Aloud
+Allow: /
+
+User-agent: Storebot-Google
 Allow: /
 
 User-agent: AdsBot-Google
 Allow: /
 
+User-agent: AdsBot-Google-Mobile
+Allow: /
+
 User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: APIs-Google
+Allow: /
+
+User-agent: FeedFetcher-Google
 Allow: /
 
 # --- Microsoft Bing, Yahoo & DuckDuckGo ---
@@ -96,7 +114,7 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-# --- Meta AI, xAI / Grok, Amazon, Cohere, Mistral, You.com & Global Engines ---
+# --- Meta AI, xAI / Grok, Amazon, Cohere, Mistral & Global Engines ---
 User-agent: meta-externalagent
 Allow: /
 
@@ -148,9 +166,12 @@ Allow: /
 # --- Default Rule ---
 User-agent: *
 Allow: /
+Allow: /images/
+Allow: /assets/
 Disallow: /api/
 Disallow: /admin/
 
 Sitemap: https://krisalariverside.in/sitemap-index.xml
 Sitemap: https://krisalariverside.in/sitemap.xml
+Sitemap: https://krisalariverside.in/sitemap-images.xml
 # AI Knowledge Base: https://krisalariverside.in/llms.txt | https://krisalariverside.in/llms-full.txt

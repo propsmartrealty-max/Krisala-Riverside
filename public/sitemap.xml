@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://krisalariverside.in/</loc>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://krisalariverside.in/" />
@@ -9,73 +8,75 @@
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://krisalariverside.in/images/hero-twilight.jpg</image:loc>
-      <image:title>Krisala Riverside Central Wakad 3 and 4 BHK Luxury Riverfront Towers</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://krisalariverside.in/images/living-riverview.jpg</image:loc>
-      <image:title>Krisala Riverside Wakad 4 BHK Living Room and River Deck</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://krisalariverside.in/images/infinity-club.jpg</image:loc>
-      <image:title>Krisala Riverside Rooftop Infinity Pool and Sky Club</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://krisalariverside.in/images/riverfront-promenade.jpg</image:loc>
-      <image:title>Mula Riverfront Promenade at Krisala Riverside Wakad</image:title>
-    </image:image>
   </url>
   <url>
     <loc>https://krisalariverside.in/3-bhk-wakad-central/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://krisalariverside.in/3-bhk-wakad-central/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krisalariverside.in/3-bhk-wakad-central/" />
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://krisalariverside.in/4-bhk-sky-villa-wakad/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://krisalariverside.in/4-bhk-sky-villa-wakad/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krisalariverside.in/4-bhk-sky-villa-wakad/" />
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://krisalariverside.in/wakad-new-launch-luxury-homes/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://krisalariverside.in/wakad-new-launch-luxury-homes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krisalariverside.in/wakad-new-launch-luxury-homes/" />
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://krisalariverside.in/pune-luxury-real-estate/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://krisalariverside.in/pune-luxury-real-estate/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krisalariverside.in/pune-luxury-real-estate/" />
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://krisalariverside.in/krisala-riverside-price-floor-plan/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://krisalariverside.in/krisala-riverside-price-floor-plan/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krisalariverside.in/krisala-riverside-price-floor-plan/" />
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://krisalariverside.in/krisala-developers-pune/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://krisalariverside.in/krisala-developers-pune/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krisalariverside.in/krisala-developers-pune/" />
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://krisalariverside.in/west-pune-luxury-homes/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://krisalariverside.in/west-pune-luxury-homes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krisalariverside.in/west-pune-luxury-homes/" />
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://krisalariverside.in/hinjewadi-baner-balewadi-luxury-homes/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://krisalariverside.in/hinjewadi-baner-balewadi-luxury-homes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krisalariverside.in/hinjewadi-baner-balewadi-luxury-homes/" />
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://krisalariverside.in/aundh-pimple-nilakh-pimple-saudagar-upgrade/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://krisalariverside.in/aundh-pimple-nilakh-pimple-saudagar-upgrade/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://krisalariverside.in/aundh-pimple-nilakh-pimple-saudagar-upgrade/" />
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
