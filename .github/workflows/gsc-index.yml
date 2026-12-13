@@ -1,0 +1,31 @@
+name: Search Engine & GSC Auto-Index
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  notify-search-engines:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Wait for Cloudflare Pages deployment
+        run: sleep 35
+
+      - name: Notify Google Search Console & Indexing API
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+        run: node scripts/gsc-notify.mjs
+
+      - name: Ping IndexNow (Bing & Yahoo)
+        run: |
+          curl -fsS -X POST https://api.indexnow.org/indexnow \
+            -H "Content-Type: application/json" \
+            -d '{"host":"krisalariverside.in","key":"krisala2026indexnow","keyLocation":"https://krisalariverside.in/krisala2026indexnow.txt","urlList":["https://krisalariverside.in/","https://krisalariverside.in/sitemap-index.xml","https://krisalariverside.in/sitemap.xml","https://krisalariverside.in/sitemap-images.xml","https://krisalariverside.in/llms.txt","https://krisalariverside.in/llms-full.txt"]}'

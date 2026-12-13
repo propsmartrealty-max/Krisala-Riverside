@@ -1,0 +1,80 @@
+import crypto from 'node:crypto';
+
+const SITE_URL = 'https://krisalariverside.in/';
+const SITEMAPS = [
+  'https://krisalariverside.in/sitemap-index.xml',
+  'https://krisalariverside.in/sitemap.xml',
+  'https://krisalariverside.in/sitemap-images.xml',
+];
+
+function b64url(input) {
+  return Buffer.from(input).toString('base64url');
+}
+
+async function getAccessToken(sa) {
+  const now = Math.floor(Date.now() / 1000);
+  const header = b64url(JSON.stringify({ alg: 'RS256', typ: 'JWT' }));
+  const claim = b64url(
+    JSON.stringify({
+      iss: sa.client_email,
+      scope:
+        'https://www.googleapis.com/auth/webmasters https://www.googleapis.com/auth/indexing',
+      aud: 'https://oauth2.googleapis.com/token',
+      exp: now + 3600,
+      iat: now,
+    })
+  );
+  const signature = crypto
+    .createSign('RSA-SHA256')
+    .update(`${header}.${claim}`)
+    .sign(sa.private_key, 'base64url');
+
+  const res = await fetch('https://oauth2.googleapis.com/token', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: new URLSearchParams({
+      grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer',
+      assertion: `${header}.${claim}.${signature}`,
+    }),
+  });
+  const data = await res.json();
+  if (!data.access_token) {
+    throw new Error(`OAuth token exchange failed: ${JSON.stringify(data)}`);
+  }
+  return data.access_token;
+}
+
+async function main() {
+  const rawJson = process.env.GSC_SERVICE_ACCOUNT_JSON;
+  if (!rawJson) {
+    console.log('GSC_SERVICE_ACCOUNT_JSON not set; skipping GSC API notification.');
+    return;
+  }
+
+  const sa = JSON.parse(rawJson);
+  const token = await getAccessToken(sa);
+  const headers = {
+    Authorization: `Bearer ${token}`,
+    'Content-Type': 'application/json',
+  };
+
+  for (const sm of SITEMAPS) {
+    const res = await fetch(
+      `https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(SITE_URL)}/sitemaps/${encodeURIComponent(sm)}`,
+      { method: 'PUT', headers }
+    );
+    console.log(`GSC Sitemap ${sm} -> ${res.status}`);
+  }
+
+  const idxRes = await fetch('https://indexing.googleapis.com/v3/urlNotifications:publish', {
+    method: 'POST',
+    headers,
+    body: JSON.stringify({ url: SITE_URL, type: 'URL_UPDATED' }),
+  });
+  console.log(`Google Indexing API -> ${idxRes.status}`);
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});
