@@ -4,58 +4,91 @@ interface KrisalaLogoProps {
 
 export function KrisalaLogo({ compact = false }: KrisalaLogoProps) {
   return (
-    <div className="inline-flex items-center gap-3 shrink-0 group">
+    <div className="inline-flex items-center gap-3.5 shrink-0 group select-none">
       <svg
-        viewBox="0 0 48 48"
-        width={compact ? 34 : 40}
-        height={compact ? 34 : 40}
-        className="shrink-0 transition-transform duration-500 group-hover:scale-105"
+        viewBox="0 0 64 64"
+        width={compact ? 38 : 46}
+        height={compact ? 38 : 46}
+        className="shrink-0 transition-transform duration-700 ease-out group-hover:scale-105"
         aria-hidden="true"
       >
         <defs>
-          <linearGradient id="krisalaGold" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#DEC185" />
-            <stop offset="50%" stopColor="#C5A059" />
-            <stop offset="100%" stopColor="#9E7B3B" />
+          <linearGradient id="krisalaChampagne" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#FFF2CE" />
+            <stop offset="35%" stopColor="#DEC185" />
+            <stop offset="70%" stopColor="#C5A059" />
+            <stop offset="100%" stopColor="#8E6B2A" />
+          </linearGradient>
+          <linearGradient id="krisalaObsidian" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stopColor="#162328" />
+            <stop offset="100%" stopColor="#091012" />
           </linearGradient>
         </defs>
-        <rect
-          x="2"
-          y="2"
-          width="44"
-          height="44"
-          rx="12"
-          fill="#0E1619"
-          stroke="url(#krisalaGold)"
-          strokeWidth="1.5"
+
+        {/* Faceted Architectural Octagon Crest */}
+        <polygon
+          points="16,3 48,3 61,16 61,48 48,61 16,61 3,48 3,16"
+          fill="url(#krisalaObsidian)"
+          stroke="url(#krisalaChampagne)"
+          strokeWidth="1.4"
         />
-        {/* Architectural Tower Pillar + K Monogram */}
+        <polygon
+          points="18,6.5 46,6.5 57.5,18 57.5,46 46,57.5 18,57.5 6.5,46 6.5,18"
+          fill="none"
+          stroke="url(#krisalaChampagne)"
+          strokeWidth="0.6"
+          strokeOpacity="0.45"
+        />
+
+        {/* Twin Architectural Spires + Serif K Monogram */}
         <path
-          d="M15 12V36M15 24L27 12M19 20L28 32"
-          stroke="url(#krisalaGold)"
-          strokeWidth="2.4"
+          d="M21 15V44M27 18V41M27 30L42 15M31.5 25.5L43 43"
+          stroke="url(#krisalaChampagne)"
+          strokeWidth="2.1"
           strokeLinecap="round"
           strokeLinejoin="round"
           fill="none"
         />
-        {/* Flowing Mula River Wave */}
+        {/* Crown Apex Diamond */}
+        <polygon points="32,10.5 34.2,12.7 32,14.9 29.8,12.7" fill="#FFF2CE" opacity="0.9" />
+
+        {/* Dual Mula River Horizon Waves */}
         <path
-          d="M11 35.5C16.5 32.5 22.5 38.5 28 35.5C31.5 33.6 34.5 34.2 37 35.5"
-          stroke="#DEC185"
-          strokeWidth="1.6"
+          d="M14 47.5C21 44.5 27 50.5 34 47.5C40 44.9 45 45.8 50 47.8"
+          stroke="url(#krisalaChampagne)"
+          strokeWidth="1.4"
           strokeLinecap="round"
           fill="none"
-          opacity="0.9"
+        />
+        <path
+          d="M18 51.5C24 49.4 30 53.6 36 51.5C40.5 49.9 44 50.4 47 51.6"
+          stroke="#DEC185"
+          strokeWidth="0.9"
+          strokeLinecap="round"
+          fill="none"
+          opacity="0.7"
         />
       </svg>
 
       <div className="flex flex-col leading-none">
-        <span className="font-serif text-lg sm:text-xl tracking-[0.16em] uppercase text-white font-semibold whitespace-nowrap">
-          Krisala <span className="text-[#DEC185] font-normal">Riverside</span>
-        </span>
-        {!compact && (
-          <span className="text-[9px] sm:text-[10px] tracking-[0.3em] uppercase text-[#C5A059] font-medium mt-1 whitespace-nowrap">
-            Wakad Central · Pune
+        <div className="flex items-baseline gap-2 whitespace-nowrap">
+          <span className="font-serif text-base sm:text-lg tracking-[0.26em] uppercase text-white font-semibold">
+            Krisala
+          </span>
+          <span className="font-serif italic text-base sm:text-lg tracking-[0.12em] text-[#DEC185] font-normal">
+            Riverside
+          </span>
+        </div>
+        {!compact ? (
+          <div className="flex items-center gap-2 mt-1.5">
+            <span className="h-px w-4 bg-[#C5A059]/70" />
+            <span className="text-[9px] tracking-[0.34em] uppercase text-[#C5A059] font-medium whitespace-nowrap">
+              Wakad Central · Pune
+            </span>
+          </div>
+        ) : (
+          <span className="text-[8.5px] tracking-[0.32em] uppercase text-[#C5A059]/90 font-medium mt-1 whitespace-nowrap">
+            Wakad Central
           </span>
         )}
       </div>
