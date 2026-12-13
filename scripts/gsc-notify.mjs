@@ -1,6 +1,13 @@
 import crypto from 'node:crypto';
 
 const SITE_URL = 'https://krisalariverside.in/';
+const INDEX_URLS = [
+  'https://krisalariverside.in/',
+  'https://krisalariverside.in/3-bhk-wakad-central/',
+  'https://krisalariverside.in/4-bhk-sky-villa-wakad/',
+  'https://krisalariverside.in/krisala-developers-pune/',
+  'https://krisalariverside.in/west-pune-luxury-homes/',
+];
 const SITEMAPS = [
   'https://krisalariverside.in/sitemap-index.xml',
   'https://krisalariverside.in/sitemap.xml',
@@ -66,12 +73,14 @@ async function main() {
     console.log(`GSC Sitemap ${sm} -> ${res.status}`);
   }
 
-  const idxRes = await fetch('https://indexing.googleapis.com/v3/urlNotifications:publish', {
-    method: 'POST',
-    headers,
-    body: JSON.stringify({ url: SITE_URL, type: 'URL_UPDATED' }),
-  });
-  console.log(`Google Indexing API -> ${idxRes.status}`);
+  for (const url of INDEX_URLS) {
+    const idxRes = await fetch('https://indexing.googleapis.com/v3/urlNotifications:publish', {
+      method: 'POST',
+      headers,
+      body: JSON.stringify({ url, type: 'URL_UPDATED' }),
+    });
+    console.log(`Google Indexing API ${url} -> ${idxRes.status}`);
+  }
 }
 
 main().catch((err) => {

@@ -26,6 +26,11 @@
 - **Wakad Luxury Homes Coverage**: Central Wakad, Bhujbal Chowk, Wakad Chowk Metro Road, Phoenix Mall of the Millennium, Datta Mandir Road, Kaspate Wasti, Wakad–Hinjewadi Bridge, and Mula Riverfront.
 - **Common Buyer Queries**: Krisala Riverside price, Krisala Riverside floor plan, Krisala Riverside brochure, Krisala 3 & 4 BHK Wakad, Krisala Developers Pune projects, Krisala sample flat tour.
 
-## Full Knowledge Base
+## Full Knowledge Base & Programmatic Routes
 - Detailed specifications, FAQs, and Pune corridor comparisons: https://krisalariverside.in/llms-full.txt
-- XML Sitemap: https://krisalariverside.in/sitemap.xml
+- 3 BHK Luxury Flats in Wakad Central: https://krisalariverside.in/3-bhk-wakad-central/
+- 4 BHK Sky Villas in Wakad Central: https://krisalariverside.in/4-bhk-sky-villa-wakad/
+- Krisala Developers Pune Ecosystem: https://krisalariverside.in/krisala-developers-pune/
+- West Pune 7-Market Luxury Benchmark: https://krisalariverside.in/west-pune-luxury-homes/
+- Google Product / Property Catalog Feed: https://krisalariverside.in/google-shopping-feed.xml
+- XML Sitemap Index: https://krisalariverside.in/sitemap-index.xml

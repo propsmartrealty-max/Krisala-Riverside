@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+  <channel>
+    <title>Krisala Riverside, Wakad Central — Luxury 3 &amp; 4 BHK Residences</title>
+    <link>https://krisalariverside.in/</link>
+    <description>Official property &amp; unit catalog for Krisala Riverside, Wakad Central, Pune West by Krisala Developers.</description>
+    <item>
+      <g:id>KR-WKD-3BHK-ATELIER</g:id>
+      <g:title>The Atelier 3 BHK Luxury Riverfront Apartment — Krisala Riverside, Wakad Central</g:title>
+      <g:description>Corner cross-ventilated 3 BHK residence (1,340 sq.ft. carpet + 165 sq.ft. cantilevered river deck = 1,505 sq.ft. total usable) overlooking the Mula River in Wakad Central, Pune.</g:description>
+      <g:link>https://krisalariverside.in/3-bhk-wakad-central/</g:link>
+      <g:image_link>https://krisalariverside.in/images/living-riverview.jpg</g:image_link>
+      <g:additional_image_link>https://krisalariverside.in/images/hero-twilight.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>18500000 INR</g:price>
+      <g:brand>Krisala Developers</g:brand>
+      <g:condition>new</g:condition>
+      <g:mpn>KRISALA-RIVERSIDE-3BHK</g:mpn>
+      <g:product_type>Real Estate &gt; Luxury Apartments &gt; 3 BHK &gt; Wakad Central, Pune</g:product_type>
+    </item>
+    <item>
+      <g:id>KR-WKD-35BHK-PROMENADE</g:id>
+      <g:title>The Promenade 3.5 BHK + Study Riverfront Residence — Krisala Riverside, Wakad Central</g:title>
+      <g:description>Expansive waterfront 3.5 BHK + Study layout (1,620 sq.ft. carpet + 220 sq.ft. wrap-around river deck = 1,840 sq.ft. total usable) with 270-degree Mula River views in Wakad Central, Pune.</g:description>
+      <g:link>https://krisalariverside.in/3-bhk-wakad-central/</g:link>
+      <g:image_link>https://krisalariverside.in/images/hero-twilight.jpg</g:image_link>
+      <g:additional_image_link>https://krisalariverside.in/images/living-riverview.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>22800000 INR</g:price>
+      <g:brand>Krisala Developers</g:brand>
+      <g:condition>new</g:condition>
+      <g:mpn>KRISALA-RIVERSIDE-35BHK</g:mpn>
+      <g:product_type>Real Estate &gt; Luxury Apartments &gt; 3.5 BHK &gt; Wakad Central, Pune</g:product_type>
+    </item>
+    <item>
+      <g:id>KR-WKD-4BHK-SOVEREIGN</g:id>
+      <g:title>The Sovereign 4 BHK Sky Villa — Krisala Riverside, Wakad Central</g:title>
+      <g:description>Palatial single-level 4 BHK Sky Villa (2,280 sq.ft. carpet + 340 sq.ft. sky verandah deck = 2,620 sq.ft. total usable), 2 per floor, 11.6-ft clear ceiling height in Wakad Central, Pune West.</g:description>
+      <g:link>https://krisalariverside.in/4-bhk-sky-villa-wakad/</g:link>
+      <g:image_link>https://krisalariverside.in/images/infinity-club.jpg</g:image_link>
+      <g:additional_image_link>https://krisalariverside.in/images/living-riverview.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>33500000 INR</g:price>
+      <g:brand>Krisala Developers</g:brand>
+      <g:condition>new</g:condition>
+      <g:mpn>KRISALA-RIVERSIDE-4BHK</g:mpn>
+      <g:product_type>Real Estate &gt; Luxury Sky Villas &gt; 4 BHK &gt; Wakad Central, Pune</g:product_type>
+    </item>
+  </channel>
+</rss>
