@@ -20,6 +20,16 @@ const INDEX_URLS = [
   'https://krisalariverside.in/4-bhk-flats-west-pune/',
   'https://krisalariverside.in/luxury-projects-wakad/',
   'https://krisalariverside.in/premium-projects-baner-balewadi/',
+  'https://krisalariverside.in/luxury-3-bhk-flats-baner/',
+  'https://krisalariverside.in/luxury-4-bhk-flats-baner/',
+  'https://krisalariverside.in/luxury-flats-balewadi-high-street/',
+  'https://krisalariverside.in/luxury-3-bhk-4-bhk-hinjewadi/',
+  'https://krisalariverside.in/3-bhk-4-bhk-flats-tathawade-punawale/',
+  'https://krisalariverside.in/krisala-riverside-brochure-floor-plan/',
+  'https://krisalariverside.in/krisala-riverside-vs-wakad-projects/',
+  'https://krisalariverside.in/nri-luxury-property-investment-wakad/',
+  'https://krisalariverside.in/river-view-flats-wakad-pune/',
+  'https://krisalariverside.in/ready-sky-deck-apartments-pune-west/',
 ];
 const SITEMAPS = [
   'https://krisalariverside.in/sitemap-index.xml',

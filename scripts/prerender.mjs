@@ -160,6 +160,96 @@ const PROGRAMMATIC_ROUTES = [
     description:
       'Explore premium 3 & 4 BHK residences 8 mins from Balewadi High Street & Baner with larger floor plates and Mula Riverfront views in Wakad Central.',
   },
+  {
+    slug: 'luxury-3-bhk-flats-baner',
+    h1Eyebrow: 'Baner Upgrade · 3 BHK Riverfront',
+    h1Headline: 'Luxury 3 BHK Flats Near',
+    h1Accent: 'Baner, Pune West.',
+    title: 'Luxury 3 BHK Flats Near Baner (₹1.85 Cr*) | Krisala Riverside',
+    description:
+      'Compare Baner 3 BHK prices vs Krisala Riverside Wakad Central: 1,505–1,840 sq.ft. usable, private river deck & 10 mins to Baner. Book site visit: 7744009295.',
+  },
+  {
+    slug: 'luxury-4-bhk-flats-baner',
+    h1Eyebrow: 'Baner Upgrade · 4 BHK Sky Villas',
+    h1Headline: 'Luxury 4 BHK Sky Villas',
+    h1Accent: 'Near Baner & Wakad.',
+    title: 'Luxury 4 BHK Flats Near Baner (₹3.35 Cr*) | Krisala Sky Villas',
+    description:
+      'Sovereign 4 BHK Sky Villas 10 mins from Baner: 2,620 sq.ft. usable, 2 per floor, private lift foyer & 340 sq.ft. sky verandah at Krisala Riverside.',
+  },
+  {
+    slug: 'luxury-flats-balewadi-high-street',
+    h1Eyebrow: '8 Mins to Balewadi High Street',
+    h1Headline: '3 & 4 BHK Luxury Near',
+    h1Accent: 'Balewadi High Street.',
+    title: 'Luxury 3 & 4 BHK Near Balewadi High Street | Krisala Wakad',
+    description:
+      '8 mins to Balewadi High Street: 4.5-acre Mula Riverfront 3 & 4 BHK luxury homes in Central Wakad with 78% open greens & 32nd-level infinity pool.',
+  },
+  {
+    slug: 'luxury-3-bhk-4-bhk-hinjewadi',
+    h1Eyebrow: '7 Mins to Hinjewadi IT Park',
+    h1Headline: '3 & 4 BHK Luxury Near',
+    h1Accent: 'Hinjewadi IT Park.',
+    title: 'Luxury 3 & 4 BHK Flats Near Hinjewadi Phase 1, 2 & 3 | Wakad',
+    description:
+      '7 mins from Hinjewadi IT Park: spacious 3 BHK (₹1.85 Cr*) & 4 BHK Sky Villas (₹3.35 Cr*) in Central Wakad with private decks & direct highway access.',
+  },
+  {
+    slug: '3-bhk-4-bhk-flats-tathawade-punawale',
+    h1Eyebrow: 'Tathawade · Punawale · Wakad Belt',
+    h1Headline: 'Flagship 3 & 4 BHK Over',
+    h1Accent: 'Tathawade & Punawale.',
+    title: '3 & 4 BHK Luxury Flats Near Tathawade & Punawale | Krisala',
+    description:
+      'Upgrade from Tathawade & Punawale to Central Wakad’s Mula Riverfront flagship: 1,340–2,280 sq.ft. carpet 3 & 4 BHK homes by Krisala Developers.',
+  },
+  {
+    slug: 'krisala-riverside-brochure-floor-plan',
+    h1Eyebrow: 'Official Digital Brochure & Plans',
+    h1Headline: 'Krisala Riverside Wakad',
+    h1Accent: 'Brochure & Price Sheet.',
+    title: 'Krisala Riverside Wakad Brochure PDF, Floor Plans & Price List',
+    description:
+      'Download Krisala Riverside Wakad official brochure, 2D floor plans (3 BHK, 3.5 BHK, 4 BHK Sky Villa) & priority launch price list. Call +91 77440 09295.',
+  },
+  {
+    slug: 'krisala-riverside-vs-wakad-projects',
+    h1Eyebrow: 'Wakad Luxury Comparison Guide',
+    h1Headline: 'Krisala Riverside vs.',
+    h1Accent: 'Top Wakad Projects.',
+    title: 'Krisala Riverside vs Austin Aurus, Broadway & Luxton Wakad',
+    description:
+      'Unbiased comparison: Krisala Riverside Central Wakad vs Chandrarang Embercrest, Austin Aurus, PK Canopus, Paranjape Broadway, Saheel Luxton & Kasturi.',
+  },
+  {
+    slug: 'nri-luxury-property-investment-wakad',
+    h1Eyebrow: 'NRI & HNI Wealth Desk · Pune West',
+    h1Headline: 'NRI Luxury Real Estate',
+    h1Accent: 'Investment in Wakad.',
+    title: 'NRI Luxury 3 & 4 BHK Investment in Wakad Pune | Krisala',
+    description:
+      'High-yield NRI investment in Central Wakad: 4.5-acre Mula Riverfront 3 & 4 BHK homes near Hinjewadi IT Park & Pune Metro with strong rental demand.',
+  },
+  {
+    slug: 'river-view-flats-wakad-pune',
+    h1Eyebrow: '270° Mula Riverfront Living',
+    h1Headline: 'River View 3 & 4 BHK',
+    h1Accent: 'Flats in Central Wakad.',
+    title: 'Mula River View 3 & 4 BHK Flats in Wakad | Private Decks',
+    description:
+      'Wake up to permanent 270° Mula River views in Central Wakad: 450m landscaped riverfront promenade, cantilevered sky decks & 40+ luxury amenities.',
+  },
+  {
+    slug: 'ready-sky-deck-apartments-pune-west',
+    h1Eyebrow: 'Cantilevered Sky Decks · Pune West',
+    h1Headline: 'Private Sky Deck Homes',
+    h1Accent: 'in West Pune, Wakad.',
+    title: 'Private Sky Deck 3 & 4 BHK Apartments in Pune West | Wakad',
+    description:
+      '3 & 4 BHK apartments in Pune West with 165–340 sq.ft. cantilevered private sky decks, 11.6-ft ceilings & private elevator foyers at Krisala Riverside.',
+  },
 ];
 
 function escapeHtml(str) {
@@ -221,6 +311,18 @@ async function prerender() {
       .replace(
         /<meta\s+property="og:description"\s+content="[^"]*"\s*\/>/,
         `<meta property="og:description" content="${safeDesc}" />`
+      )
+      .replace(
+        /<meta\s+name="twitter:title"\s+content="[^"]*"\s*\/>/,
+        `<meta name="twitter:title" content="${safeTitle}" />`
+      )
+      .replace(
+        /<meta\s+name="twitter:description"\s+content="[^"]*"\s*\/>/,
+        `<meta name="twitter:description" content="${safeDesc}" />`
+      )
+      .replace(
+        /"@type": "BreadcrumbList",[\s\S]*?\]/,
+        `"@type": "BreadcrumbList",\n            "@id": "${canonicalUrl}#breadcrumb",\n            "itemListElement": [\n              { "@type": "ListItem", "position": 1, "name": "Krisala Riverside", "item": "https://krisalariverside.in/" },\n              { "@type": "ListItem", "position": 2, "name": ${JSON.stringify(route.h1Eyebrow)}, "item": "${canonicalUrl}" }\n            ]`
       )
       .replace(
         /"@type": "WebPage",\s*"@id": "https:\/\/krisalariverside\.in\/#webpage",\s*"url": "https:\/\/krisalariverside\.in\/"/,
