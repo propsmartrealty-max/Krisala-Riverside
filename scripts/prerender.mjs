@@ -158,6 +158,10 @@ async function prerender() {
       .replace(
         /<meta\s+property="og:description"\s+content="[^"]*"\s*\/>/,
         `<meta property="og:description" content="${safeDesc}" />`
+      )
+      .replace(
+        /"@type": "WebPage",\s*"@id": "https:\/\/krisalariverside\.in\/#webpage",\s*"url": "https:\/\/krisalariverside\.in\/"/,
+        `"@type": "WebPage",\n            "@id": "${canonicalUrl}#webpage",\n            "url": "${canonicalUrl}"`
       );
 
     const routeDir = path.join(distDir, route.slug);
