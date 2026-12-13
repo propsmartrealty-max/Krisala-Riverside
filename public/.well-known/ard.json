@@ -1,25 +1,25 @@
 {
   "entries": [
     {
-      "identifier": "krisala-riverside-llms",
+      "identifier": "urn:air:krisalariverside.in:llms-txt",
       "displayName": "Krisala Riverside Wakad Knowledge Base",
       "type": "text/plain",
       "url": "https://krisalariverside.in/llms.txt"
     },
     {
-      "identifier": "krisala-riverside-llms-full",
+      "identifier": "urn:air:krisalariverside.in:llms-full",
       "displayName": "Krisala Riverside Complete Architectural Dossier",
       "type": "text/plain",
       "url": "https://krisalariverside.in/llms-full.txt"
     },
     {
-      "identifier": "krisala-riverside-catalog",
+      "identifier": "urn:air:krisalariverside.in:catalog-feed",
       "displayName": "Krisala Riverside 3 & 4 BHK Residences Feed",
       "type": "application/rss+xml",
       "url": "https://krisalariverside.in/google-shopping-feed.xml"
     },
     {
-      "identifier": "krisala-riverside-sitemap",
+      "identifier": "urn:air:krisalariverside.in:sitemap-index",
       "displayName": "Krisala Riverside Sitemap Index",
       "type": "application/xml",
       "url": "https://krisalariverside.in/sitemap-index.xml"
