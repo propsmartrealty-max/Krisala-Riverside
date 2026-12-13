@@ -11,6 +11,7 @@ import { FaqSection } from './components/FaqSection';
 import { PrivateViewingSection } from './components/PrivateViewingSection';
 import { InquiryModal } from './components/InquiryModal';
 import { FloatingConcierge } from './components/FloatingConcierge';
+import { SiteFooter } from './components/SiteFooter';
 import { Reveal } from './components/Reveal';
 
 export function App() {
@@ -42,6 +43,7 @@ export function App() {
         <Reveal><FaqSection /></Reveal>
         <Reveal><PrivateViewingSection /></Reveal>
       </main>
+      <SiteFooter />
       <InquiryModal
         isOpen={modalOpen}
         context={modalContext}

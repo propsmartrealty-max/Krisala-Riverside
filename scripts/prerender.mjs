@@ -171,7 +171,19 @@ function escapeHtml(str) {
 }
 
 async function prerender() {
-  const template = fs.readFileSync(indexPath, 'utf-8');
+  let template = fs.readFileSync(indexPath, 'utf-8');
+
+  // Inline Vite-generated CSS to eliminate render-blocking stylesheet requests on FCP/LCP
+  const cssMatch = template.match(/<link rel="stylesheet"[^>]*href="(\/assets\/[^"]+\.css)"[^>]*>/);
+  if (cssMatch) {
+    const cssFilePath = path.join(distDir, cssMatch[1].replace(/^\//, ''));
+    if (fs.existsSync(cssFilePath)) {
+      const cssContent = fs.readFileSync(cssFilePath, 'utf-8');
+      template = template.replace(cssMatch[0], `<style>${cssContent}</style>`);
+      console.log(`Inlined ${cssContent.length} bytes of CSS (${cssMatch[1]})`);
+    }
+  }
+
   const { render } = await import(pathToFileURL(serverEntry).href);
   const appHtml = render();
 
