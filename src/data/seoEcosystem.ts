@@ -405,4 +405,16 @@ export const SEO_FAQS: FaqItem[] = [
     answer:
       'At Krisala Riverside in Wakad Central, large 3 BHK residences (1,505 sq.ft. total usable) start at ₹1.85 Cr* onwards, 3.5 BHK + Study residences (1,840 sq.ft.) start at ₹2.28 Cr* onwards, and 4 BHK Sky Villas (2,620 sq.ft.) start at ₹3.35 Cr* onwards.',
   },
+  {
+    topic: 'Wakad Market',
+    question: 'Which is the best luxury residential project in Wakad for large 3 & 4 BHK homes?',
+    answer:
+      'Krisala Riverside in Central Wakad stands out for its 4.5-acre Mula Riverfront parcel, 78% open landscaped greens, low-density 2–4 homes per floor, private elevator foyers, and 32nd-level heated infinity pool.',
+  },
+  {
+    topic: 'Pune Real Estate',
+    question: 'What is the best residential location near Hinjewadi IT Park for families and CXOs?',
+    answer:
+      'Central Wakad (near Bhujbal Chowk and Mula Riverfront Road) is widely preferred because it sits just 7 minutes from Hinjewadi Phase 1 while offering immediate access to Phoenix Mall of the Millennium, Wakad Chowk Metro, top schools, and the Mumbai–Pune Expressway.',
+  },
 ];

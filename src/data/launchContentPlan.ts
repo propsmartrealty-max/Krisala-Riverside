@@ -321,6 +321,12 @@ export const WAKAD_PROJECT_COMPARISONS: WakadCompetitorRow[] = [
     positioning: 'Contemporary Wakad lifestyle towers',
   },
   {
+    project: 'Highness Wakad & Kalpataru Exquisite',
+    microMarket: 'Wakad',
+    configurations: '3 & 4 BHK Residential Towers',
+    positioning: 'Premium Wakad family communities compared against Mula Riverfront living',
+  },
+  {
     project: 'Mantra Meridian & VTP Luxe',
     microMarket: 'Balewadi & Mahalunge',
     configurations: '3 & 4 BHK Residences',
