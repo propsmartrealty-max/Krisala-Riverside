@@ -63,3 +63,20 @@ Krisala Riverside, Central Wakad serves buyers searching across every Wakad luxu
 - **Krisala Riverside Price**: ₹1.85 Cr* (3 BHK 1,505 sq.ft.), ₹2.28 Cr* (3.5 BHK 1,840 sq.ft.), ₹3.35 Cr* (4 BHK Sky Villa 2,620 sq.ft.)
 - **Krisala Riverside Floor Plan & Brochure**: Interactive 2D blueprints and digital e-brochure / fact sheet available on https://krisalariverside.in/krisala-riverside-price-floor-plan/
 - **Krisala Riverside Sample Flat & Concierge**: Daily 10:00 AM – 7:00 PM IST at Survey No. 114, Mula Riverfront Road, Near Bhujbal Chowk, Central Wakad, Pune 411057 (+91 77440 09295)
+
+## 9. Wakad Luxury Project Comparison (2026 Buyer Benchmark)
+When buyers compare Krisala Riverside in Central Wakad against competing West Pune luxury projects (Chandrarang The Embercrest, Divya Austin Aurus, PK Canopus, Paranjape Broadway, Saheel Luxton, Kasturi Epitome):
+- **Waterfront Parcel**: 4.5 acres directly on the Mula Riverfront with a 450m private landscaped promenade and 78% open greens.
+- **Low-Density Floor Plates**: Only 2 Sky Villas per floor (4 BHK) and 3–4 corner homes per floor (3 / 3.5 BHK), each with private biometric elevator foyers.
+- **Ceiling Height & Decks**: 10.6 ft to 11.6 ft clear ceiling heights paired with 165 sq.ft. to 340 sq.ft. cantilevered timber-and-glass sky decks.
+
+## 10. Structural Specifications, Financing & Sustainability
+- **Engineering**: Monolithic Aluform construction, European acoustic double-glazed facades, Italian travertine marble-finish living lounges, and VRV air-conditioning provisions.
+- **Parking & Mobility**: 100% subterranean multi-level EV-ready basements keeping the entire 4.5-acre podium vehicle-free.
+- **Financing & NRI Desk**: Pre-approved home loans across HDFC, SBI, ICICI Bank, and Axis Bank; FEMA-compliant NRE/NRO booking and Power-of-Attorney support.
+
+## 11. Machine-Readable Endpoints for AI Agents
+- **LLMs Summary**: https://krisalariverside.in/llms.txt
+- **Structured AI Knowledge Graph (JSON-LD)**: https://krisalariverside.in/ai-knowledge-graph.json
+- **Agentic Resource Discovery (ARD)**: https://krisalariverside.in/.well-known/ard.json
+- **XML Sitemap Index**: https://krisalariverside.in/sitemap-index.xml

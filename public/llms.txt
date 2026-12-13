@@ -4,22 +4,30 @@
 
 Key project details: Survey No. 114, Mula Riverfront Road, Near Bhujbal Chowk, Central Wakad, Pune 411057 (+91 77440 09295, propsmartrealty@gmail.com).
 
-## Primary Pages
+## Primary Project Pages
 
 - [Krisala Riverside Home](https://krisalariverside.in/): Overview, 3 & 4 BHK configurations, 40+ amenities, connectivity, and private viewing booking.
+- [Krisala Riverside Wakad Guide](https://krisalariverside.in/krisala-riverside-wakad/): Complete project details, location advantages, and booking.
 - [3 BHK Luxury Flats in Wakad Central](https://krisalariverside.in/3-bhk-wakad-central/): 1,340 sq.ft. carpet + 165 sq.ft. cantilevered river deck (1,505 sq.ft. total usable).
 - [4 BHK Sky Villas in Wakad Central](https://krisalariverside.in/4-bhk-sky-villa-wakad/): 2,280 sq.ft. carpet + 340 sq.ft. sky verandah deck (2,620 sq.ft. total usable), 2 per floor.
 - [Price List & 2D Floor Plans](https://krisalariverside.in/krisala-riverside-price-floor-plan/): Unit-wise carpet area breakdown, dimensions, and e-brochure.
+- [Brochure PDF & Floor Plans](https://krisalariverside.in/krisala-riverside-brochure-floor-plan/): Official digital brochure and priority launch price sheet.
 - [Digital E-Brochure](https://krisalariverside.in/krisala-riverside-wakad-brochure.html): Printable fact sheet for 3 & 4 BHK residences.
 
-## West Pune & Krisala Ecosystem
+## West Pune, Comparisons & Krisala Ecosystem
 
 - [Krisala Developers Pune Portfolio](https://krisalariverside.in/krisala-developers-pune/): Complete directory across Wakad, Tathawade, Punawale, Ravet, Kiwale, Hinjewadi, and Balewadi.
+- [Krisala Riverside vs Wakad Projects](https://krisalariverside.in/krisala-riverside-vs-wakad-projects/): Comparison vs. Austin Aurus, Paranjape Broadway, Saheel Luxton, PK Canopus, Embercrest & Kasturi Epitome.
 - [West Pune 7-Market Luxury Benchmark](https://krisalariverside.in/west-pune-luxury-homes/): Comparison across Wakad Central, Baner, Balewadi, Aundh, Hinjewadi, Pimple Nilakh, and Pimple Saudagar.
 - [Wakad New Launch Luxury Homes](https://krisalariverside.in/wakad-new-launch-luxury-homes/): Priority EOI window and allotment milestones.
+- [Luxury 3 BHK Flats Near Baner](https://krisalariverside.in/luxury-3-bhk-flats-baner/): Larger carpet area & riverfront value 10 mins from Baner.
+- [Luxury 3 & 4 BHK Near Hinjewadi IT Park](https://krisalariverside.in/luxury-3-bhk-4-bhk-hinjewadi/): 7-minute commute to Hinjewadi Phase 1, 2 & 3.
+- [NRI Luxury Investment in Wakad](https://krisalariverside.in/nri-luxury-property-investment-wakad/): FEMA-compliant NRE/NRO acquisition & GCC leasing yields.
 
 ## Feeds & Machine-Readable Resources
 
-- [Complete Knowledge Dossier](https://krisalariverside.in/llms-full.txt): Extended architectural, connectivity, and portfolio reference.
+- [Complete Knowledge Dossier](https://krisalariverside.in/llms-full.txt): Extended architectural, connectivity, comparison, and portfolio reference.
+- [Structured AI Knowledge Graph](https://krisalariverside.in/ai-knowledge-graph.json): Machine-readable JSON-LD entity graph for RAG & LLM grounding.
+- [Agentic Resource Discovery (ARD)](https://krisalariverside.in/.well-known/ard.json): Standard ARD manifest for autonomous agents.
 - [Property & Unit Catalog Feed](https://krisalariverside.in/google-shopping-feed.xml): RSS 2.0 product catalog with INR pricing.
 - [XML Sitemap Index](https://krisalariverside.in/sitemap-index.xml): Canonical pages and image sitemap.

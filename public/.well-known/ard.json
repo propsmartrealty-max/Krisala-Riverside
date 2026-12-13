@@ -23,6 +23,12 @@
       "displayName": "Krisala Riverside Sitemap Index",
       "type": "application/xml",
       "url": "https://krisalariverside.in/sitemap-index.xml"
+    },
+    {
+      "identifier": "urn:air:krisalariverside.in:ai-knowledge-graph",
+      "displayName": "Krisala Riverside Structured AI Knowledge Graph",
+      "type": "application/ld+json",
+      "url": "https://krisalariverside.in/ai-knowledge-graph.json"
     }
   ]
 }

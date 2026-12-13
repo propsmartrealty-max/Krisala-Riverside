@@ -59,3 +59,8 @@
   Cache-Control: public, max-age=3600
   Content-Type: application/json; charset=utf-8
   X-Robots-Tag: all
+
+/ai-knowledge-graph.json
+  Cache-Control: public, max-age=3600
+  Content-Type: application/ld+json; charset=utf-8
+  X-Robots-Tag: all
