@@ -1,6 +1,8 @@
 export interface LaunchGuideArticle {
   slug: string;
   intentTag: string;
+  readTime: string;
+  publishedDate: string;
   headline: string;
   summary: string;
   keyPoints: string[];
@@ -47,8 +49,10 @@ export const LAUNCH_MILESTONES: LaunchMilestone[] = [
 export const LAUNCH_CONTENT_ARTICLES: LaunchGuideArticle[] = [
   {
     slug: '3-bhk-new-launch-wakad',
-    intentTag: 'New Launch · 3 BHK Wakad',
-    headline: 'Why Krisala Riverside Leads 3 BHK New Launches in Wakad, Pune',
+    intentTag: 'New Launch · 3 BHK Wakad Central',
+    readTime: '4 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'Why Krisala Riverside Leads 3 BHK New Launches in Wakad Central, Pune',
     summary:
       'Most new residential launches in Wakad pack 6 to 8 apartments per floor in high-density clusters. Krisala Riverside breaks the mold with only 2 to 4 corner-ventilated residences per floor, private biometric lift foyers, and a 165–220 sq.ft. cantilevered river deck.',
     keyPoints: [
@@ -60,7 +64,9 @@ export const LAUNCH_CONTENT_ARTICLES: LaunchGuideArticle[] = [
   {
     slug: '4-bhk-sky-villa-pune-west',
     intentTag: 'Ultra-Luxury · 4 BHK Sky Villa',
-    headline: 'The Sovereign 4 BHK Sky Villa: Redefining Waterfront Living in Pune West',
+    readTime: '5 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'The Sovereign 4 BHK Sky Villa: Redefining Waterfront Living in West Pune',
     summary:
       'Designed for multi-generational families and CXO buyers relocating from Baner, Aundh, and Mumbai, the 4 BHK Sky Villa offers 2,620 sq.ft. of total usable space with three-side open river & sky views and a 34-ft wrap-around verandah deck.',
     keyPoints: [
@@ -71,10 +77,12 @@ export const LAUNCH_CONTENT_ARTICLES: LaunchGuideArticle[] = [
   },
   {
     slug: 'wakad-new-launch-roi-vs-baner',
-    intentTag: 'Investment & ROI Guide',
-    headline: 'New Launch Capital Appreciation: Wakad Riverfront vs. Baner & Balewadi',
+    intentTag: 'Investment & ROI · West Pune',
+    readTime: '5 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'New Launch Capital Appreciation: Wakad Central Riverfront vs. Baner & Balewadi',
     summary:
-      'Entering at the launch phase of a rare riverfront parcel in Wakad captures early-stage price appreciation while benefiting from Pune West’s strongest rental catchment—Hinjewadi IT Park, Balewadi Business Corridor, and Phoenix Mall of the Millennium.',
+      'Entering at the launch phase of a rare riverfront parcel in Wakad Central captures early-stage price appreciation while benefiting from Pune West’s strongest rental catchment—Hinjewadi IT Park, Balewadi Business Corridor, and Phoenix Mall of the Millennium.',
     keyPoints: [
       'Lower entry PSF compared to saturated Baner–Balewadi luxury pockets',
       '54% 5-year prime Wakad price appreciation with 4.2%–4.8% executive rental yields',
@@ -83,14 +91,72 @@ export const LAUNCH_CONTENT_ARTICLES: LaunchGuideArticle[] = [
   },
   {
     slug: 'nri-homebuyer-checklist-pune',
-    intentTag: 'NRI & Outstation Buyers',
-    headline: 'NRI & Corporate Buyer Playbook for New Launches in Wakad',
+    intentTag: 'NRI & Global Buyers',
+    readTime: '4 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'NRI & Corporate Buyer Playbook for 3 & 4 BHK New Launches in Wakad',
     summary:
       'From virtual 3D walkthroughs and NRE/NRO payment compliance to MahaRERA escrow protection and bank pre-approvals, Krisala Riverside’s Private Client desk streamlines end-to-end acquisition for global Indian buyers.',
     keyPoints: [
       'FEMA-compliant NRE/NRO booking & milestone-linked disbursement',
       'Dedicated relationship manager for POA, registration & interior handover',
       'High corporate leasing demand from global IT & automotive GCCs in Pune West',
+    ],
+  },
+  {
+    slug: 'wakad-central-mula-riverfront-3-4-bhk',
+    intentTag: 'Waterfront Architecture',
+    readTime: '4 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'Why Mula Riverfront Living in Wakad Central Outperforms Inland West Pune Towers',
+    summary:
+      'True waterfront land in West Pune is non-replicable. Krisala Riverside commands 450 meters of private Mula Riverfront promenade with zen reflecting water courts, keeping indoor temperatures cooler and views permanently unobstructed.',
+    keyPoints: [
+      '270-degree river bend frontage with 78% open landscaped greens',
+      '32nd-level Horizon Sky Club heated infinity pool suspended above Wakad',
+      'Acoustic double-glazed facades isolating your home in riverside calm',
+    ],
+  },
+  {
+    slug: 'aundh-pimple-nilakh-pimple-saudagar-to-wakad',
+    intentTag: 'West Pune Upgrade Guide',
+    readTime: '5 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'Why Families from Aundh, Pimple Nilakh & Pimple Saudagar Are Upgrading to Wakad Central',
+    summary:
+      'Homeowners across Aundh, Pimple Nilakh, and Pimple Saudagar looking to upgrade into large-format 3 & 4 BHK homes often find older mid-rise societies lacking modern sky clubs and EV parking. Wakad Central delivers a generational step up just 10 minutes away.',
+    keyPoints: [
+      '20–30% larger usable floor plates than typical Baner & Pimple Nilakh launches',
+      'Zero-vehicle podium safe for children & senior citizens',
+      'Immediate access to Indira National School, EuroSchool & Jupiter Hospital',
+    ],
+  },
+  {
+    slug: 'krisala-riverside-price-carpet-efficiency-guide',
+    intentTag: 'Floor Plans & Pricing',
+    readTime: '4 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'Carpet Area & Deck Efficiency Decoded: 3 BHK (1,505 sq.ft.) vs. 4 BHK Sky Villa (2,620 sq.ft.)',
+    summary:
+      'At Krisala Riverside, Wakad Central, every square foot is engineered for zero-wastage livability—pairing Italian travertine living lounges with 18.6-ft to 34-ft cantilevered timber-and-glass river decks.',
+    keyPoints: [
+      'The Atelier 3 BHK: 1,340 sq.ft. carpet + 165 sq.ft. deck (₹1.85 Cr* onwards)',
+      'The Promenade 3.5 BHK + Study: 1,620 sq.ft. carpet + 220 sq.ft. deck (₹2.28 Cr* onwards)',
+      'The Sovereign 4 BHK Sky Villa: 2,280 sq.ft. carpet + 340 sq.ft. deck (₹3.35 Cr* onwards)',
+    ],
+  },
+  {
+    slug: 'krisala-developers-west-pune-legacy',
+    intentTag: 'Developer Spotlight',
+    readTime: '5 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'Inside the Krisala Developers Pune Ecosystem: From 41 Presidency & Aventis to Flagship Krisala Riverside',
+    summary:
+      'Across 15+ landmark developments in Wakad, Tathawade, Punawale, Ravet, and Hinjewadi, Krisala Developers has earned buyer trust through Aluform structural precision, smart home automation, and MahaRERA transparency.',
+    keyPoints: [
+      'Signature "41" series footprint across West Pune & PCMC growth corridors',
+      'Aluform monolithic construction for superior finish and timely delivery',
+      'Krisala Riverside stands as the brand’s flagship ultra-luxury riverfront address',
     ],
   },
 ];

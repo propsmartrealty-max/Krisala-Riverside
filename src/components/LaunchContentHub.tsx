@@ -128,36 +128,60 @@ export function LaunchContentHub({ onOpenInquiry }: LaunchContentHubProps) {
           </div>
         </div>
 
-        {/* Editorial Topic Cluster Guides (<article> cards) */}
-        <div className="grid md:grid-cols-2 gap-6">
-          {LAUNCH_CONTENT_ARTICLES.map((article) => (
-            <article
-              key={article.slug}
-              id={article.slug}
-              className="p-7 sm:p-8 rounded-3xl bg-white border border-[#E2DDD3] flex flex-col justify-between gap-6 hover:border-[#C5A059] transition-colors"
-            >
-              <div className="space-y-3">
-                <span className="inline-block text-[10px] uppercase tracking-[0.22em] text-[#C5A059] font-semibold">
-                  {article.intentTag}
-                </span>
-                <h3 className="font-serif text-2xl sm:text-3xl text-[#0E1619] leading-snug">
-                  {article.headline}
-                </h3>
-                <p className="text-sm text-[#3D494C] font-light leading-relaxed">
-                  {article.summary}
-                </p>
-              </div>
+        {/* Editorial Topic Cluster Guides & Blogs (<article> cards) */}
+        <div id="wakad-blogs" className="space-y-8">
+          <div>
+            <span className="text-[11px] uppercase tracking-[0.24em] text-[#C5A059] font-semibold">
+              Wakad Central &amp; West Pune Journal
+            </span>
+            <h3 className="font-serif text-2xl sm:text-4xl text-[#0E1619] mt-1">
+              3 &amp; 4 BHK Luxury Homebuyer Guides &amp; Market Blogs
+            </h3>
+          </div>
 
-              <ul className="space-y-2 pt-4 border-t border-[#E2DDD3]/70">
-                {article.keyPoints.map((pt) => (
-                  <li key={pt} className="flex items-start gap-2 text-xs sm:text-sm text-[#3D494C]">
-                    <CheckCircle2 className="w-4 h-4 text-[#C5A059] shrink-0 mt-0.5" />
-                    <span>{pt}</span>
-                  </li>
-                ))}
-              </ul>
-            </article>
-          ))}
+          <div className="grid md:grid-cols-2 gap-6">
+            {LAUNCH_CONTENT_ARTICLES.map((article) => (
+              <article
+                key={article.slug}
+                id={article.slug}
+                className="p-7 sm:p-8 rounded-3xl bg-white border border-[#E2DDD3] flex flex-col justify-between gap-6 hover:border-[#C5A059] transition-colors"
+              >
+                <div className="space-y-3">
+                  <div className="flex items-center justify-between gap-2 text-[10px] uppercase tracking-[0.2em]">
+                    <span className="text-[#C5A059] font-semibold">{article.intentTag}</span>
+                    <span className="text-[#5D6B68] font-mono">
+                      {article.publishedDate} · {article.readTime}
+                    </span>
+                  </div>
+                  <h4 className="font-serif text-2xl sm:text-3xl text-[#0E1619] leading-snug">
+                    {article.headline}
+                  </h4>
+                  <p className="text-sm text-[#3D494C] font-light leading-relaxed">
+                    {article.summary}
+                  </p>
+                </div>
+
+                <div className="space-y-4 pt-4 border-t border-[#E2DDD3]/70">
+                  <ul className="space-y-2">
+                    {article.keyPoints.map((pt) => (
+                      <li key={pt} className="flex items-start gap-2 text-xs sm:text-sm text-[#3D494C]">
+                        <CheckCircle2 className="w-4 h-4 text-[#C5A059] shrink-0 mt-0.5" />
+                        <span>{pt}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <button
+                    type="button"
+                    onClick={() => onOpenInquiry(`Blog Dossier — ${article.headline}`)}
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#0E1619] hover:text-[#C5A059] transition-colors cursor-pointer"
+                  >
+                    Request Full Market Dossier
+                    <ArrowUpRight className="w-3.5 h-3.5 text-[#C5A059]" />
+                  </button>
+                </div>
+              </article>
+            ))}
+          </div>
         </div>
 
         {/* 7-Micro-Market West Pune Luxury 3 & 4 BHK Comparison Table */}
