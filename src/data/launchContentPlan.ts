@@ -159,6 +159,90 @@ export const LAUNCH_CONTENT_ARTICLES: LaunchGuideArticle[] = [
       'Krisala Riverside stands as the brand’s flagship ultra-luxury riverfront address',
     ],
   },
+  {
+    slug: 'krisala-riverside-vs-wakad-luxury-projects',
+    intentTag: 'Project Comparison · Wakad',
+    readTime: '6 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'Krisala Riverside vs. Austin Aurus, Broadway, Luxton & Embercrest: 2026 Wakad Luxury Comparison',
+    summary:
+      'Discerning 3 & 4 BHK buyers in Wakad frequently shortlist Krisala Riverside alongside Austin Aurus, Paranjape Broadway, Saheel Luxton, PK Canopus, Chandrarang Embercrest, and Kasturi Epitome. Comparing floor density, deck sizes, and river frontage clarifies why Krisala Riverside leads Central Wakad.',
+    keyPoints: [
+      'True 450m Mula Riverfront promenade vs. inland arterial road plots',
+      '2 to 4 corner homes per floor with private biometric lift foyers',
+      '165–340 sq.ft. cantilevered timber-and-glass sky decks across all layouts',
+    ],
+  },
+  {
+    slug: 'wakad-chowk-metro-phoenix-mall-corridor',
+    intentTag: 'Infrastructure & Connectivity',
+    readTime: '4 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'The Wakad Central Catalyst: Metro Line 3, Phoenix Mall of the Millennium & Expressway Access',
+    summary:
+      'Central Wakad sits at the intersection of Pune West’s highest-impact civic upgrades. With Wakad Chowk Metro Station 4 minutes away and Phoenix Mall of the Millennium at 6 minutes, riverfront residences here enjoy unmatched urban convenience without highway noise.',
+    keyPoints: [
+      '4 mins to Wakad Chowk Metro & 5 mins to Mumbai–Pune Expressway',
+      '6 mins to Phoenix Mall of the Millennium & 8 mins to Balewadi High Street',
+      'Direct signal-free commute corridor to Hinjewadi IT Park Phases 1–3',
+    ],
+  },
+  {
+    slug: 'private-lift-foyer-aluform-specifications',
+    intentTag: 'Engineering & Specs',
+    readTime: '5 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'Inside the Specifications: Aluform Engineering, Italian Travertine & Biometric Lift Foyers',
+    summary:
+      'Luxury at Krisala Riverside is engineered into the structure itself—monolithic Aluform construction, 10.6 to 11.6 ft clear ceiling heights, European acoustic double-glazed windows, and VRV air-conditioning provisions across living and bedroom suites.',
+    keyPoints: [
+      'Zero shared walls in Sovereign 4 BHK Sky Villas (2 residences per floor)',
+      'Acoustic double-glazing cutting urban sound for riverfront stillness',
+      'Imported marble-finish living rooms & engineered wooden master suites',
+    ],
+  },
+  {
+    slug: '3-5-bhk-study-hybrid-executive-homes-wakad',
+    intentTag: 'CXO & Hybrid Work Layouts',
+    readTime: '4 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'Why the 3.5 BHK + Study (1,840 sq.ft.) Is Pune West’s Most Versatile Executive Floor Plan',
+    summary:
+      'For technology leaders, founders, and dual-income families working across Hinjewadi and Baner, a standard 3 BHK often lacks a quiet acoustic study. The Promenade 3.5 BHK + Study pairs a dedicated home office with a 220 sq.ft. river deck.',
+    keyPoints: [
+      '1,620 sq.ft. RERA carpet + 220 sq.ft. cantilevered riverfront deck',
+      'Dedicated study/library suite convertible to guest or nursery room',
+      '11.0 ft clear ceiling height with 3-side cross ventilation (₹2.28 Cr* onwards)',
+    ],
+  },
+  {
+    slug: 'krisala-riverside-home-loan-payment-plan-guide',
+    intentTag: 'Finance & MahaRERA',
+    readTime: '4 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'Transparent Cost Sheets, Bank Approvals & Milestone Payment Plans at Krisala Riverside',
+    summary:
+      'Acquiring a luxury 3 or 4 BHK home at Krisala Riverside follows strict MahaRERA escrow governance with leading nationalized and private banks pre-approved for fast-track home loan sanctioning and construction-linked disbursements.',
+    keyPoints: [
+      'Pre-approved financing across HDFC, SBI, ICICI & Axis Bank',
+      'Zero hidden floor-rise surprises with itemized all-inclusive cost sheets',
+      'Dedicated NRE/NRO & Power-of-Attorney desk for global NRI buyers',
+    ],
+  },
+  {
+    slug: 'sustainable-riverfront-living-igbc-ev-wakad',
+    intentTag: 'Sustainability & Wellness',
+    readTime: '4 min read',
+    publishedDate: 'Dec 2026',
+    headline: '78% Open Greens, Zero-Vehicle Podiums & EV-Ready Subterranean Parking in Central Wakad',
+    summary:
+      'Krisala Riverside’s 4.5-acre masterplan devotes 78% of its footprint to landscaped riverfront gardens, zen reflecting water courts, and shaded jogging trails—moving 100% of vehicular movement into multi-level EV-ready basements.',
+    keyPoints: [
+      'EV fast-charging bay readiness across dedicated twin covered car parks',
+      'Rainwater harvesting, solar common lighting & organic waste composting',
+      'Senior-citizen & child-safe podium free of surface traffic',
+    ],
+  },
 ];
 
 export const COMPARISON_ROWS = [

@@ -417,4 +417,52 @@ export const SEO_FAQS: FaqItem[] = [
     answer:
       'Central Wakad (near Bhujbal Chowk and Mula Riverfront Road) is widely preferred because it sits just 7 minutes from Hinjewadi Phase 1 while offering immediate access to Phoenix Mall of the Millennium, Wakad Chowk Metro, top schools, and the Mumbai–Pune Expressway.',
   },
+  {
+    topic: 'Krisala Riverside',
+    question: 'How many apartments per floor and what is the tower elevation at Krisala Riverside, Wakad Central?',
+    answer:
+      'Krisala Riverside comprises twin 32-storey architectural towers across 4.5 acres with low-density floor plates: 4 corner homes per floor for The Atelier 3 BHK, 3 per floor for The Promenade 3.5 BHK + Study, and strictly 2 Sky Villas per floor for The Sovereign 4 BHK.',
+  },
+  {
+    topic: 'Krisala Riverside',
+    question: 'Do all 3 BHK and 4 BHK residences at Krisala Riverside include private elevator foyers and Vastu compliance?',
+    answer:
+      'Yes. All residences feature private biometric elevator foyers, East/North-facing Vastu-aligned entry options, cross-ventilated corner layouts, and 165–340 sq.ft. cantilevered riverfront sky decks.',
+  },
+  {
+    topic: 'Wakad Market',
+    question: 'How does Krisala Riverside compare with Austin Aurus, Paranjape Broadway, Saheel Luxton, and Kasturi Epitome?',
+    answer:
+      'Unlike inland Wakad developments, Krisala Riverside commands 450 meters of direct Mula Riverfront promenade on a 4.5-acre parcel with 78% open greens, 2–4 residences per floor, 10.6–11.6 ft ceilings, and a 32nd-level heated infinity pool.',
+  },
+  {
+    topic: 'Krisala Riverside',
+    question: 'What car parking and EV charging provisions are included at Krisala Riverside Wakad?',
+    answer:
+      '100% of vehicular movement is routed to subterranean multi-level basements to keep the 4.5-acre podium vehicle-free. Residences include covered twin/multi-car parking bays with dedicated EV charging provisions.',
+  },
+  {
+    topic: 'Wakad Market',
+    question: 'Which top schools, hospitals, and malls are near Krisala Riverside in Central Wakad?',
+    answer:
+      'Indira National School (4 mins), EuroSchool Wakad (5 mins), Phoenix Mall of the Millennium (6 mins), Jupiter Hospital Baner (10 mins), Lifepoint Multispeciality Hospital (5 mins), and Balewadi High Street (8 mins) are all within a 10-minute radius.',
+  },
+  {
+    topic: 'Krisala Developers',
+    question: 'What is the payment plan and home loan availability for Krisala Riverside 3 & 4 BHK homes?',
+    answer:
+      'Krisala Riverside follows a MahaRERA-governed, construction-linked milestone payment schedule with pre-approved home loan facilities from leading institutions including HDFC, SBI, ICICI Bank, and Axis Bank.',
+  },
+  {
+    topic: 'Pune Real Estate',
+    question: 'Why choose Central Wakad over Hinjewadi or Punawale for a luxury 3 or 4 BHK family home?',
+    answer:
+      'Central Wakad offers mature social infrastructure, direct Mumbai–Pune Expressway and Metro Line 3 access, proximity to Baner–Balewadi dining, and higher resale liquidity while still keeping Hinjewadi IT Park just 7 minutes away.',
+  },
+  {
+    topic: 'Krisala Riverside',
+    question: 'What is the structural quality and acoustic specification of Krisala Riverside towers?',
+    answer:
+      'The twin towers are built using precision Aluform monolithic engineering paired with European acoustic double-glazed facades, Italian travertine marble-finish living lounges, and VRV air-conditioning provisions.',
+  },
 ];
