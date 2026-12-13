@@ -1,12 +1,14 @@
 import { useState, type FormEvent } from 'react';
 import { Calendar, CheckCircle2, PhoneCall, ExternalLink, QrCode } from 'lucide-react';
 import { submitLeadToApi, trackEvent } from '../utils/analytics';
+import { TurnstileWidget } from './TurnstileWidget';
 
 export function PrivateViewingSection() {
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
   const [unitType, setUnitType] = useState('4 BHK Sky Villa');
   const [visitDate, setVisitDate] = useState('');
+  const [turnstileToken, setTurnstileToken] = useState('');
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState('');
   const [referenceId, setReferenceId] = useState('');
@@ -23,6 +25,7 @@ export function PrivateViewingSection() {
       config: unitType,
       visitDate,
       context: 'Private Viewing Appointment',
+      turnstileToken,
     });
 
     setSubmitting(false);
@@ -185,6 +188,8 @@ export function PrivateViewingSection() {
                       </div>
                     </div>
                   </div>
+
+                  <TurnstileWidget theme="dark" onToken={setTurnstileToken} />
 
                   {error && (
                     <p className="text-xs text-red-200 bg-red-950/60 border border-red-500/40 rounded-xl px-3.5 py-2.5">

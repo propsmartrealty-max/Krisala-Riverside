@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from 'react';
-import { X, CheckCircle2, ShieldCheck, Printer } from 'lucide-react';
+import { X, CheckCircle2, ShieldCheck, Printer, FileDown } from 'lucide-react';
 import { submitLeadToApi, trackEvent } from '../utils/analytics';
+import { TurnstileWidget } from './TurnstileWidget';
 
 interface InquiryModalProps {
   isOpen: boolean;
@@ -13,6 +14,7 @@ export function InquiryModal({ isOpen, context, onClose }: InquiryModalProps) {
   const [phone, setPhone] = useState('');
   const [email, setEmail] = useState('');
   const [config, setConfig] = useState('3 BHK Luxury');
+  const [turnstileToken, setTurnstileToken] = useState('');
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState('');
   const [referenceId, setReferenceId] = useState('');
@@ -31,6 +33,7 @@ export function InquiryModal({ isOpen, context, onClose }: InquiryModalProps) {
       email,
       config,
       context,
+      turnstileToken,
     });
 
     setSubmitting(false);
@@ -89,13 +92,22 @@ export function InquiryModal({ isOpen, context, onClose }: InquiryModalProps) {
                 <span className="text-[#0E1619] font-medium">{email || phone}</span>.
               </p>
               <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+                <a
+                  href="/krisala-riverside-wakad-brochure.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#C5A059] text-[#0E1619] text-xs uppercase tracking-[0.16em] font-semibold hover:bg-[#DEC185] transition-colors"
+                >
+                  <FileDown className="w-3.5 h-3.5" />
+                  Open E-Brochure
+                </a>
                 <button
                   type="button"
                   onClick={() => window.print()}
                   className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white border border-[#E2DDD3] text-[#0E1619] text-xs uppercase tracking-[0.16em] font-semibold hover:border-[#C5A059] transition-colors cursor-pointer"
                 >
                   <Printer className="w-3.5 h-3.5 text-[#C5A059]" />
-                  Save Fact Sheet
+                  Save Page
                 </button>
                 <button
                   onClick={handleResetAndClose}
@@ -182,6 +194,8 @@ export function InquiryModal({ isOpen, context, onClose }: InquiryModalProps) {
                     ))}
                   </div>
                 </div>
+
+                <TurnstileWidget theme="light" onToken={setTurnstileToken} />
 
                 {error && (
                   <p className="text-xs text-red-700 bg-red-50 border border-red-200 rounded-xl px-3.5 py-2.5">
