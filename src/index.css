@@ -29,12 +29,12 @@
     transform: scale(1);
   }
   100% {
-    transform: scale(1.06);
+    transform: scale(1.07);
   }
 }
 
 .animate-slow-zoom {
-  animation: slowZoom 18s ease-out forwards;
+  animation: slowZoom 20s ease-out forwards;
 }
 
 @keyframes fadeInUp {
@@ -49,5 +49,36 @@
 }
 
 .animate-fade-up {
-  animation: fadeInUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation: fadeInUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5s ease-in-out infinite;
+}
+
+@keyframes shimmerGold {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.text-shimmer-gold {
+  background: linear-gradient(90deg, #DEC185 0%, #FFF4D2 45%, #C5A059 75%, #DEC185 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmerGold 8s linear infinite;
 }

@@ -2,6 +2,7 @@ import { useState, type FormEvent } from 'react';
 import { Calendar, CheckCircle2, PhoneCall, ExternalLink, QrCode } from 'lucide-react';
 import { submitLeadToApi, trackEvent } from '../utils/analytics';
 import { TurnstileWidget } from './TurnstileWidget';
+import { KrisalaLogo } from './KrisalaLogo';
 
 export function PrivateViewingSection() {
   const [name, setName] = useState('');
@@ -217,9 +218,9 @@ export function PrivateViewingSection() {
               <QrCode className="w-9 h-9 text-[#DEC185]" />
             </div>
             <div>
-              <span className="font-serif text-lg text-white tracking-[0.12em] uppercase block">
-                Krisala Riverside · Wakad
-              </span>
+              <div className="mb-2">
+                <KrisalaLogo />
+              </div>
               <span className="mt-1 block text-white/75">
                 MahaRERA Registration: <strong className="text-[#DEC185]">P521000XXXXX</strong> (Update with official certificate ID)
               </span>

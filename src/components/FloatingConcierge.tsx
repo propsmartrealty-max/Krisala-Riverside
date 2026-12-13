@@ -4,7 +4,7 @@ import { trackEvent } from '../utils/analytics';
 export function FloatingConcierge() {
   return (
     <div
-      className="fixed bottom-5 right-5 z-40 flex items-center gap-2.5"
+      className="fixed bottom-5 right-5 z-40 flex items-center gap-2.5 animate-float-slow"
       aria-label="Quick Concierge Contact"
     >
       <a

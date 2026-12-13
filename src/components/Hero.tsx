@@ -35,7 +35,7 @@ export function Hero({ onOpenInquiry }: HeroProps) {
 
           <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl font-normal leading-[1.03] tracking-[-0.01em] text-white mb-6">
             Where the River Meets{' '}
-            <span className="italic text-[#DEC185]">Architectural Stillness.</span>
+            <span className="italic text-shimmer-gold">Architectural Stillness.</span>
           </h1>
 
           <p className="text-base sm:text-lg text-white/80 font-light leading-relaxed max-w-xl mb-9">

@@ -11,6 +11,7 @@ import { FaqSection } from './components/FaqSection';
 import { PrivateViewingSection } from './components/PrivateViewingSection';
 import { InquiryModal } from './components/InquiryModal';
 import { FloatingConcierge } from './components/FloatingConcierge';
+import { Reveal } from './components/Reveal';
 
 export function App() {
   const [modalOpen, setModalOpen] = useState(false);
@@ -26,14 +27,14 @@ export function App() {
       <Navbar onOpenInquiry={handleOpenInquiry} />
       <main>
         <Hero onOpenInquiry={handleOpenInquiry} />
-        <ArchitecturalVision />
-        <ResidencesSection onOpenInquiry={handleOpenInquiry} />
-        <AmenitiesSection />
-        <LocationSection />
-        <LaunchContentHub onOpenInquiry={handleOpenInquiry} />
-        <SeoEcosystemSection onOpenInquiry={handleOpenInquiry} />
-        <FaqSection />
-        <PrivateViewingSection />
+        <Reveal><ArchitecturalVision /></Reveal>
+        <Reveal><ResidencesSection onOpenInquiry={handleOpenInquiry} /></Reveal>
+        <Reveal><AmenitiesSection /></Reveal>
+        <Reveal><LocationSection /></Reveal>
+        <Reveal><LaunchContentHub onOpenInquiry={handleOpenInquiry} /></Reveal>
+        <Reveal><SeoEcosystemSection onOpenInquiry={handleOpenInquiry} /></Reveal>
+        <Reveal><FaqSection /></Reveal>
+        <Reveal><PrivateViewingSection /></Reveal>
       </main>
       <InquiryModal
         isOpen={modalOpen}
