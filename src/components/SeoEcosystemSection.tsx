@@ -262,7 +262,7 @@ export function SeoEcosystemSection({ onOpenInquiry }: SeoEcosystemSectionProps)
         {/* West Pune & Pune Luxury 3 & 4 BHK Keyword Directory */}
         <div className="mt-14 pt-12 border-t border-[#E2DDD3]">
           <div className="mb-8 max-w-2xl">
-            <span className="text-[11px] uppercase tracking-[0.24em] text-[#C5A059] font-semibold">
+            <span className="text-[11px] uppercase tracking-[0.24em] text-[#7A591C] font-semibold">
               Pune &amp; West Pune Real Estate Directory
             </span>
             <h3 className="font-serif text-2xl sm:text-3xl text-[#0E1619] mt-1">
@@ -294,7 +294,7 @@ export function SeoEcosystemSection({ onOpenInquiry }: SeoEcosystemSectionProps)
                       key={term}
                       type="button"
                       onClick={() => onOpenInquiry(term)}
-                      className="text-left px-3 py-1.5 rounded-full bg-white border border-[#E2DDD3] hover:border-[#C5A059] text-[11px] text-[#3D494C] hover:text-[#0E1619] transition-colors cursor-pointer"
+                      className="text-left px-3.5 py-2 min-h-[32px] rounded-full bg-white border border-[#E2DDD3] hover:border-[#C5A059] text-[11px] text-[#3D494C] hover:text-[#0E1619] transition-colors cursor-pointer"
                     >
                       {term}
                     </button>

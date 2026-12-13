@@ -49,8 +49,9 @@ export function Navbar({ onOpenInquiry }: NavbarProps) {
         }`}
       >
         <div className="flex items-center justify-between gap-4">
-          <a href="#" aria-label="Riverside Wakad Central — Krisala Riverside Home" className="shrink-0">
+          <a href="#" className="shrink-0">
             <KrisalaLogo compact />
+            <span className="sr-only"> Home</span>
           </a>
 
           {/* Centered Pill Nav Track */}

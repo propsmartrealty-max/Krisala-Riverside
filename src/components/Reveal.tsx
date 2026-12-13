@@ -7,16 +7,8 @@ interface RevealProps {
 }
 
 /**
- * Lightweight section wrapper using CSS content-visibility to skip off-screen
- * layout and paint work during initial load without forced reflows.
+ * Lightweight section wrapper without forced reflows.
  */
 export function Reveal({ children, className = '' }: RevealProps) {
-  return (
-    <div
-      className={className}
-      style={{ contentVisibility: 'auto', containIntrinsicSize: 'auto 650px' }}
-    >
-      {children}
-    </div>
-  );
+  return <div className={className}>{children}</div>;
 }
