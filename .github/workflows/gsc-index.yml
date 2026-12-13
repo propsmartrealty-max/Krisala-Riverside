@@ -3,6 +3,10 @@ name: Search Engine & GSC Auto-Index
 on:
   push:
     branches: [main]
+  schedule:
+    # Daily at 04:00 UTC (09:30 AM IST) to maintain fresh GSC, Indexing API & IndexNow signals
+    - cron: '0 4 * * *'
+  workflow_dispatch:
 
 jobs:
   notify-search-engines:
@@ -16,16 +20,17 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Wait for Cloudflare Pages deployment
+      - name: Wait for Cloudflare Pages deployment (on push)
+        if: github.event_name == 'push'
         run: sleep 35
 
-      - name: Notify Google Search Console & Indexing API
+      - name: Notify Google Search Console & Indexing API (All 10 URLs)
         env:
           GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
         run: node scripts/gsc-notify.mjs
 
-      - name: Ping IndexNow (Bing & Yahoo)
+      - name: Ping IndexNow (Bing & Yahoo — All 10 URLs + Feeds)
         run: |
           curl -fsS -X POST https://api.indexnow.org/indexnow \
             -H "Content-Type: application/json" \
-            -d '{"host":"krisalariverside.in","key":"krisala2026indexnow","keyLocation":"https://krisalariverside.in/krisala2026indexnow.txt","urlList":["https://krisalariverside.in/","https://krisalariverside.in/sitemap-index.xml","https://krisalariverside.in/sitemap.xml","https://krisalariverside.in/sitemap-images.xml","https://krisalariverside.in/llms.txt","https://krisalariverside.in/llms-full.txt"]}'
+            -d '{"host":"krisalariverside.in","key":"krisala2026indexnow","keyLocation":"https://krisalariverside.in/krisala2026indexnow.txt","urlList":["https://krisalariverside.in/","https://krisalariverside.in/3-bhk-wakad-central/","https://krisalariverside.in/4-bhk-sky-villa-wakad/","https://krisalariverside.in/wakad-new-launch-luxury-homes/","https://krisalariverside.in/pune-luxury-real-estate/","https://krisalariverside.in/krisala-riverside-price-floor-plan/","https://krisalariverside.in/krisala-developers-pune/","https://krisalariverside.in/west-pune-luxury-homes/","https://krisalariverside.in/hinjewadi-baner-balewadi-luxury-homes/","https://krisalariverside.in/aundh-pimple-nilakh-pimple-saudagar-upgrade/","https://krisalariverside.in/google-shopping-feed.xml"]}'
