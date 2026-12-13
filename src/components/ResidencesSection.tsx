@@ -58,6 +58,8 @@ export function ResidencesSection({ onOpenInquiry }: ResidencesSectionProps) {
                 <>
                   <img
                     src={activePlan.image}
+                    srcSet={`${activePlan.image.replace('.webp', '-mobile.webp')} 640w, ${activePlan.image} 1118w`}
+                    sizes="(max-width: 1024px) 100vw, 50vw"
                     alt={`${activePlan.name} at Krisala Riverside Wakad, Pune`}
                     width={1600}
                     height={900}

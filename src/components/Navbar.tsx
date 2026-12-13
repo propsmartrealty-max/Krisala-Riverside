@@ -44,12 +44,12 @@ export function Navbar({ onOpenInquiry }: NavbarProps) {
       <div
         className={`pointer-events-auto max-w-7xl mx-auto rounded-full transition-all duration-500 border ${
           scrolled
-            ? 'bg-[#0E1619]/92 backdrop-blur-xl border-[#C5A059]/35 shadow-[0_12px_40px_rgba(14,22,25,0.45)] py-2 px-4 sm:px-5'
-            : 'bg-[#0E1619]/68 backdrop-blur-lg border-white/15 shadow-[0_8px_30px_rgba(14,22,25,0.28)] py-2.5 px-4 sm:px-6'
+            ? 'bg-[#0E1619]/95 backdrop-blur-xl border-[#C5A059]/35 shadow-[0_12px_40px_rgba(14,22,25,0.45)] py-2 px-4 sm:px-5'
+            : 'bg-[#0E1619]/90 backdrop-blur-lg border-white/15 shadow-[0_8px_30px_rgba(14,22,25,0.28)] py-2.5 px-4 sm:px-6'
         }`}
       >
         <div className="flex items-center justify-between gap-4">
-          <a href="#" aria-label="Krisala Riverside Wakad Home" className="shrink-0">
+          <a href="#" aria-label="Riverside Wakad Central — Krisala Riverside Home" className="shrink-0">
             <KrisalaLogo compact />
           </a>
 

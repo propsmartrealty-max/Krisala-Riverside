@@ -58,6 +58,8 @@ export function AmenitiesSection() {
             <div className="relative rounded-2xl overflow-hidden aspect-[16/10]">
               <img
                 src={current.image}
+                srcSet={`${current.image.replace('.webp', '-mobile.webp')} 640w, ${current.image} 1118w`}
+                sizes="(max-width: 1024px) 100vw, 58vw"
                 alt={`${current.title} at Krisala Riverside Wakad`}
                 width={1600}
                 height={900}

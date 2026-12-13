@@ -46,6 +46,8 @@ export function PrivateViewingSection() {
       <div className="absolute inset-0 opacity-20">
         <img
           src="/images/riverfront-promenade.webp"
+          srcSet="/images/riverfront-promenade-mobile.webp 640w, /images/riverfront-promenade.webp 1118w"
+          sizes="100vw"
           alt="Mula Riverfront Promenade at Krisala Riverside Wakad"
           width={1600}
           height={900}

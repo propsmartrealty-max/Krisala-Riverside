@@ -27,7 +27,7 @@ export function Hero({ onOpenInquiry }: HeroProps) {
 
       {/* Main Content */}
       <div className="relative z-10 max-w-7xl mx-auto w-full px-6 lg:px-10 pt-32 pb-12 lg:pb-16">
-        <div className="max-w-3xl animate-fade-up">
+        <div className="max-w-3xl">
           <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/15 mb-6">
             <MapPin className="w-3.5 h-3.5 text-[#C5A059]" />
             <span className="text-[11px] uppercase tracking-[0.24em] text-white/90 font-medium">

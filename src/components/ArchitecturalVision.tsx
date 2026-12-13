@@ -46,6 +46,8 @@ export function ArchitecturalVision() {
             <div className="relative rounded-2xl overflow-hidden shadow-2xl aspect-[16/10] group">
               <img
                 src="/images/living-riverview.webp"
+                srcSet="/images/living-riverview-mobile.webp 640w, /images/living-riverview.webp 1118w"
+                sizes="(max-width: 1024px) 100vw, 58vw"
                 alt="Krisala Riverside Wakad 4 BHK Living Room overlooking Mula riverfront deck"
                 width={1600}
                 height={900}

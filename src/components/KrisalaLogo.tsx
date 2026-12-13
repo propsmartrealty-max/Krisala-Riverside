@@ -19,10 +19,10 @@ export function KrisalaLogo({ compact = false }: KrisalaLogoProps) {
       <div className="h-6 w-px bg-[#C5A059]/45 shrink-0" aria-hidden="true" />
 
       <div className="flex flex-col leading-none">
-        <span className="font-serif italic text-base sm:text-lg tracking-[0.14em] text-[#DEC185] font-normal whitespace-nowrap">
+        <span className="font-serif italic text-base sm:text-lg tracking-[0.14em] text-[#F3D999] font-normal whitespace-nowrap">
           Riverside
         </span>
-        <span className="text-[8.5px] tracking-[0.28em] uppercase text-white/75 font-medium mt-1 whitespace-nowrap">
+        <span className="text-[8.5px] tracking-[0.28em] uppercase text-white/90 font-medium mt-1 whitespace-nowrap">
           {compact ? 'Wakad Central' : 'Wakad Central · Pune'}
         </span>
       </div>
