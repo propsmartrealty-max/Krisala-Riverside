@@ -8,11 +8,11 @@ export function KrisalaLogo({ compact = false }: KrisalaLogoProps) {
       <img
         src="/images/krisala-logo-light.png"
         alt="Krisala Developers Official Logo"
-        width={140}
-        height={100}
+        width={268}
+        height={58}
         decoding="async"
         className={`${
-          compact ? 'h-8 sm:h-9' : 'h-10 sm:h-11'
+          compact ? 'h-5 sm:h-6' : 'h-7 sm:h-8'
         } w-auto object-contain transition-transform duration-500 group-hover:scale-105`}
       />
 
