@@ -338,6 +338,80 @@ async function prerender() {
     fs.writeFileSync(path.join(routeDir, 'index.html'), routeHtml, 'utf-8');
     console.log(`Generated programmatic SEO route: /${route.slug}/`);
   }
+
+  // Generate synced RSS 2.0 (/rss.xml) and JSON Feed 1.1 (/feed.json) for Google, ChatGPT & AI Fetchers
+  const nowIso = new Date().toISOString();
+  const nowRfc822 = new Date().toUTCString();
+  const feedItems = [
+    {
+      url: 'https://krisalariverside.in/',
+      title: 'Krisala Riverside, Wakad Central — 3 & 4 BHK Luxury Riverfront Homes',
+      summary:
+        'Flagship 4.5-acre Mula Riverfront development in Central Wakad, Pune West offering 3 BHK (₹1.85 Cr*), 3.5 BHK + Study (₹2.28 Cr*), and 4 BHK Sky Villas (₹3.35 Cr*).',
+      tag: 'Flagship Overview',
+    },
+    ...PROGRAMMATIC_ROUTES.map((r) => ({
+      url: `https://krisalariverside.in/${r.slug}/`,
+      title: r.title,
+      summary: r.description,
+      tag: r.h1Eyebrow,
+    })),
+  ];
+
+  const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Krisala Riverside, Central Wakad — Official Guides &amp; Residences Feed</title>
+    <link>https://krisalariverside.in/</link>
+    <atom:link href="https://krisalariverside.in/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Luxury 3 BHK, 3.5 BHK + Study, and 4 BHK Sky Villas on Mula Riverfront Road, Central Wakad, Pune West by Krisala Developers.</description>
+    <language>en-IN</language>
+    <lastBuildDate>${nowRfc822}</lastBuildDate>
+${feedItems
+  .map(
+    (item) => `    <item>
+      <title>${escapeHtml(item.title)}</title>
+      <link>${item.url}</link>
+      <guid isPermaLink="true">${item.url}</guid>
+      <category>${escapeHtml(item.tag)}</category>
+      <pubDate>${nowRfc822}</pubDate>
+      <description>${escapeHtml(item.summary)}</description>
+    </item>`
+  )
+  .join('\n')}
+  </channel>
+</rss>
+`;
+
+  const jsonFeed = JSON.stringify(
+    {
+      version: 'https://jsonfeed.org/version/1.1',
+      title: 'Krisala Riverside, Central Wakad — Official Residences & West Pune Feed',
+      home_page_url: 'https://krisalariverside.in/',
+      feed_url: 'https://krisalariverside.in/feed.json',
+      description:
+        'Synchronized feed of Krisala Riverside, Central Wakad 3 & 4 BHK riverfront residences, floor plans, pricing, and West Pune market guides.',
+      language: 'en-IN',
+      authors: [{ name: 'Krisala Developers · Private Client Desk', url: 'https://krisalariverside.in/' }],
+      items: feedItems.map((item) => ({
+        id: item.url,
+        url: item.url,
+        title: item.title,
+        content_text: item.summary,
+        summary: item.summary,
+        date_published: nowIso,
+        tags: [item.tag, 'Krisala Riverside', 'Wakad Central', 'Pune West'],
+      })),
+    },
+    null,
+    2
+  );
+
+  for (const targetDir of [distDir, path.resolve(process.cwd(), 'public')]) {
+    fs.writeFileSync(path.join(targetDir, 'rss.xml'), rssXml, 'utf-8');
+    fs.writeFileSync(path.join(targetDir, 'feed.json'), jsonFeed, 'utf-8');
+  }
+  console.log(`Synced ${feedItems.length} entries to rss.xml and feed.json`);
 }
 
 prerender();

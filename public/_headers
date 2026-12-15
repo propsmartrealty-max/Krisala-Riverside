@@ -7,6 +7,8 @@
   Cross-Origin-Opener-Policy: same-origin
   Cross-Origin-Resource-Policy: cross-origin
   X-Permitted-Cross-Domain-Policies: none
+  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  Link: <https://krisalariverside.in/sitemap-index.xml>; rel="sitemap"; type="application/xml", <https://krisalariverside.in/llms.txt>; rel="alternate"; type="text/plain", <https://krisalariverside.in/rss.xml>; rel="alternate"; type="application/rss+xml", <https://krisalariverside.in/feed.json>; rel="alternate"; type="application/feed+json", <https://krisalariverside.in/.well-known/ard.json>; rel="ard"
   Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://challenges.cloudflare.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://cloudflareinsights.com; frame-src https://challenges.cloudflare.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests
 
 /
@@ -50,6 +52,17 @@
 /google-shopping-feed.xml
   Cache-Control: public, max-age=3600
   Content-Type: application/xml; charset=utf-8
+  X-Robots-Tag: all
+
+/rss.xml
+  Cache-Control: public, max-age=3600
+  Content-Type: application/rss+xml; charset=utf-8
+  X-Robots-Tag: all
+
+/feed.json
+  Cache-Control: public, max-age=3600
+  Content-Type: application/feed+json; charset=utf-8
+  X-Robots-Tag: all
 
 /robots.txt
   Cache-Control: public, max-age=3600

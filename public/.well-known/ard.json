@@ -29,6 +29,18 @@
       "displayName": "Krisala Riverside Structured AI Knowledge Graph",
       "type": "application/ld+json",
       "url": "https://krisalariverside.in/ai-knowledge-graph.json"
+    },
+    {
+      "identifier": "urn:air:krisalariverside.in:rss-feed",
+      "displayName": "Krisala Riverside Wakad RSS 2.0 Feed",
+      "type": "application/rss+xml",
+      "url": "https://krisalariverside.in/rss.xml"
+    },
+    {
+      "identifier": "urn:air:krisalariverside.in:json-feed",
+      "displayName": "Krisala Riverside Wakad JSON Feed 1.1",
+      "type": "application/feed+json",
+      "url": "https://krisalariverside.in/feed.json"
     }
   ]
 }

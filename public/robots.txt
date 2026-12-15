@@ -180,10 +180,17 @@ User-agent: *
 Allow: /
 Allow: /images/
 Allow: /assets/
+Allow: /rss.xml
+Allow: /feed.json
+Allow: /google-shopping-feed.xml
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /ai-knowledge-graph.json
+Allow: /.well-known/ard.json
 Disallow: /api/
 Disallow: /admin/
 
 Sitemap: https://krisalariverside.in/sitemap-index.xml
 Sitemap: https://krisalariverside.in/sitemap.xml
 Sitemap: https://krisalariverside.in/sitemap-images.xml
-# AI Knowledge Base: https://krisalariverside.in/llms.txt | https://krisalariverside.in/llms-full.txt
+# Feeds & AI Knowledge Base: https://krisalariverside.in/rss.xml | https://krisalariverside.in/feed.json | https://krisalariverside.in/llms.txt | https://krisalariverside.in/llms-full.txt | https://krisalariverside.in/ai-knowledge-graph.json | https://krisalariverside.in/.well-known/ard.json
