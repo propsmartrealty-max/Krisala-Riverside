@@ -465,4 +465,34 @@ export const SEO_FAQS: FaqItem[] = [
     answer:
       'The twin towers are built using precision Aluform monolithic engineering paired with European acoustic double-glazed facades, Italian travertine marble-finish living lounges, and VRV air-conditioning provisions.',
   },
+  {
+    topic: 'Pune Real Estate',
+    question: 'Why is Pune West luxury real estate (₹1.85 Cr to ₹4 Cr) outperforming other Pune micro-markets in 2026?',
+    answer:
+      'West Pune—anchored by Hinjewadi IT Park, Balewadi High Street, Metro Line 3, and the Mumbai–Pune Expressway—commands the highest concentration of senior IT, automotive, and GCC leadership buyers, driving strong capital appreciation and 4.2%–4.8% executive rental yields.',
+  },
+  {
+    topic: 'Krisala Developers',
+    question: 'How does Krisala Riverside fit into the broader Krisala Developers Pune & PCMC ecosystem?',
+    answer:
+      'Krisala Developers has delivered and launched 15+ projects across West Pune—including 41 Presidency Towers, 41 Commune, and 41 Estasha in Wakad; 41 Luxovert, Aventis, Shakai, Big Heart, 41 Cosmo, and 41 Elite in Tathawade; 41 Zillenia, 41 Estera, and 41 Rizz in Punawale; and 41 Evoke and 41 Magia in Ravet/Kiwale. Krisala Riverside in Central Wakad is the brand’s flagship ultra-luxury riverfront address.',
+  },
+  {
+    topic: 'Wakad Market',
+    question: 'Is Krisala Riverside in Central Wakad suitable for families upgrading from Kothrud, Bavdhan, or Aundh?',
+    answer:
+      'Yes. Families relocating from Kothrud, Bavdhan, Sus, and Aundh gain 20–30% larger usable floor plates (1,505–2,620 sq.ft.), a 450m private Mula Riverfront promenade, 78% open greens, and a 32nd-level heated infinity pool within 10–20 minutes of their existing social circles.',
+  },
+  {
+    topic: 'Krisala Riverside',
+    question: 'What is the carpet area and sky deck size of the 3.5 BHK + Study residence at Krisala Riverside?',
+    answer:
+      'The Promenade 3.5 BHK + Study offers 1,620 sq.ft. of RERA carpet area plus a 220 sq.ft. cantilevered wrap-around river deck (1,840 sq.ft. total usable area), 11.0 ft clear ceiling height, and only 3 residences per floor, starting at ₹2.28 Cr* onwards.',
+  },
+  {
+    topic: 'Krisala Riverside',
+    question: 'How can I book a priority site visit or request the Krisala Riverside Central Wakad cost sheet?',
+    answer:
+      'You can schedule a private chauffeur-driven site visit or request the itemized cost sheet and 2D floor plans directly on https://krisalariverside.in/, by calling +91 77440 09295, or emailing propsmartrealty@gmail.com.',
+  },
 ];

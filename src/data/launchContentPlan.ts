@@ -243,6 +243,62 @@ export const LAUNCH_CONTENT_ARTICLES: LaunchGuideArticle[] = [
       'Senior-citizen & child-safe podium free of surface traffic',
     ],
   },
+  {
+    slug: 'pune-luxury-real-estate-2026-west-pune-outlook',
+    intentTag: 'Pune Luxury Market · 2026–27',
+    readTime: '6 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'Pune Luxury Real Estate 2026–27: Why Central Wakad Leads ₹1.85 Cr–₹4 Cr Waterfront Demand',
+    summary:
+      'Pune’s luxury residential absorption has shifted decisively toward West Pune’s IT and infrastructure spine—driven by Metro Line 3, the Pune Ring Road, and global capability centers (GCCs). Central Wakad’s riverfront parcels combine scarce natural frontage with superior capital appreciation.',
+    keyPoints: [
+      'Strongest institutional demand for 1,500–2,600+ sq.ft. large-format 3 & 4 BHKs',
+      'Metro Line 3 & Mumbai–Pune Expressway connectivity anchoring Central Wakad values',
+      'Irreplaceable Mula Riverfront land parcel insulating long-term resale liquidity',
+    ],
+  },
+  {
+    slug: 'kothrud-bavdhan-sus-upgrade-to-central-wakad',
+    intentTag: 'West Pune Upgrade · Kothrud & Bavdhan',
+    readTime: '5 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'Upgrading from Kothrud, Bavdhan & Sus to Central Wakad’s 3 & 4 BHK Riverfront Sky Villas',
+    summary:
+      'Legacy Pune West families from Kothrud, Bavdhan, and Sus seeking larger floor plates, modern 32nd-level sky clubs, and EV-ready subterranean parking are choosing Krisala Riverside in Central Wakad for its 270° river views and quick Hinjewadi–Baner access.',
+    keyPoints: [
+      '1,505–2,620 sq.ft. usable layouts vs. constrained redevelopment plots in Kothrud',
+      '40+ curated amenities including heated rooftop infinity pool & wellness spa',
+      'Seamless NH-48 / Mumbai–Pune bypass connectivity across Pune West',
+    ],
+  },
+  {
+    slug: 'ravet-kiwale-pcmc-upgrade-krisala-ecosystem',
+    intentTag: 'PCMC Ecosystem · Ravet & Kiwale',
+    readTime: '4 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'From Krisala 41 Evoke & Zillenia to Flagship Krisala Riverside: Upgrading Within the Krisala Ecosystem',
+    summary:
+      'Homeowners across Ravet, Kiwale, Punawale, and Tathawade who experienced Krisala Developers’ quality in 41 Evoke, 41 Zillenia, and 41 Cosmo now have a flagship ultra-luxury riverfront upgrade right in Central Wakad.',
+    keyPoints: [
+      'Trusted Krisala Developers Aluform engineering & transparent MahaRERA governance',
+      'Direct upgrade path from 2 BHK PCMC residences to 3 & 4 BHK Sky Villas',
+      '5 minutes from Mumbai–Pune Expressway & Wakad Chowk Metro Station',
+    ],
+  },
+  {
+    slug: 'krisala-riverside-central-wakad-sample-flat-guide',
+    intentTag: 'Sample Residence & Site Visit',
+    readTime: '4 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'What to Inspect During Your Private Sample Residence Tour at Krisala Riverside, Central Wakad',
+    summary:
+      'From testing the European acoustic double-glazed balcony sliders and Italian travertine stone finishes to walking the 450m Mula Riverfront promenade blueprint, here is how to evaluate every architectural detail during your private tour.',
+    keyPoints: [
+      'Verify 10.6–11.6 ft clear ceiling heights & cantilevered sky deck proportions',
+      'Inspect private biometric elevator foyer privacy & zero-shared-wall plans',
+      'Review unit-wise carpet area, floor rise & milestone payment sheet on-site',
+    ],
+  },
 ];
 
 export const COMPARISON_ROWS = [

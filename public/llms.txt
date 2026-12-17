@@ -4,30 +4,33 @@
 
 Key project details: Survey No. 114, Mula Riverfront Road, Near Bhujbal Chowk, Central Wakad, Pune 411057 (+91 77440 09295, propsmartrealty@gmail.com).
 
-## Primary Project Pages
+## Primary Project Pages (Central Wakad Canonical URLs)
 
 - [Krisala Riverside Home](https://krisalariverside.in/): Overview, 3 & 4 BHK configurations, 40+ amenities, connectivity, and private viewing booking.
-- [Krisala Riverside Wakad Guide](https://krisalariverside.in/krisala-riverside-wakad/): Complete project details, location advantages, and booking.
-- [3 BHK Luxury Flats in Wakad Central](https://krisalariverside.in/3-bhk-wakad-central/): 1,340 sq.ft. carpet + 165 sq.ft. cantilevered river deck (1,505 sq.ft. total usable).
-- [4 BHK Sky Villas in Wakad Central](https://krisalariverside.in/4-bhk-sky-villa-wakad/): 2,280 sq.ft. carpet + 340 sq.ft. sky verandah deck (2,620 sq.ft. total usable), 2 per floor.
-- [Price List & 2D Floor Plans](https://krisalariverside.in/krisala-riverside-price-floor-plan/): Unit-wise carpet area breakdown, dimensions, and e-brochure.
-- [Brochure PDF & Floor Plans](https://krisalariverside.in/krisala-riverside-brochure-floor-plan/): Official digital brochure and priority launch price sheet.
+- [Krisala Riverside Central Wakad](https://krisalariverside.in/krisala-riverside-central-wakad/): Complete project details, location advantages, and booking.
+- [3 BHK Residences in Central Wakad](https://krisalariverside.in/krisala-riverside-central-wakad-3-bhk/): 1,340 sq.ft. carpet + 165 sq.ft. cantilevered river deck (1,505 sq.ft. total usable).
+- [4 BHK Sky Villas in Central Wakad](https://krisalariverside.in/krisala-riverside-central-wakad-4-bhk-sky-villas/): 2,280 sq.ft. carpet + 340 sq.ft. sky verandah deck (2,620 sq.ft. total usable), 2 per floor.
+- [Price List & 2D Floor Plans](https://krisalariverside.in/krisala-riverside-central-wakad-price-floor-plan/): Unit-wise carpet area breakdown, dimensions, and cost sheet.
+- [Brochure & Fact Sheet](https://krisalariverside.in/krisala-riverside-central-wakad-brochure/): Official digital brochure and priority launch price list.
 - [Digital E-Brochure](https://krisalariverside.in/krisala-riverside-wakad-brochure.html): Printable fact sheet for 3 & 4 BHK residences.
 
-## West Pune, Comparisons & Krisala Ecosystem
+## West Pune, Comparisons, Blogs, FAQs & Krisala Ecosystem
 
-- [Krisala Developers Pune Portfolio](https://krisalariverside.in/krisala-developers-pune/): Complete directory across Wakad, Tathawade, Punawale, Ravet, Kiwale, Hinjewadi, and Balewadi.
-- [Krisala Riverside vs Wakad Projects](https://krisalariverside.in/krisala-riverside-vs-wakad-projects/): Comparison vs. Austin Aurus, Paranjape Broadway, Saheel Luxton, PK Canopus, Embercrest & Kasturi Epitome.
-- [West Pune 7-Market Luxury Benchmark](https://krisalariverside.in/west-pune-luxury-homes/): Comparison across Wakad Central, Baner, Balewadi, Aundh, Hinjewadi, Pimple Nilakh, and Pimple Saudagar.
-- [Wakad New Launch Luxury Homes](https://krisalariverside.in/wakad-new-launch-luxury-homes/): Priority EOI window and allotment milestones.
-- [Luxury 3 BHK Flats Near Baner](https://krisalariverside.in/luxury-3-bhk-flats-baner/): Larger carpet area & riverfront value 10 mins from Baner.
-- [Luxury 3 & 4 BHK Near Hinjewadi IT Park](https://krisalariverside.in/luxury-3-bhk-4-bhk-hinjewadi/): 7-minute commute to Hinjewadi Phase 1, 2 & 3.
-- [NRI Luxury Investment in Wakad](https://krisalariverside.in/nri-luxury-property-investment-wakad/): FEMA-compliant NRE/NRO acquisition & GCC leasing yields.
+- [Krisala Developers Pune & Wakad Ecosystem](https://krisalariverside.in/krisala-developers-pune-wakad-ecosystem/): Complete directory across Wakad, Tathawade, Punawale, Ravet, Kiwale, Hinjewadi, and Balewadi.
+- [Krisala Riverside vs Wakad Projects](https://krisalariverside.in/krisala-riverside-central-wakad-vs-wakad-projects/): Comparison vs. Austin Aurus, Paranjape Broadway, Saheel Luxton, PK Canopus, Embercrest & Kasturi Epitome.
+- [West Pune 7-Market Luxury Benchmark](https://krisalariverside.in/west-pune-luxury-3-4-bhk-krisala-riverside/): Comparison across Wakad Central, Baner, Balewadi, Aundh, Hinjewadi, Pimple Nilakh, and Pimple Saudagar.
+- [Pune Luxury Real Estate (₹1.85–₹3.35 Cr+)](https://krisalariverside.in/pune-luxury-real-estate-krisala-riverside-wakad/): Riverfront ultra-luxury living in Pune West.
+- [Wakad New Launch EOI](https://krisalariverside.in/krisala-riverside-central-wakad-new-launch/): Priority EOI window and allotment milestones.
+- [Hinjewadi & Baner Corridor](https://krisalariverside.in/krisala-riverside-central-wakad-hinjewadi-baner/): 7-minute commute to Hinjewadi Phase 1, 2 & 3 and 9 mins to Baner.
+- [NRI Luxury Investment in Wakad](https://krisalariverside.in/krisala-riverside-central-wakad-nri-investment/): FEMA-compliant NRE/NRO acquisition & GCC leasing yields.
+- [Blogs & Market Articles (18 Guides)](https://krisalariverside.in/krisala-riverside-central-wakad-blogs-articles/): In-depth editorial journal on Central Wakad & Pune real estate.
+- [25 Essential Buyer FAQs](https://krisalariverside.in/krisala-riverside-central-wakad-faqs/): Verified Q&A on RERA carpet areas, density, EV parking & payment plans.
 
 ## Feeds & Machine-Readable Resources
 
 - [Complete Knowledge Dossier](https://krisalariverside.in/llms-full.txt): Extended architectural, connectivity, comparison, and portfolio reference.
 - [Structured AI Knowledge Graph](https://krisalariverside.in/ai-knowledge-graph.json): Machine-readable JSON-LD entity graph for RAG & LLM grounding.
 - [Agentic Resource Discovery (ARD)](https://krisalariverside.in/.well-known/ard.json): Standard ARD manifest for autonomous agents.
+- [RSS 2.0 Feed](https://krisalariverside.in/rss.xml) & [JSON Feed 1.1](https://krisalariverside.in/feed.json): Synchronized feed of all 25 canonical URLs.
 - [Property & Unit Catalog Feed](https://krisalariverside.in/google-shopping-feed.xml): RSS 2.0 product catalog with INR pricing.
 - [XML Sitemap Index](https://krisalariverside.in/sitemap-index.xml): Canonical pages and image sitemap.

@@ -1,36 +1,10 @@
 import crypto from 'node:crypto';
+import fs from 'node:fs';
+import path from 'node:path';
 
 const SITE_URL = 'https://krisalariverside.in/';
-const INDEX_URLS = [
-  'https://krisalariverside.in/',
-  'https://krisalariverside.in/3-bhk-wakad-central/',
-  'https://krisalariverside.in/4-bhk-sky-villa-wakad/',
-  'https://krisalariverside.in/wakad-new-launch-luxury-homes/',
-  'https://krisalariverside.in/pune-luxury-real-estate/',
-  'https://krisalariverside.in/krisala-riverside-price-floor-plan/',
-  'https://krisalariverside.in/krisala-developers-pune/',
-  'https://krisalariverside.in/west-pune-luxury-homes/',
-  'https://krisalariverside.in/hinjewadi-baner-balewadi-luxury-homes/',
-  'https://krisalariverside.in/aundh-pimple-nilakh-pimple-saudagar-upgrade/',
-  'https://krisalariverside.in/krisala-riverside-wakad/',
-  'https://krisalariverside.in/luxury-3-bhk-flats-wakad/',
-  'https://krisalariverside.in/luxury-4-bhk-flats-wakad/',
-  'https://krisalariverside.in/luxury-apartments-west-pune/',
-  'https://krisalariverside.in/3-bhk-flats-west-pune/',
-  'https://krisalariverside.in/4-bhk-flats-west-pune/',
-  'https://krisalariverside.in/luxury-projects-wakad/',
-  'https://krisalariverside.in/premium-projects-baner-balewadi/',
-  'https://krisalariverside.in/luxury-3-bhk-flats-baner/',
-  'https://krisalariverside.in/luxury-4-bhk-flats-baner/',
-  'https://krisalariverside.in/luxury-flats-balewadi-high-street/',
-  'https://krisalariverside.in/luxury-3-bhk-4-bhk-hinjewadi/',
-  'https://krisalariverside.in/3-bhk-4-bhk-flats-tathawade-punawale/',
-  'https://krisalariverside.in/krisala-riverside-brochure-floor-plan/',
-  'https://krisalariverside.in/krisala-riverside-vs-wakad-projects/',
-  'https://krisalariverside.in/nri-luxury-property-investment-wakad/',
-  'https://krisalariverside.in/river-view-flats-wakad-pune/',
-  'https://krisalariverside.in/ready-sky-deck-apartments-pune-west/',
-];
+const sitemapXml = fs.readFileSync(path.resolve(process.cwd(), 'public/sitemap.xml'), 'utf-8');
+const INDEX_URLS = [...sitemapXml.matchAll(/<loc>(https:\/\/[^<]+)<\/loc>/g)].map((m) => m[1]);
 const SITEMAPS = [
   'https://krisalariverside.in/sitemap-index.xml',
   'https://krisalariverside.in/sitemap.xml',

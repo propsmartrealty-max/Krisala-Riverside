@@ -2,3 +2,32 @@
 https://www.krisalariverside.in/* https://krisalariverside.in/:splat 301!
 http://krisalariverside.in/* https://krisalariverside.in/:splat 301!
 http://www.krisalariverside.in/* https://krisalariverside.in/:splat 301!
+
+# 301 Redirects from legacy slugs to Central Wakad canonical URLs
+/krisala-riverside-wakad/ /krisala-riverside-central-wakad/ 301
+/3-bhk-wakad-central/ /krisala-riverside-central-wakad-3-bhk/ 301
+/luxury-3-bhk-flats-wakad/ /krisala-riverside-central-wakad-3-bhk/ 301
+/3-bhk-flats-west-pune/ /krisala-riverside-central-wakad-3-bhk/ 301
+/4-bhk-sky-villa-wakad/ /krisala-riverside-central-wakad-4-bhk-sky-villas/ 301
+/luxury-4-bhk-flats-wakad/ /krisala-riverside-central-wakad-4-bhk-sky-villas/ 301
+/4-bhk-flats-west-pune/ /krisala-riverside-central-wakad-4-bhk-sky-villas/ 301
+/krisala-riverside-price-floor-plan/ /krisala-riverside-central-wakad-price-floor-plan/ 301
+/krisala-riverside-brochure-floor-plan/ /krisala-riverside-central-wakad-brochure/ 301
+/wakad-new-launch-luxury-homes/ /krisala-riverside-central-wakad-new-launch/ 301
+/luxury-projects-wakad/ /krisala-riverside-central-wakad/ 301
+/krisala-riverside-vs-wakad-projects/ /krisala-riverside-central-wakad-vs-wakad-projects/ 301
+/nri-luxury-property-investment-wakad/ /krisala-riverside-central-wakad-nri-investment/ 301
+/luxury-3-bhk-flats-baner/ /krisala-riverside-central-wakad-hinjewadi-baner/ 301
+/luxury-4-bhk-flats-baner/ /krisala-riverside-central-wakad-hinjewadi-baner/ 301
+/luxury-3-bhk-4-bhk-hinjewadi/ /krisala-riverside-central-wakad-hinjewadi-baner/ 301
+/hinjewadi-baner-balewadi-luxury-homes/ /krisala-riverside-central-wakad-hinjewadi-baner/ 301
+/luxury-flats-balewadi-high-street/ /krisala-riverside-central-wakad-balewadi-aundh/ 301
+/premium-projects-baner-balewadi/ /krisala-riverside-central-wakad-balewadi-aundh/ 301
+/3-bhk-4-bhk-flats-tathawade-punawale/ /krisala-riverside-central-wakad-tathawade-punawale/ 301
+/aundh-pimple-nilakh-pimple-saudagar-upgrade/ /krisala-riverside-central-wakad-pimple-nilakh-saudagar/ 301
+/ready-sky-deck-apartments-pune-west/ /krisala-riverside-central-wakad-sky-deck-homes/ 301
+/river-view-flats-wakad-pune/ /krisala-riverside-central-wakad-mula-river-view/ 301
+/krisala-developers-pune/ /krisala-developers-pune-wakad-ecosystem/ 301
+/pune-luxury-real-estate/ /pune-luxury-real-estate-krisala-riverside-wakad/ 301
+/west-pune-luxury-homes/ /west-pune-luxury-3-4-bhk-krisala-riverside/ 301
+/luxury-apartments-west-pune/ /west-pune-luxury-3-4-bhk-krisala-riverside/ 301
