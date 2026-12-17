@@ -66,7 +66,16 @@ export function SiteFooter() {
                 <KrisalaLogo />
               </div>
               <span className="mt-1 block text-white/85">
-                MahaRERA Registration: <strong className="text-[#DEC185]">P521000XXXXX</strong> (Update with official certificate ID)
+                MahaRERA Registration: <strong className="text-[#DEC185]">Under Process</strong> (Verify official details at{' '}
+                <a
+                  href="https://maharerait.mahaonline.gov.in/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-[#DEC185]"
+                >
+                  maharerait.mahaonline.gov.in
+                </a>
+                )
               </span>
               <a
                 href="https://maharerait.mahaonline.gov.in/"
