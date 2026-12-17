@@ -21,8 +21,8 @@ export function Hero({ onOpenInquiry }: HeroProps) {
           decoding="async"
           className="w-full h-full object-cover animate-slow-zoom"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0E1619] via-[#0E1619]/45 to-[#0E1619]/40" />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0E1619]/80 via-[#0E1619]/30 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0E1619] via-[#0E1619]/55 to-[#0E1619]/45" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#0E1619]/85 via-[#0E1619]/45 to-transparent" />
       </div>
 
       {/* Main Content */}
