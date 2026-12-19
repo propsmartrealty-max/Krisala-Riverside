@@ -2,6 +2,10 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 
+process.stdout.on('error', (err) => {
+  if (err?.code === 'EPIPE') process.exit(0);
+});
+
 const SITE_URL = 'https://krisalariverside.in/';
 const sitemapXml = fs.readFileSync(path.resolve(process.cwd(), 'public/sitemap.xml'), 'utf-8');
 const INDEX_URLS = [...sitemapXml.matchAll(/<loc>(https:\/\/[^<]+)<\/loc>/g)].map((m) => m[1]);
@@ -10,9 +14,21 @@ const SITEMAPS = [
   'https://krisalariverside.in/sitemap.xml',
   'https://krisalariverside.in/sitemap-images.xml',
 ];
+const WEBSUB_FEEDS = [
+  'https://krisalariverside.in/rss.xml',
+  'https://krisalariverside.in/google-shopping-feed.xml',
+];
 
 function b64url(input) {
   return Buffer.from(input).toString('base64url');
+}
+
+async function fetchWithRetry(url, options, maxAttempts = 3) {
+  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+    const res = await fetch(url, options);
+    if (res.status < 500 || attempt === maxAttempts) return res;
+    await new Promise((r) => setTimeout(r, attempt * 1500));
+  }
 }
 
 async function getAccessToken(sa) {
@@ -33,7 +49,7 @@ async function getAccessToken(sa) {
     .update(`${header}.${claim}`)
     .sign(sa.private_key, 'base64url');
 
-  const res = await fetch('https://oauth2.googleapis.com/token', {
+  const res = await fetchWithRetry('https://oauth2.googleapis.com/token', {
     method: 'POST',
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
     body: new URLSearchParams({
@@ -48,7 +64,20 @@ async function getAccessToken(sa) {
   return data.access_token;
 }
 
+async function pingWebSub() {
+  for (const feedUrl of WEBSUB_FEEDS) {
+    const res = await fetchWithRetry('https://pubsubhubbub.appspot.com/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ 'hub.mode': 'publish', 'hub.url': feedUrl }),
+    });
+    console.log(`Google WebSub ${feedUrl} -> HTTP ${res.status}`);
+  }
+}
+
 async function main() {
+  await pingWebSub();
+
   const rawJson = process.env.GSC_SERVICE_ACCOUNT_JSON;
   if (!rawJson) {
     console.log('GSC_SERVICE_ACCOUNT_JSON not set; skipping GSC API notification.');
@@ -62,22 +91,39 @@ async function main() {
     'Content-Type': 'application/json',
   };
 
+  let sitemapsOk = 0;
   for (const sm of SITEMAPS) {
-    const res = await fetch(
+    const res = await fetchWithRetry(
       `https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(SITE_URL)}/sitemaps/${encodeURIComponent(sm)}`,
       { method: 'PUT', headers }
     );
+    if (res.ok) sitemapsOk++;
     console.log(`GSC Sitemap ${sm} -> ${res.status}`);
   }
 
+  let published = 0;
+  let quotaStopped = false;
   for (const url of INDEX_URLS) {
-    const idxRes = await fetch('https://indexing.googleapis.com/v3/urlNotifications:publish', {
+    const idxRes = await fetchWithRetry('https://indexing.googleapis.com/v3/urlNotifications:publish', {
       method: 'POST',
       headers,
       body: JSON.stringify({ url, type: 'URL_UPDATED' }),
     });
-    console.log(`Google Indexing API ${url} -> ${idxRes.status}`);
+    if (idxRes.ok) {
+      published++;
+      console.log(`Google Indexing API ${url} -> ${idxRes.status}`);
+    } else if (idxRes.status === 429) {
+      quotaStopped = true;
+      console.log(`Google Indexing API daily quota reached (429) at ${url}; remaining URLs covered via GSC Sitemaps.`);
+      break;
+    } else {
+      console.warn(`Google Indexing API ${url} -> ${idxRes.status}`);
+    }
   }
+
+  console.log(
+    `GSC Notify Summary: sitemaps=${sitemapsOk}/${SITEMAPS.length}, indexingPublished=${published}/${INDEX_URLS.length}, quotaLimited=${quotaStopped}`
+  );
 }
 
 main().catch((err) => {
