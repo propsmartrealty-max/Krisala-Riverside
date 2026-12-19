@@ -9,9 +9,12 @@ initAnalytics();
 initDynamicFavicon();
 
 const rootEl = document.getElementById('root')!;
+const initialSlug =
+  typeof window !== 'undefined' ? window.location.pathname.replace(/^\/+|\/+$/g, '') : '';
+
 const app = (
   <StrictMode>
-    <App />
+    <App initialSlug={initialSlug} />
   </StrictMode>
 );
 
@@ -20,4 +23,3 @@ if (rootEl.hasChildNodes()) {
 } else {
   createRoot(rootEl).render(app);
 }
-

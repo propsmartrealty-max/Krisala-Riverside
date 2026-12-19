@@ -3,9 +3,13 @@ import { HERO_STATS } from '../data/projectData';
 
 interface HeroProps {
   onOpenInquiry: (context: string) => void;
+  eyebrow?: string;
+  headline?: string;
+  accent?: string;
+  summary?: string;
 }
 
-export function Hero({ onOpenInquiry }: HeroProps) {
+export function Hero({ onOpenInquiry, eyebrow, headline, accent, summary }: HeroProps) {
   return (
     <section className="relative min-h-screen flex flex-col justify-end overflow-hidden bg-[#0E1619] text-white">
       {/* Background Twilight Render */}
@@ -37,16 +41,20 @@ export function Hero({ onOpenInquiry }: HeroProps) {
 
           <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl font-normal leading-[1.03] tracking-[-0.01em] text-white mb-6">
             <span className="block text-xl sm:text-2xl tracking-[0.14em] uppercase text-[#DEC185] font-sans font-medium mb-2">
-              Krisala Riverside, Wakad Central
+              {eyebrow ?? 'Krisala Riverside, Wakad Central'}
             </span>
-            Where the River Meets{' '}
-            <span className="italic text-shimmer-gold">Architectural Stillness.</span>
+            {headline ?? 'Where the River Meets'}{' '}
+            <span className="italic text-shimmer-gold">{accent ?? 'Architectural Stillness.'}</span>
           </h1>
 
           <p className="text-base sm:text-lg text-white/80 font-light leading-relaxed max-w-xl mb-9">
-            Introducing <strong className="font-medium text-white">Krisala Riverside</strong> —
-            bespoke 3 &amp; 4 BHK sky and riverfront residences crafted with cantilevered decks,
-            private elevator foyers, and 270° waterfront serenity in the heart of Wakad.
+            {summary ?? (
+              <>
+                Introducing <strong className="font-medium text-white">Krisala Riverside</strong> —
+                bespoke 3 &amp; 4 BHK sky and riverfront residences crafted with cantilevered decks,
+                private elevator foyers, and 270° waterfront serenity in the heart of Wakad.
+              </>
+            )}
           </p>
 
           <div className="flex flex-wrap items-center gap-4">

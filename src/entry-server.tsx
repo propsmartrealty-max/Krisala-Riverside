@@ -2,10 +2,12 @@ import { StrictMode } from 'react';
 import { renderToString } from 'react-dom/server';
 import { App } from './App';
 
-export function render() {
+export { PROGRAMMATIC_ROUTES } from './data/programmaticRoutes';
+
+export function render(slug = '') {
   return renderToString(
     <StrictMode>
-      <App />
+      <App initialSlug={slug} />
     </StrictMode>
   );
 }

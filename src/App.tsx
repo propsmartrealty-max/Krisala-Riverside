@@ -13,10 +13,17 @@ import { InquiryModal } from './components/InquiryModal';
 import { FloatingConcierge } from './components/FloatingConcierge';
 import { SiteFooter } from './components/SiteFooter';
 import { Reveal } from './components/Reveal';
+import { RouteLandingPage } from './components/RouteLandingPage';
+import { findProgrammaticRoute } from './data/programmaticRoutes';
 
-export function App() {
+interface AppProps {
+  initialSlug?: string;
+}
+
+export function App({ initialSlug = '' }: AppProps) {
   const [modalOpen, setModalOpen] = useState(false);
   const [modalContext, setModalContext] = useState('Private Viewing Request');
+  const activeRoute = initialSlug ? findProgrammaticRoute(initialSlug) : undefined;
 
   const handleOpenInquiry = (context: string) => {
     setModalContext(context);
@@ -33,15 +40,31 @@ export function App() {
       </a>
       <Navbar onOpenInquiry={handleOpenInquiry} />
       <main id="main-content">
-        <Hero onOpenInquiry={handleOpenInquiry} />
-        <Reveal><ArchitecturalVision /></Reveal>
-        <Reveal><ResidencesSection onOpenInquiry={handleOpenInquiry} /></Reveal>
-        <Reveal><AmenitiesSection /></Reveal>
-        <Reveal><LocationSection /></Reveal>
-        <Reveal><LaunchContentHub onOpenInquiry={handleOpenInquiry} /></Reveal>
-        <Reveal><SeoEcosystemSection onOpenInquiry={handleOpenInquiry} /></Reveal>
-        <Reveal><FaqSection /></Reveal>
-        <Reveal><PrivateViewingSection /></Reveal>
+        {activeRoute ? (
+          <>
+            <Hero
+              onOpenInquiry={handleOpenInquiry}
+              eyebrow={activeRoute.h1Eyebrow}
+              headline={activeRoute.h1Headline}
+              accent={activeRoute.h1Accent}
+              summary={activeRoute.focusSummary}
+            />
+            <RouteLandingPage route={activeRoute} onOpenInquiry={handleOpenInquiry} />
+            <Reveal><PrivateViewingSection /></Reveal>
+          </>
+        ) : (
+          <>
+            <Hero onOpenInquiry={handleOpenInquiry} />
+            <Reveal><ArchitecturalVision /></Reveal>
+            <Reveal><ResidencesSection onOpenInquiry={handleOpenInquiry} /></Reveal>
+            <Reveal><AmenitiesSection /></Reveal>
+            <Reveal><LocationSection /></Reveal>
+            <Reveal><LaunchContentHub onOpenInquiry={handleOpenInquiry} /></Reveal>
+            <Reveal><SeoEcosystemSection onOpenInquiry={handleOpenInquiry} /></Reveal>
+            <Reveal><FaqSection /></Reveal>
+            <Reveal><PrivateViewingSection /></Reveal>
+          </>
+        )}
       </main>
       <SiteFooter />
       <InquiryModal
