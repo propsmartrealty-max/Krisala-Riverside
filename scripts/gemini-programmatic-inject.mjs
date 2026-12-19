@@ -8,11 +8,33 @@ if (!apiKey) {
   process.exit(1);
 }
 
-const MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
-const ENDPOINT = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent?key=${encodeURIComponent(apiKey)}`;
+const MODELS = [
+  process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite',
+  'gemini-2.5-flash-lite',
+  'gemini-2.0-flash',
+];
 const SERVER_ENTRY = path.resolve(process.cwd(), 'dist-ssr/entry-server.js');
 const OVERRIDES_PATH = path.resolve(process.cwd(), 'src/data/geminiInjectedOverrides.json');
 const GSC_SNAPSHOT_PATH = path.resolve(process.cwd(), 'dist/gsc-ranking-snapshot.json');
+
+const RESPONSE_SCHEMA = {
+  type: 'ARRAY',
+  items: {
+    type: 'OBJECT',
+    properties: {
+      slug: { type: 'STRING' },
+      title: { type: 'STRING' },
+      description: { type: 'STRING' },
+      focusSummary: { type: 'STRING' },
+      keywords: { type: 'STRING' },
+      keyHighlights: {
+        type: 'ARRAY',
+        items: { type: 'STRING' },
+      },
+    },
+    required: ['slug', 'title', 'description', 'focusSummary', 'keywords', 'keyHighlights'],
+  },
+};
 
 const VERIFIED_FACTS = `
 VERIFIED PROJECT FACTS (STRICTLY GROUNDED — NEVER INVENT CLAIMS):
@@ -24,7 +46,7 @@ VERIFIED PROJECT FACTS (STRICTLY GROUNDED — NEVER INVENT CLAIMS):
   2) The Promenade 3.5 BHK + Study: 1,620 sq.ft. carpet + 220 sq.ft. deck = 1,840 sq.ft. usable, 11.0 ft ceiling, 3/floor, ₹2.28 Cr* onwards
   3) The Sovereign 4 BHK Sky Villa: 2,280 sq.ft. carpet + 340 sq.ft. deck = 2,620 sq.ft. usable, 11.6 ft ceiling, 2/floor, ₹3.35 Cr* onwards
 - Connectivity: 4m Wakad Chowk Metro, 5m Mumbai-Pune Expressway, 6m Phoenix Mall of the Millennium, 7m Hinjewadi Phase 1, 8m Balewadi High Street, 9m Baner/Jupiter Hospital
-- Krisala Pune Portfolio: 41 Presidency Towers, 41 Commune, 41 Estasha (Wakad); 41 Luxovert, Aventis, Shakai, Big Heart, 41 Cosmo, 41 Elite (Tathawade); 41 Zillenia, 41 Estera, 41 Rizz (Punawale); 41 Evoke, 41 Magia (Ravet/Kiwale)
+- Krisala Pune Portfolio: 41 Presidency Towers, 41 Commune, 41 Estasha (Wakad); 41 Luxovert, Aventis, Shakai, Big Heart, 41 Cosmo, 41 Elite (Tathawade); 41 Zillenia, 41 Estera, 41 Rizz (Punawade/Punawale); 41 Evoke, 41 Magia (Ravet/Kiwale)
 - Contact: +91 77440 09295 | propsmartrealty@gmail.com
 `;
 
@@ -48,11 +70,61 @@ function loadCalibratedGscQueries() {
     const snap = JSON.parse(fs.readFileSync(GSC_SNAPSHOT_PATH, 'utf-8'));
     const live = (snap.rows || [])
       .filter((r) => r.keys?.[0] && !String(r.keys[0]).includes('site:'))
-      .map((r) => `${r.keys[0]} (pos:${Number(r.position).toFixed(1)}, imp:${r.impressions}, ctr:${(r.ctr * 100).toFixed(1)}%)`);
+      .map(
+        (r) =>
+          `${r.keys[0]} (pos:${Number(r.position).toFixed(1)}, imp:${r.impressions}, ctr:${(r.ctr * 100).toFixed(1)}%)`
+      );
     return live.length ? [...new Set([...live, ...base])] : base;
   } catch {
     return base;
   }
+}
+
+async function callGeminiWithFallback(prompt) {
+  let lastErr;
+  for (const model of MODELS) {
+    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`;
+    for (let attempt = 1; attempt <= 3; attempt++) {
+      try {
+        const res = await fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          signal: AbortSignal.timeout(25000),
+          body: JSON.stringify({
+            contents: [{ parts: [{ text: prompt }] }],
+            generationConfig: {
+              responseMimeType: 'application/json',
+              responseSchema: RESPONSE_SCHEMA,
+              temperature: 0.3,
+            },
+          }),
+        });
+
+        const data = await res.json();
+        if (res.ok) {
+          const raw = data.candidates?.[0]?.content?.parts?.[0]?.text;
+          if (!raw) throw new Error(`Empty response from ${model}`);
+          return JSON.parse(raw);
+        }
+
+        lastErr = new Error(`${model} HTTP ${res.status}: ${JSON.stringify(data)}`);
+        if (res.status === 404) break; // Try next fallback model immediately
+        if ((res.status === 429 || res.status === 503) && attempt < 3) {
+          const waitMs = attempt * 3000;
+          console.warn(`${model} HTTP ${res.status}, retrying in ${waitMs}ms...`);
+          await new Promise((r) => setTimeout(r, waitMs));
+          continue;
+        }
+        break;
+      } catch (err) {
+        lastErr = err;
+        if (attempt < 3) {
+          await new Promise((r) => setTimeout(r, attempt * 2000));
+        }
+      }
+    }
+  }
+  throw lastErr || new Error('All Gemini models failed');
 }
 
 async function generateBatch(routesBatch, gscSignals) {
@@ -66,10 +138,8 @@ For each route below, generate:
 2) "title": high-CTR Google SERP title (45 to 60 characters max, unique across all routes)
 3) "description": action-oriented Google meta description (130 to 155 characters max, unique across all routes)
 4) "focusSummary": unique 2-sentence editorial summary tailored to that route's buyer intent
-5) "keywords": 8 to 12 comma-separated natural, intent-matched keywords for that specific route (no stuffing, no repetition)
+5) "keywords": 8 to 12 comma-separated natural, intent-matched keywords for that specific route (spell "rera" correctly, no stuffing, no repetition)
 6) "keyHighlights": array of 4 crisp, factual bullet strings tailored to that route
-
-Return a JSON array of objects with exact keys: "slug", "title", "description", "focusSummary", "keywords", "keyHighlights".
 
 Routes:
 ${JSON.stringify(
@@ -78,47 +148,31 @@ ${JSON.stringify(
   2
 )}`;
 
-  for (let attempt = 1; attempt <= 4; attempt++) {
-    const res = await fetch(ENDPOINT, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        contents: [{ parts: [{ text: prompt }] }],
-        generationConfig: {
-          responseMimeType: 'application/json',
-          temperature: 0.35,
-        },
-      }),
-    });
+  return callGeminiWithFallback(prompt);
+}
 
-    const data = await res.json();
-    if (res.ok) {
-      const raw = data.candidates?.[0]?.content?.parts?.[0]?.text;
-      if (!raw) throw new Error('Empty response from Gemini API');
-      return JSON.parse(raw);
-    }
-
-    if ((res.status === 429 || res.status === 503) && attempt < 4) {
-      const waitMs = attempt * 3500;
-      console.warn(`Gemini HTTP ${res.status}, retrying in ${waitMs}ms (attempt ${attempt}/4)...`);
-      await new Promise((r) => setTimeout(r, waitMs));
-      continue;
-    }
-
-    throw new Error(`Gemini API HTTP ${res.status}: ${JSON.stringify(data)}`);
-  }
+function cleanKeywordList(raw) {
+  const fixed = String(raw || '')
+    .replace(/\brcrea\b/gi, 'rera')
+    .replace(/\bpunawade\b/gi, 'punawale');
+  const unique = [...new Set(fixed.split(',').map((k) => k.trim()).filter(Boolean))];
+  return unique.slice(0, 12).join(', ');
 }
 
 function sanitizeGuardrails(item, seenTitles, seenDescriptions) {
+  const forbidden = /(P521000XXXXX|lorem|ipsum|TBD|placeholder)/i;
   const title = String(item.title || '').replace(/\s+/g, ' ').trim().slice(0, 62);
   const description = String(item.description || '').replace(/\s+/g, ' ').trim().slice(0, 158);
   const focusSummary = String(item.focusSummary || '').replace(/\s+/g, ' ').trim();
-  const keywords = String(item.keywords || '').replace(/\s+/g, ' ').trim();
+  const keywords = cleanKeywordList(item.keywords);
   const keyHighlights = Array.isArray(item.keyHighlights)
     ? item.keyHighlights.map((h) => String(h).trim()).filter(Boolean).slice(0, 4)
     : [];
 
   if (!title || !description || !focusSummary) return null;
+  if (forbidden.test(title) || forbidden.test(description) || forbidden.test(focusSummary)) {
+    return null;
+  }
   if (seenTitles.has(title.toLowerCase()) || seenDescriptions.has(description.toLowerCase())) {
     return null;
   }
@@ -151,7 +205,7 @@ async function main() {
 
   for (let i = 0; i < PROGRAMMATIC_ROUTES.length; i += batchSize) {
     const batch = PROGRAMMATIC_ROUTES.slice(i, i + batchSize);
-    console.log(`Hardening batch ${Math.floor(i / batchSize) + 1} (${batch.length} routes) via ${MODEL}...`);
+    console.log(`Hardening batch ${Math.floor(i / batchSize) + 1} (${batch.length} routes)...`);
     const items = await generateBatch(batch, gscSignals);
 
     for (const item of items) {
@@ -163,9 +217,14 @@ async function main() {
     }
     fs.writeFileSync(OVERRIDES_PATH, JSON.stringify(overrides, null, 2) + '\n', 'utf-8');
   }
+
+  const covered = PROGRAMMATIC_ROUTES.filter((r) => Boolean(overrides[r.slug])).length;
   console.log(
-    `Google SEO hardened & injected ${Object.keys(overrides).length}/${PROGRAMMATIC_ROUTES.length} routes (0 duplicate titles/descriptions)`
+    `Gemini API hardened & injected ${covered}/${PROGRAMMATIC_ROUTES.length} routes (0 duplicate titles/descriptions)`
   );
+  if (covered < PROGRAMMATIC_ROUTES.length) {
+    process.exit(1);
+  }
 }
 
 main().catch((err) => {
