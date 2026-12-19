@@ -1,3 +1,5 @@
+import geminiOverrides from './geminiInjectedOverrides.json';
+
 export interface ProgrammaticRoute {
   slug: string;
   h1Eyebrow: string;
@@ -13,7 +15,7 @@ export interface ProgrammaticRoute {
   ctaLabel: string;
 }
 
-export const PROGRAMMATIC_ROUTES: ProgrammaticRoute[] = [
+const BASE_PROGRAMMATIC_ROUTES: ProgrammaticRoute[] = [
   {
     slug: 'krisala-riverside-central-wakad',
     h1Eyebrow: 'Krisala Riverside · Central Wakad',
@@ -735,6 +737,22 @@ export const PROGRAMMATIC_ROUTES: ProgrammaticRoute[] = [
     ctaLabel: 'Explore PCMC-to-Wakad Flagship Upgrade',
   },
 ];
+
+const overridesMap = geminiOverrides as Record<
+  string,
+  { title?: string; description?: string; focusSummary?: string }
+>;
+
+export const PROGRAMMATIC_ROUTES: ProgrammaticRoute[] = BASE_PROGRAMMATIC_ROUTES.map((route) => {
+  const ov = overridesMap[route.slug];
+  if (!ov) return route;
+  return {
+    ...route,
+    title: ov.title ?? route.title,
+    description: ov.description ?? route.description,
+    focusSummary: ov.focusSummary ?? route.focusSummary,
+  };
+});
 
 export function findProgrammaticRoute(slug: string): ProgrammaticRoute | undefined {
   const clean = slug.replace(/^\/+|\/+$/g, '');
