@@ -1,4 +1,4 @@
-name: Search Engine & GSC Auto-Index
+name: Gemini, GSC, Cloudflare & IndexNow SEO Sync
 
 on:
   push:
@@ -24,13 +24,21 @@ jobs:
         if: github.event_name == 'push'
         run: sleep 35
 
-      - name: Notify Google Search Console & Indexing API (All 10 URLs)
+      - name: Purge Cloudflare Edge Cache (if configured)
+        if: ${{ secrets.CLOUDFLARE_ZONE_ID != '' && secrets.CLOUDFLARE_API_TOKEN != '' }}
+        env:
+          CLOUDFLARE_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          curl -fsS -X POST "https://api.cloudflare.com/client/v4/zones/${CLOUDFLARE_ZONE_ID}/purge_cache" \
+            -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" \
+            -H "Content-Type: application/json" \
+            -d '{"purge_everything":true}'
+
+      - name: Notify Google Search Console & Indexing API (All 25 URLs + Sitemaps)
         env:
           GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
         run: node scripts/gsc-notify.mjs
 
-      - name: Ping IndexNow (Bing & Yahoo — All 10 URLs + Feeds)
-        run: |
-          curl -fsS -X POST https://api.indexnow.org/indexnow \
-            -H "Content-Type: application/json" \
-            -d '{"host":"krisalariverside.in","key":"krisala2026indexnow","keyLocation":"https://krisalariverside.in/krisala2026indexnow.txt","urlList":["https://krisalariverside.in/","https://krisalariverside.in/3-bhk-wakad-central/","https://krisalariverside.in/4-bhk-sky-villa-wakad/","https://krisalariverside.in/wakad-new-launch-luxury-homes/","https://krisalariverside.in/pune-luxury-real-estate/","https://krisalariverside.in/krisala-riverside-price-floor-plan/","https://krisalariverside.in/krisala-developers-pune/","https://krisalariverside.in/west-pune-luxury-homes/","https://krisalariverside.in/hinjewadi-baner-balewadi-luxury-homes/","https://krisalariverside.in/aundh-pimple-nilakh-pimple-saudagar-upgrade/","https://krisalariverside.in/google-shopping-feed.xml"]}'
+      - name: Ping IndexNow (Bing, Yahoo & Yandex — All 25 Canonical URLs)
+        run: node scripts/indexnow-ping.mjs
