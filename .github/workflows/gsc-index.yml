@@ -8,6 +8,9 @@ on:
     - cron: '0 4 * * *'
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   notify-search-engines:
     runs-on: ubuntu-latest
@@ -19,6 +22,30 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
+
+      - name: Install dependencies (when Gemini calibration is enabled)
+        if: ${{ github.event_name != 'push' && secrets.GEMINI_API_KEY != '' }}
+        run: npm ci
+
+      - name: Run Calibrated Gemini + GSC SEO Pipeline (on schedule / manual)
+        if: ${{ github.event_name != 'push' && secrets.GEMINI_API_KEY != '' }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          CLOUDFLARE_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: npm run seo:pipeline
+
+      - name: Commit updated Gemini SEO overrides & sitemaps (if changed)
+        if: ${{ github.event_name != 'push' && secrets.GEMINI_API_KEY != '' }}
+        run: |
+          if [ -n "$(git status --porcelain src/data/geminiInjectedOverrides.json public/sitemap.xml public/sitemap-index.xml public/rss.xml public/feed.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add src/data/geminiInjectedOverrides.json public/sitemap.xml public/sitemap-index.xml public/rss.xml public/feed.json
+            git commit -m "chore(seo): automated Gemini + GSC calibration sync"
+            git push
+          fi
 
       - name: Wait for Cloudflare Pages deployment (on push)
         if: github.event_name == 'push'
