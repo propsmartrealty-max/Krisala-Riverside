@@ -89,12 +89,36 @@ async function main() {
   }
 
   run('npx tsc --noEmit && npm run build');
+  verifyDistIntegrity();
   await purgeCloudflareEdge();
   run('node scripts/indexnow-ping.mjs');
 
   if (process.env.GSC_SERVICE_ACCOUNT_JSON) {
     run('node scripts/gsc-notify.mjs');
   }
+}
+
+function verifyDistIntegrity() {
+  const distDir = path.resolve(process.cwd(), 'dist');
+  const sitemapXml = fs.readFileSync(path.join(distDir, 'sitemap.xml'), 'utf-8');
+  const urls = [...sitemapXml.matchAll(/<loc>(https:\/\/[^<]+)<\/loc>/g)].map((m) => m[1]);
+  const titles = new Set();
+  const descs = new Set();
+
+  for (const u of urls) {
+    const rel = new URL(u).pathname.replace(/^\/+|\/+$/g, '');
+    const htmlPath = rel ? path.join(distDir, rel, 'index.html') : path.join(distDir, 'index.html');
+    if (!fs.existsSync(htmlPath)) throw new Error(`Missing built HTML for ${u}`);
+    const html = fs.readFileSync(htmlPath, 'utf-8');
+    const t = html.match(/<title>([\s\S]*?)<\/title>/)?.[1]?.trim() || '';
+    const d = html.match(/<meta\s+name="description"\s+content="([^"]+)"/)?.[1]?.trim() || '';
+    if (!t || !d) throw new Error(`Missing title/description for ${u}`);
+    if (titles.has(t)) throw new Error(`Duplicate <title> detected: ${t}`);
+    if (descs.has(d)) throw new Error(`Duplicate description detected: ${d}`);
+    titles.add(t);
+    descs.add(d);
+  }
+  console.log(`Integrity gate passed: ${urls.length} URLs, ${titles.size} unique titles, ${descs.size} unique descriptions.`);
 }
 
 main().catch((err) => {

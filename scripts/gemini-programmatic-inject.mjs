@@ -12,6 +12,7 @@ const MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 const ENDPOINT = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent?key=${encodeURIComponent(apiKey)}`;
 const SERVER_ENTRY = path.resolve(process.cwd(), 'dist-ssr/entry-server.js');
 const OVERRIDES_PATH = path.resolve(process.cwd(), 'src/data/geminiInjectedOverrides.json');
+const GSC_SNAPSHOT_PATH = path.resolve(process.cwd(), 'dist/gsc-ranking-snapshot.json');
 
 const VERIFIED_FACTS = `
 VERIFIED PROJECT FACTS (STRICTLY GROUNDED — NEVER INVENT CLAIMS):
@@ -40,11 +41,25 @@ const GSC_PRIORITY_QUERIES = [
   'luxury 4 bhk flats in wakad',
 ];
 
-async function generateBatch(routesBatch) {
+function loadCalibratedGscQueries() {
+  const base = [...GSC_PRIORITY_QUERIES];
+  if (!fs.existsSync(GSC_SNAPSHOT_PATH)) return base;
+  try {
+    const snap = JSON.parse(fs.readFileSync(GSC_SNAPSHOT_PATH, 'utf-8'));
+    const live = (snap.rows || [])
+      .filter((r) => r.keys?.[0] && !String(r.keys[0]).includes('site:'))
+      .map((r) => `${r.keys[0]} (pos:${Number(r.position).toFixed(1)}, imp:${r.impressions}, ctr:${(r.ctr * 100).toFixed(1)}%)`);
+    return live.length ? [...new Set([...live, ...base])] : base;
+  } catch {
+    return base;
+  }
+}
+
+async function generateBatch(routesBatch, gscSignals) {
   const prompt = `You are an enterprise Google SEO & SERP ranking strategist for Indian luxury real estate, strictly following Google Search Essentials & Spam Policies (zero keyword stuffing, natural phrasing, unique value per URL).
 ${VERIFIED_FACTS}
 
-GSC Priority Queries to naturally capture across the ecosystem: ${GSC_PRIORITY_QUERIES.join(', ')}.
+Live Calibrated GSC Telemetry & Priority Queries: ${gscSignals.join(' | ')}.
 
 For each route below, generate:
 1) "slug": exact slug provided
@@ -126,6 +141,7 @@ async function main() {
   }
 
   const { PROGRAMMATIC_ROUTES } = await import(pathToFileURL(SERVER_ENTRY).href);
+  const gscSignals = loadCalibratedGscQueries();
   const overrides = fs.existsSync(OVERRIDES_PATH)
     ? JSON.parse(fs.readFileSync(OVERRIDES_PATH, 'utf-8'))
     : {};
@@ -136,7 +152,7 @@ async function main() {
   for (let i = 0; i < PROGRAMMATIC_ROUTES.length; i += batchSize) {
     const batch = PROGRAMMATIC_ROUTES.slice(i, i + batchSize);
     console.log(`Hardening batch ${Math.floor(i / batchSize) + 1} (${batch.length} routes) via ${MODEL}...`);
-    const items = await generateBatch(batch);
+    const items = await generateBatch(batch, gscSignals);
 
     for (const item of items) {
       if (!item?.slug) continue;
