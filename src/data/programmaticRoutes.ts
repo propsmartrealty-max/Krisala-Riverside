@@ -7,6 +7,7 @@ export interface ProgrammaticRoute {
   h1Accent: string;
   title: string;
   description: string;
+  keywords?: string;
   focusSummary: string;
   keyHighlights: string[];
   deepDiveSections: { heading: string; body: string }[];
@@ -740,7 +741,13 @@ const BASE_PROGRAMMATIC_ROUTES: ProgrammaticRoute[] = [
 
 const overridesMap = geminiOverrides as Record<
   string,
-  { title?: string; description?: string; focusSummary?: string }
+  {
+    title?: string;
+    description?: string;
+    keywords?: string;
+    focusSummary?: string;
+    keyHighlights?: string[];
+  }
 >;
 
 export const PROGRAMMATIC_ROUTES: ProgrammaticRoute[] = BASE_PROGRAMMATIC_ROUTES.map((route) => {
@@ -750,7 +757,10 @@ export const PROGRAMMATIC_ROUTES: ProgrammaticRoute[] = BASE_PROGRAMMATIC_ROUTES
     ...route,
     title: ov.title ?? route.title,
     description: ov.description ?? route.description,
+    keywords: ov.keywords ?? route.keywords,
     focusSummary: ov.focusSummary ?? route.focusSummary,
+    keyHighlights:
+      ov.keyHighlights && ov.keyHighlights.length === 4 ? ov.keyHighlights : route.keyHighlights,
   };
 });
 

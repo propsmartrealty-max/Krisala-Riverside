@@ -53,6 +53,12 @@ async function prerender() {
         `<meta name="description" content="${safeDesc}" />`
       )
       .replace(
+        /<meta\s+name="keywords"\s+content="[^"]*"\s*\/>/,
+        route.keywords
+          ? `<meta name="keywords" content="${escapeHtml(route.keywords)}" />`
+          : '$&'
+      )
+      .replace(
         /<link rel="canonical" href="https:\/\/krisalariverside\.in\/" \/>/,
         `<link rel="canonical" href="${canonicalUrl}" />`
       )
