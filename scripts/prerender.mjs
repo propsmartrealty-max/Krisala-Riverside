@@ -15,6 +15,18 @@ function escapeHtml(str) {
     .replaceAll('"', '&quot;');
 }
 
+function buildFaqSchemaBlock(faqId, faqs) {
+  const entities = faqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: faq.answer,
+    },
+  }));
+  return `"@type": "FAQPage",\n            "@id": ${JSON.stringify(faqId)},\n            "mainEntity": ${JSON.stringify(entities)}`;
+}
+
 async function prerender() {
   let template = fs.readFileSync(indexPath, 'utf-8');
 
@@ -28,22 +40,26 @@ async function prerender() {
     }
   }
 
-  const { render, PROGRAMMATIC_ROUTES } = await import(pathToFileURL(serverEntry).href);
+  const { render, PROGRAMMATIC_ROUTES, SEO_FAQS } = await import(pathToFileURL(serverEntry).href);
   const appHtml = render('');
+  const faqRegex = /"@type": "FAQPage",\s*"@id": "https:\/\/krisalariverside\.in\/#faq",\s*"mainEntity": \[\s*\{[\s\S]*?\}\s*\]/;
 
-  const rootHtml = template.replace('<div id="root"></div>', `<div id="root">${appHtml}</div>`);
+  const rootHtml = template
+    .replace('<div id="root"></div>', `<div id="root">${appHtml}</div>`)
+    .replace(faqRegex, buildFaqSchemaBlock('https://krisalariverside.in/#faq', SEO_FAQS));
   if (rootHtml === template) {
     throw new Error('Failed to inject pre-rendered HTML into <div id="root"></div>');
   }
 
   fs.writeFileSync(indexPath, rootHtml, 'utf-8');
-  console.log(`Pre-rendered ${appHtml.length} bytes into dist/index.html`);
+  console.log(`Pre-rendered ${appHtml.length} bytes into dist/index.html (${SEO_FAQS.length} FAQs in JSON-LD)`);
 
   for (const route of PROGRAMMATIC_ROUTES) {
     const canonicalUrl = `https://krisalariverside.in/${route.slug}/`;
     const safeTitle = escapeHtml(route.title);
     const safeDesc = escapeHtml(route.description);
     const routeAppHtml = render(route.slug);
+    const routeFaqs = (route.faqIndices || []).map((idx) => SEO_FAQS[idx]).filter(Boolean);
 
     let routeHtml = template
       .replace('<div id="root"></div>', `<div id="root">${routeAppHtml}</div>`)
@@ -97,6 +113,10 @@ async function prerender() {
       .replace(
         /"@type": "WebPage",\s*"@id": "https:\/\/krisalariverside\.in\/#webpage",\s*"url": "https:\/\/krisalariverside\.in\/"/,
         `"@type": "WebPage",\n            "@id": "${canonicalUrl}#webpage",\n            "url": "${canonicalUrl}"`
+      )
+      .replace(
+        faqRegex,
+        buildFaqSchemaBlock(`${canonicalUrl}#faq`, routeFaqs.length ? routeFaqs : SEO_FAQS.slice(0, 6))
       );
 
     const routeDir = path.join(distDir, route.slug);
@@ -214,13 +234,36 @@ ${feedItems
     2
   );
 
+  const llmsTxt = `# Krisala Riverside, Central Wakad
+
+> Krisala Riverside is an ultra-luxury 4.5-acre residential development by Krisala Developers along the Mula Riverfront in Central Wakad, Pune West, offering 3 BHK, 3.5 BHK + Study, and 4 BHK Sky Villas from ₹1.85 Cr* to ₹3.35 Cr* onwards.
+
+Key project details: Survey No. 114, Mula Riverfront Road, Near Bhujbal Chowk, Central Wakad, Pune 411057 (+91 77440 09295, propsmartrealty@gmail.com).
+
+## All Canonical Project, Corridor & Internal Krisala Pages (${allUrls.length} URLs)
+
+- [Krisala Riverside, Central Wakad — Flagship Home](https://krisalariverside.in/): Overview, 3 & 4 BHK configurations, 40+ amenities, connectivity, 24 blogs, and 32 FAQs.
+${PROGRAMMATIC_ROUTES.map((r) => `- [${r.title}](https://krisalariverside.in/${r.slug}/): ${r.description}`).join('\n')}
+- [Digital E-Brochure](https://krisalariverside.in/krisala-riverside-wakad-brochure.html): Printable fact sheet for 3 & 4 BHK residences.
+
+## Feeds & Machine-Readable Resources
+
+- [Complete Knowledge Dossier](https://krisalariverside.in/llms-full.txt): Extended architectural, connectivity, comparison, and portfolio reference.
+- [Structured AI Knowledge Graph](https://krisalariverside.in/ai-knowledge-graph.json): Machine-readable JSON-LD entity graph for RAG & LLM grounding.
+- [Agentic Resource Discovery (ARD)](https://krisalariverside.in/.well-known/ard.json): Standard ARD manifest for autonomous agents.
+- [RSS 2.0 Feed](https://krisalariverside.in/rss.xml) & [JSON Feed 1.1](https://krisalariverside.in/feed.json): Synchronized feed of all ${allUrls.length} canonical URLs.
+- [Property & Unit Catalog Feed](https://krisalariverside.in/google-shopping-feed.xml): RSS 2.0 product catalog with INR pricing.
+- [XML Sitemap Index](https://krisalariverside.in/sitemap-index.xml): Canonical pages and image sitemap.
+`;
+
   for (const targetDir of [distDir, publicDir]) {
     fs.writeFileSync(path.join(targetDir, 'sitemap.xml'), sitemapXml, 'utf-8');
     fs.writeFileSync(path.join(targetDir, 'sitemap-index.xml'), sitemapIndexXml, 'utf-8');
     fs.writeFileSync(path.join(targetDir, 'rss.xml'), rssXml, 'utf-8');
     fs.writeFileSync(path.join(targetDir, 'feed.json'), jsonFeed, 'utf-8');
+    fs.writeFileSync(path.join(targetDir, 'llms.txt'), llmsTxt, 'utf-8');
   }
-  console.log(`Synced ${allUrls.length} URLs across sitemap.xml, sitemap-index.xml, rss.xml, and feed.json`);
+  console.log(`Synced ${allUrls.length} URLs across sitemap.xml, sitemap-index.xml, rss.xml, feed.json, and llms.txt`);
 }
 
 prerender();
