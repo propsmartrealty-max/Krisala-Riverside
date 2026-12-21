@@ -39,6 +39,16 @@ export function SiteFooter() {
               { label: 'MahaRERA & Aluform Specs', href: '/krisala-riverside-central-wakad-maharera-specs/' },
               { label: 'Kothrud, Bavdhan & Sus', href: '/krisala-riverside-central-wakad-kothrud-bavdhan-sus/' },
               { label: 'Ravet & Kiwale Upgrade', href: '/krisala-riverside-central-wakad-ravet-kiwale/' },
+              { label: 'Atelier, Promenade & Sovereign', href: '/krisala-riverside-central-wakad-atelier-promenade-sovereign/' },
+              { label: '41 Presidency Towers Wakad', href: '/krisala-41-presidency-towers-wakad/' },
+              { label: '41 Commune & 41 Estasha', href: '/krisala-41-commune-estasha-wakad/' },
+              { label: '41 Luxovert Tathawade', href: '/krisala-41-luxovert-tathawade/' },
+              { label: 'Krisala Aventis Tathawade', href: '/krisala-aventis-tathawade/' },
+              { label: 'Shakai & Big Heart', href: '/krisala-shakai-big-heart-tathawade/' },
+              { label: '41 Cosmo & 41 Elite', href: '/krisala-41-cosmo-elite-tathawade/' },
+              { label: '41 Zillenia, Estera & Rizz', href: '/krisala-41-zillenia-estera-rizz-punawale/' },
+              { label: '41 Evoke & 41 Magia', href: '/krisala-41-evoke-magia-ravet-kiwale/' },
+              { label: 'Krisala Zoy+ & West World', href: '/krisala-zoy-plus-west-world-hinjewadi-balewadi/' },
               { label: 'Digital E-Brochure', href: '/krisala-riverside-wakad-brochure.html' },
             ].map((item) => (
               <a

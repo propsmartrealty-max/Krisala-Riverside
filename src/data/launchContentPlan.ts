@@ -299,6 +299,90 @@ export const LAUNCH_CONTENT_ARTICLES: LaunchGuideArticle[] = [
       'Review unit-wise carpet area, floor rise & milestone payment sheet on-site',
     ],
   },
+  {
+    slug: 'krisala-41-presidency-towers-commune-estasha-wakad',
+    intentTag: 'Krisala Wakad Portfolio · 41 Series',
+    readTime: '5 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'Krisala in Wakad: From 41 Presidency Towers, 41 Commune & 41 Estasha to Flagship Krisala Riverside',
+    summary:
+      'Krisala Developers’ deep Wakad roots span serviced studio & commercial landmarks like 41 Presidency Towers, 41 Commune, and 41 Estasha—culminating in Krisala Riverside, Central Wakad’s 4.5-acre Mula Riverfront residential flagship.',
+    keyPoints: [
+      '41 Presidency Towers & 41 Estasha: delivered Wakad rental & executive hubs',
+      '41 Commune (Wakad): turnkey smart studios & co-working ecosystem',
+      'Krisala Riverside: ultra-luxury 3 & 4 BHK riverfront residential evolution',
+    ],
+  },
+  {
+    slug: 'krisala-41-luxovert-aventis-shakai-cosmo-tathawade',
+    intentTag: 'Krisala Tathawade Portfolio',
+    readTime: '5 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'Krisala Developers in Tathawade: 41 Luxovert, Aventis, Shakai, 41 Cosmo & 41 Elite Portfolio Guide',
+    summary:
+      'Across Tathawade and the Aundh–Ravet BRTS corridor, Krisala Developers’ smart-living towers—41 Luxovert, Krisala Aventis, Shakai, Big Heart, 41 Cosmo NXT, and 41 Elite—connect seamlessly to flagship Krisala Riverside in neighboring Central Wakad.',
+    keyPoints: [
+      '41 Luxovert & Krisala Aventis: tall-tower 2, 3 & 4 BHK smart homes in Tathawade',
+      '41 Cosmo / NXT & 41 Elite: delivered & zero-wastage BRTS corridor communities',
+      '8-minute transition to Central Wakad’s flagship Mula Riverfront 4 BHK Sky Villas',
+    ],
+  },
+  {
+    slug: 'krisala-41-zillenia-estera-rizz-punawale',
+    intentTag: 'Krisala Punawale Portfolio',
+    readTime: '4 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'Krisala Punawale Projects (41 Zillenia, 41 Estera & 41 Rizz) vs. Central Wakad Riverfront Flagship',
+    summary:
+      'Punawale families who trust Krisala’s 41 Zillenia (Phase 1 & 2), 41 Estera, and 41 Rizz often compare upgrading locally versus stepping into Central Wakad’s 4.5-acre Mula Riverfront address at Krisala Riverside.',
+    keyPoints: [
+      '41 Zillenia, 41 Estera & 41 Rizz: trusted 2, 2.5 & 3 BHK Punawale communities',
+      'Central Wakad adds direct Wakad Chowk Metro & Phoenix Mall 4–6 min proximity',
+      '1,505–2,620 sq.ft. large-format 3 & 4 BHK Sky Villas at Krisala Riverside',
+    ],
+  },
+  {
+    slug: 'krisala-41-evoke-magia-zoy-plus-west-pune',
+    intentTag: 'Ravet, Kiwale & Hinjewadi Portfolio',
+    readTime: '4 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'Krisala Across Ravet, Kiwale, Hinjewadi & Balewadi: 41 Evoke, 41 Magia, Zoy+ & 41 West World',
+    summary:
+      'From G+19 towers 41 Evoke and 41 Magia near Mukai Chowk in Ravet–Kiwale to Krisala Zoy+ in Hinjewadi Phase 1 and 41 West World in Balewadi, every West Pune corridor converges on flagship Krisala Riverside, Central Wakad.',
+    keyPoints: [
+      'Delivered landmarks Palash, Krisanta Skyline & 41 Adora in Ravet–Kiwale',
+      'IT-corridor hubs Krisala Zoy+ & 41 Commune near Hinjewadi Phase 1',
+      'Unified Krisala quality ethos led by Central Wakad’s Mula Riverfront towers',
+    ],
+  },
+  {
+    slug: 'bhujbal-chowk-datta-mandir-road-central-wakad-guide',
+    intentTag: 'Central Wakad Micro-Locations',
+    readTime: '4 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'Central Wakad Micro-Markets: Bhujbal Chowk, Mula Riverfront Road, Datta Mandir & Kaspate Wasti',
+    summary:
+      'Within Wakad, Survey No. 114 on Mula Riverfront Road near Bhujbal Chowk combines the highest civic prestige—minutes from Datta Mandir Road, Kaspate Wasti, Wakad Chowk Metro, and the Mumbai–Pune Expressway.',
+    keyPoints: [
+      'Direct signal-free access to Mumbai–Pune Expressway & Hinjewadi Phase 1',
+      '4 minutes to Wakad Chowk Metro & 6 minutes to Phoenix Mall of the Millennium',
+      'Quiet riverfront cul-de-sac insulated from arterial Wakad traffic',
+    ],
+  },
+  {
+    slug: 'horizon-sky-club-32nd-level-infinity-pool-wakad',
+    intentTag: 'Sky Club & Waterfront Amenities',
+    readTime: '4 min read',
+    publishedDate: 'Dec 2026',
+    headline: 'Inside The Horizon Sky Club (32nd Level) & 450m Mula Riverfront Promenade at Krisala Riverside',
+    summary:
+      'Very few residential towers in West Pune dedicate an entire 32nd-level sky deck to a temperature-controlled infinity pool, sunken firepit lounge, and stargazing observatory paired with 450 meters of ground-level riverfront promenade.',
+    keyPoints: [
+      'Heated 32nd-level rooftop infinity pool overlooking the Mula River bend',
+      '450m landscaped riverfront boardwalk, zen reflecting courts & pet spa',
+      'Technogym studio, Himalayan salt sauna & indoor squash/badminton courts',
+    ],
+  },
 ];
 
 export const COMPARISON_ROWS = [

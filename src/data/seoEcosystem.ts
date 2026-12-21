@@ -495,4 +495,46 @@ export const SEO_FAQS: FaqItem[] = [
     answer:
       'You can schedule a private chauffeur-driven site visit or request the itemized cost sheet and 2D floor plans directly on https://krisalariverside.in/, by calling +91 77440 09295, or emailing propsmartrealty@gmail.com.',
   },
+  {
+    topic: 'Krisala Developers',
+    question: 'What are Krisala Developers’ other projects in Wakad besides Krisala Riverside?',
+    answer:
+      'Alongside flagship Krisala Riverside in Central Wakad (3 & 4 BHK Riverfront), Krisala Developers’ Wakad portfolio includes 41 Presidency Towers on Wakad Chowk Road, 41 Commune (smart studios & co-working), and delivered studio community 41 Estasha.',
+  },
+  {
+    topic: 'Krisala Developers',
+    question: 'Which Krisala Developers projects are located in Tathawade and on Aundh–Ravet BRTS Road?',
+    answer:
+      'In Tathawade, Krisala Developers’ portfolio spans Krisala 41 Luxovert (2, 3 & 4 BHK), Krisala Aventis (wellness towers on Aundh–Ravet BRTS Road), Krisala Shakai, Krisala Big Heart, 41 Cosmo / 41 Cosmo NXT, and Krisala 41 Elite.',
+  },
+  {
+    topic: 'Krisala Developers',
+    question: 'What Krisala projects are available in Punawale, Ravet, Kiwale, and Hinjewadi?',
+    answer:
+      'In Punawale: 41 Zillenia (Phase 1 & 2), 41 Estera, and 41 Rizz. In Ravet & Kiwale: 41 Evoke, 41 Magia, Palash, Krisanta Skyline, and 41 Adora. In Hinjewadi & Balewadi: Krisala Zoy+, 41 Commune (Hinjewadi), and 41 West World.',
+  },
+  {
+    topic: 'Krisala Riverside',
+    question: 'What are the three residence wings/configurations inside Krisala Riverside, Central Wakad?',
+    answer:
+      'Krisala Riverside offers three signature layouts: The Atelier 3 BHK (1,505 sq.ft. total usable, 4 per floor, ₹1.85 Cr*+), The Promenade 3.5 BHK + Study (1,840 sq.ft. total usable, 3 per floor, ₹2.28 Cr*+), and The Sovereign 4 BHK Sky Villa (2,620 sq.ft. total usable, 2 per floor, ₹3.35 Cr*+).',
+  },
+  {
+    topic: 'Wakad Market',
+    question: 'Where exactly in Central Wakad is Krisala Riverside located relative to Bhujbal Chowk and Datta Mandir Road?',
+    answer:
+      'Krisala Riverside is situated at Survey No. 114 on Mula Riverfront Road, Near Bhujbal Chowk in Central Wakad, Pune 411057—minutes from Datta Mandir Road, Kaspate Wasti, Wakad Chowk Metro Station (4 mins), and Mumbai–Pune Expressway (5 mins).',
+  },
+  {
+    topic: 'Krisala Riverside',
+    question: 'What is included in The Horizon Sky Club on the 32nd level of Krisala Riverside?',
+    answer:
+      'The Horizon Sky Club on the 32nd level features a temperature-controlled rooftop infinity pool overlooking the Mula River, a sunken sunset firepit lounge, a skyline glass conservatory, and a stargazing & telescope deck.',
+  },
+  {
+    topic: 'Krisala Riverside',
+    question: 'Does Krisala Riverside Central Wakad offer zero-wastage layouts and staff quarters in 4 BHK Sky Villas?',
+    answer:
+      'Yes. All residences feature zero-wastage carpet-to-deck planning with private biometric elevator foyers, while The Sovereign 4 BHK Sky Villa additionally includes dual master suites, show kitchen + wet utility kitchen, and separate staff quarters.',
+  },
 ];
