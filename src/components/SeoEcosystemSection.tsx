@@ -329,6 +329,76 @@ export function SeoEcosystemSection({ onOpenInquiry }: SeoEcosystemSectionProps)
               ))}
             </div>
           </div>
+
+          {/* Core Google Topic-Cluster Pillar Guides (In-Body Link Equity) */}
+          <div className="mt-10 rounded-3xl bg-[#0E1619] text-white border border-white/10 p-6 sm:p-8 space-y-5">
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+              <div>
+                <span className="text-[10px] uppercase tracking-[0.22em] text-[#DEC185] font-semibold">
+                  Dedicated Central Wakad &amp; Krisala Ecosystem Guides
+                </span>
+                <h4 className="font-serif text-2xl sm:text-3xl text-white mt-0.5">
+                  Deep-Dive Resource Hubs for Buyers &amp; Investors
+                </h4>
+              </div>
+              <span className="text-xs text-white/70">35 Indexed HTML5 Pillar &amp; Spoke Pages</span>
+            </div>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {[
+                {
+                  eyebrow: 'Flagship Overview',
+                  title: 'Krisala Riverside Central Wakad',
+                  desc: '4.5-acre Mula Riverfront masterplan, 78% greens & 40+ amenities.',
+                  href: '/krisala-riverside-central-wakad/',
+                },
+                {
+                  eyebrow: '3 & 3.5 BHK Homes',
+                  title: '3 BHK & 3.5 BHK in Central Wakad',
+                  desc: '1,505–1,840 sq.ft. usable area with private lift foyer from ₹1.85 Cr*.',
+                  href: '/krisala-riverside-central-wakad-3-bhk/',
+                },
+                {
+                  eyebrow: 'Ultra-Luxury Sky Villas',
+                  title: '4 BHK Sky Villas Central Wakad',
+                  desc: '2,620 sq.ft. usable, 2 per floor & 340 sq.ft. sky deck from ₹3.35 Cr*.',
+                  href: '/krisala-riverside-central-wakad-4-bhk-sky-villas/',
+                },
+                {
+                  eyebrow: 'Pricing & 2D Plans',
+                  title: 'Price Sheet, Carpet Area & Brochure',
+                  desc: 'Itemized cost sheet, 2D floor plans & MahaRERA milestone schedule.',
+                  href: '/krisala-riverside-central-wakad-price-floor-plan/',
+                },
+                {
+                  eyebrow: '2026 Wakad Benchmark',
+                  title: 'Krisala Riverside vs. Top Wakad Projects',
+                  desc: 'Compare vs Austin Aurus, Broadway, Luxton, Embercrest & Kasturi.',
+                  href: '/krisala-riverside-central-wakad-vs-wakad-projects/',
+                },
+                {
+                  eyebrow: 'Complete Brand Portfolio',
+                  title: 'Krisala Developers Pune Ecosystem',
+                  desc: '41 Presidency, Commune, Luxovert, Aventis, Zillenia & Evoke directory.',
+                  href: '/krisala-developers-pune-wakad-ecosystem/',
+                },
+              ].map((hub) => (
+                <a
+                  key={hub.href}
+                  href={hub.href}
+                  className="p-5 rounded-2xl bg-[#152125] border border-white/10 hover:border-[#C5A059] transition-colors flex flex-col justify-between gap-2"
+                >
+                  <span className="text-[10px] uppercase tracking-[0.18em] text-[#DEC185] font-semibold">
+                    {hub.eyebrow}
+                  </span>
+                  <div className="font-serif text-lg text-white font-medium">{hub.title}</div>
+                  <p className="text-xs text-white/75 font-light leading-relaxed">{hub.desc}</p>
+                  <span className="inline-flex items-center gap-1 text-xs font-semibold text-[#DEC185] pt-1">
+                    Open Guide <ArrowUpRight className="w-3.5 h-3.5" />
+                  </span>
+                </a>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
     </section>
