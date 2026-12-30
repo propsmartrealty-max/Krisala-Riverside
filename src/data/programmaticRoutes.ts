@@ -1037,6 +1037,366 @@ const BASE_PROGRAMMATIC_ROUTES: ProgrammaticRoute[] = [
     articleIndices: [6, 11, 23],
     ctaLabel: 'Compare All 3 Wings & Request Floor Plans',
   },
+  {
+    slug: 'blog/krisala-riverside-wakad-central-3-bhk-new-launch',
+    h1Eyebrow: 'Journal Article · 3 BHK Wakad Central',
+    h1Headline: 'Why Krisala Riverside Leads',
+    h1Accent: '3 BHK Launches in Wakad Central.',
+    title: 'Krisala Riverside Wakad Central 3 BHK Launch Blog | 2026 Review',
+    description:
+      'In-depth blog on why Krisala Riverside Wakad Central leads 3 BHK launches in Pune West: 2–4 homes/floor, private lift foyer & 1,505–1,840 sq.ft. decks.',
+    focusSummary:
+      'Editorial deep dive into why Krisala Riverside’s 1,340–1,620 sq.ft. RERA carpet 3 BHK & 3.5 BHK layouts outperform congested Wakad high-rises on livability and long-term value.',
+    keyHighlights: [
+      '4 corner-ventilated 3 BHK homes per floor vs. 6–8 in typical Wakad towers',
+      '165–220 sq.ft. cantilevered Mula Riverfront sky decks',
+      '7 mins to Hinjewadi Phase 1 & 4 mins to Wakad Chowk Metro',
+      '100% subterranean EV-ready parking & vehicle-free 4.5-acre podium',
+    ],
+    deepDiveSections: [
+      {
+        heading: 'Low-Density Design Built for End-User Families',
+        body: 'With private biometric lift foyers and cross-ventilated corner orientations, The Atelier 3 BHK delivers privacy usually reserved for boutique Baner penthouses.',
+      },
+      {
+        heading: 'Commute Efficiency Without Highway Noise',
+        body: 'European acoustic double-glazing and Mula Riverfront frontage insulate interiors while keeping Bhujbal Chowk and Mumbai–Pune Expressway 5 minutes away.',
+      },
+    ],
+    faqIndices: [0, 1, 9, 13],
+    articleIndices: [0, 6, 11],
+    ctaLabel: 'Request 3 BHK Launch Cost Sheet',
+  },
+  {
+    slug: 'blog/krisala-riverside-4-bhk-sky-villa-pune-west',
+    h1Eyebrow: 'Journal Article · 4 BHK Sky Villas',
+    h1Headline: 'The Sovereign 4 BHK Sky Villa:',
+    h1Accent: 'West Pune Waterfront Benchmark.',
+    title: 'Sovereign 4 BHK Sky Villa Wakad Central Blog | Krisala Riverside',
+    description:
+      'Editorial review of Krisala Riverside’s 2,620 sq.ft. 4 BHK Sky Villa in Wakad Central: strictly 2 per floor, 11.6-ft ceilings & 340 sq.ft. sky verandah.',
+    focusSummary:
+      'Why CXO buyers from Baner, Aundh, and Kothrud are choosing the 2-per-floor Sovereign 4 BHK Sky Villa on Mula Riverfront Road in Wakad Central.',
+    keyHighlights: [
+      '2,280 sq.ft. carpet + 340 sq.ft. sky verandah (2,620 sq.ft. usable)',
+      'Strictly 2 Sky Villas per floor with zero shared walls',
+      '11.6 ft clear ceiling height & dual master bedroom suites',
+      'Show kitchen + wet utility kitchen & separate staff quarters',
+    ],
+    deepDiveSections: [
+      {
+        heading: 'Penthouse Volume on Every Residential Floor',
+        body: 'A 34-ft wrap-around riverfront verandah expands the travertine living lounge into an indoor-outdoor entertainment pavilion.',
+      },
+      {
+        heading: 'Multi-Generational Privacy & Biometric Arrival',
+        body: 'Separate service elevator access and four en-suite bedrooms give every generation autonomy inside a secure 4.5-acre estate.',
+      },
+    ],
+    faqIndices: [0, 12, 13, 31],
+    articleIndices: [1, 10, 15],
+    ctaLabel: 'Schedule 4 BHK Sky Villa Briefing',
+  },
+  {
+    slug: 'blog/krisala-riverside-vs-austin-aurus-broadway-luxton',
+    h1Eyebrow: 'Journal Article · Wakad Comparison',
+    h1Headline: 'Krisala Riverside vs. Austin Aurus,',
+    h1Accent: 'Broadway, Luxton & Embercrest.',
+    title: 'Krisala Riverside vs Austin Aurus, Broadway & Luxton Blog 2026',
+    description:
+      '2026 buyer comparison blog: Krisala Riverside Central Wakad vs Austin Aurus, Paranjape Broadway, Saheel Luxton, PK Canopus, Embercrest & Kasturi.',
+    focusSummary:
+      'Data-backed comparison across floor-plate density, 450m Mula Riverfront promenade, 78% open greens, and sky-deck dimensions in Central Wakad.',
+    keyHighlights: [
+      '4.5-acre Mula Riverfront parcel vs. inland arterial Wakad plots',
+      '2–4 homes/floor density with private biometric lift foyers',
+      '32nd-level heated Horizon Sky Club infinity pool',
+      '165–340 sq.ft. cantilevered sky decks across all 3 & 4 BHK layouts',
+    ],
+    deepDiveSections: [
+      {
+        heading: 'Waterfront Scarcity Drives Stronger Resale Liquidity',
+        body: 'While inland projects compete on similar tower elevations, permanent 270° river frontage insulates Krisala Riverside from adjacent high-rise obstruction.',
+      },
+      {
+        heading: 'Usable Carpet Efficiency & Ceiling Volume',
+        body: '10.6 to 11.6 ft clear ceilings paired with zero-wastage Vastu plans create noticeably larger living volumes per crore invested.',
+      },
+    ],
+    faqIndices: [10, 12, 14, 18],
+    articleIndices: [8, 0, 2],
+    ctaLabel: 'Download Wakad Comparison Matrix',
+  },
+  {
+    slug: 'blog/wakad-central-mula-riverfront-roi-vs-baner',
+    h1Eyebrow: 'Journal Article · Investment & ROI',
+    h1Headline: 'Wakad Central Riverfront ROI',
+    h1Accent: 'vs. Baner & Balewadi 2026.',
+    title: 'Wakad Central vs Baner & Balewadi ROI Blog | Krisala Riverside',
+    description:
+      'Investment analysis blog: why Central Wakad riverfront 3 & 4 BHKs capture 54% 5-year appreciation & 4.2–4.8% yields vs saturated Baner-Balewadi.',
+    focusSummary:
+      'Examining capital appreciation catalysts—Wakad Chowk Metro Line 3, Phoenix Mall of the Millennium, and Hinjewadi GCC executive rental demand.',
+    keyHighlights: [
+      'Lower entry PSF than saturated Baner–Balewadi luxury pockets',
+      '54% 5-year prime Wakad price appreciation & 4.2%–4.8% rental yields',
+      '20–30% larger usable floor plates in Central Wakad',
+      'FEMA-compliant NRE/NRO & bank-approved milestone payment plans',
+    ],
+    deepDiveSections: [
+      {
+        heading: 'Infrastructure Catalysts Anchoring Central Wakad',
+        body: 'Metro Line 3 (4 mins), Mumbai–Pune Expressway (5 mins), and Hinjewadi Phase 1 (7 mins) place Krisala Riverside at Pune West’s highest-velocity growth node.',
+      },
+      {
+        heading: 'Corporate & Expat Leasing Demand',
+        body: 'Senior IT and automotive executives prefer low-density 3 & 4 BHK waterfront communities over congested township towers.',
+      },
+    ],
+    faqIndices: [3, 8, 17, 20],
+    articleIndices: [2, 3, 14],
+    ctaLabel: 'Request 2026 ROI & Yield Dossier',
+  },
+  {
+    slug: 'blog/krisala-riverside-carpet-area-price-guide',
+    h1Eyebrow: 'Journal Article · Pricing & Carpet Area',
+    h1Headline: 'Carpet Area & Price Guide:',
+    h1Accent: '3 BHK, 3.5 BHK & 4 BHK Wakad.',
+    title: 'Krisala Riverside Carpet Area, Deck & Price Guide Blog (2026)',
+    description:
+      'Complete breakdown of Krisala Riverside Central Wakad RERA carpet areas (1,340–2,280 sq.ft.), cantilevered decks & pricing from ₹1.85 Cr* to ₹3.35 Cr*.',
+    focusSummary:
+      'Decode RERA carpet area, sky-deck proportions, ceiling heights, and itemized milestone payment schedules across all three Krisala Riverside configurations.',
+    keyHighlights: [
+      'The Atelier 3 BHK: 1,340 + 165 = 1,505 sq.ft. (₹1.85 Cr* onwards)',
+      'The Promenade 3.5 BHK + Study: 1,620 + 220 = 1,840 sq.ft. (₹2.28 Cr*+)',
+      'The Sovereign 4 BHK Sky Villa: 2,280 + 340 = 2,620 sq.ft. (₹3.35 Cr*+)',
+      'Pre-approved loans across HDFC, SBI, ICICI Bank & Axis Bank',
+    ],
+    deepDiveSections: [
+      {
+        heading: 'Zero Hidden Loading & Transparent Cost Sheets',
+        body: 'Every square foot is accounted for clearly across RERA carpet, cantilevered river deck, and covered EV-ready parking bays.',
+      },
+      {
+        heading: 'Choosing Between 3 BHK, 3.5 BHK & 4 BHK',
+        body: 'Hybrid executives gravitate to the 3.5 BHK + Study, while multi-generational households favor the 2-per-floor 4 BHK Sky Villa.',
+      },
+    ],
+    faqIndices: [0, 6, 9, 23],
+    articleIndices: [6, 12, 11],
+    ctaLabel: 'Get Itemized All-Inclusive Cost Sheet',
+  },
+  {
+    slug: 'blog/krisala-developers-41-series-wakad-ecosystem',
+    h1Eyebrow: 'Journal Article · Krisala Ecosystem',
+    h1Headline: 'Krisala Developers’ 41 Series',
+    h1Accent: 'to Flagship Krisala Riverside.',
+    title: 'Krisala Developers 41 Series & Wakad Ecosystem Blog | Pune West',
+    description:
+      'Explore Krisala Developers’ 15+ Pune West projects—41 Presidency, Commune, Luxovert, Aventis, Zillenia & Evoke—culminating in Krisala Riverside Wakad.',
+    focusSummary:
+      'How Krisala Developers scaled from smart-living "41" communities across Wakad, Tathawade, Punawale, and Ravet to Central Wakad’s ultra-luxury riverfront.',
+    keyHighlights: [
+      'Wakad: 41 Presidency Towers, 41 Commune, 41 Estasha & Krisala Riverside',
+      'Tathawade: 41 Luxovert, Aventis, Shakai, Big Heart, 41 Cosmo & 41 Elite',
+      'Punawale & Ravet: 41 Zillenia, Estera, Rizz, 41 Evoke, Magia & Palash',
+      'Hinjewadi & Balewadi: Krisala Zoy+ & 41 West World commercial',
+    ],
+    deepDiveSections: [
+      {
+        heading: 'Aluform Engineering & Timely Possession Track Record',
+        body: 'Across completed and ongoing developments in West Pune and PCMC, Krisala pairs monolithic Aluform quality with transparent MahaRERA compliance.',
+      },
+      {
+        heading: 'Seamless Upgrade Path for Existing Krisala Homeowners',
+        body: 'Families upgrading from 2 BHK PCMC residences enjoy priority guidance into Krisala Riverside’s 3 & 4 BHK riverfront towers.',
+      },
+    ],
+    faqIndices: [2, 7, 21, 25],
+    articleIndices: [7, 16, 18],
+    ctaLabel: 'Explore Complete Krisala Portfolio',
+  },
+  {
+    slug: 'blog/wakad-chowk-metro-phoenix-mall-corridor',
+    h1Eyebrow: 'Journal Article · Central Wakad Transit',
+    h1Headline: 'Wakad Chowk Metro, Phoenix Mall',
+    h1Accent: '& Bhujbal Chowk Corridor.',
+    title: 'Wakad Chowk Metro & Phoenix Mall Real Estate Corridor Blog 2026',
+    description:
+      'Why Survey No. 114 near Bhujbal Chowk, Wakad Chowk Metro (4m) & Phoenix Mall of the Millennium (6m) anchors Central Wakad luxury appreciation.',
+    focusSummary:
+      'Mapping the exact micro-location advantages of Mula Riverfront Road in Central Wakad across Metro Line 3, NH-48 Expressway, schools, and hospitals.',
+    keyHighlights: [
+      '4 mins to upcoming Wakad Chowk Metro Station (1.6 km)',
+      '5 mins to Mumbai–Pune Expressway & 6 mins to Phoenix Mall',
+      '5 mins to Indira National School & EuroSchool Wakad',
+      '7 mins to Hinjewadi Phase 1 & 9 mins to Jupiter Hospital Baner',
+    ],
+    deepDiveSections: [
+      {
+        heading: 'Transit-Oriented Luxury Without Arterial Clutter',
+        body: 'Sitting on a quiet riverfront loop off Bhujbal Chowk gives residents rapid Expressway and Metro access while preserving waterfront calm.',
+      },
+      {
+        heading: 'Complete 10-Minute Social Infrastructure Radius',
+        body: 'Top IB/CBSE schools, multi-specialty hospitals, and Balewadi High Street dining sit within a 4 to 9 minute drive.',
+      },
+    ],
+    faqIndices: [1, 16, 29],
+    articleIndices: [9, 22, 4],
+    ctaLabel: 'Request Location & Connectivity Map',
+  },
+  {
+    slug: 'blog/aluform-engineering-private-lift-foyer-specs',
+    h1Eyebrow: 'Journal Article · Specifications',
+    h1Headline: 'Aluform Engineering, Acoustic Glass',
+    h1Accent: '& Biometric Lift Foyers.',
+    title: 'Krisala Riverside Aluform, Travertine & Lift Foyer Specs Blog',
+    description:
+      'Technical specification blog: monolithic Aluform construction, European acoustic double-glazing, Italian travertine & EV basements at Krisala Riverside.',
+    focusSummary:
+      'Inside the structural, acoustic, and material specifications that elevate Krisala Riverside, Central Wakad to ultra-luxury Pune West standards.',
+    keyHighlights: [
+      'Monolithic Aluform structural engineering for crack-free durability',
+      'European acoustic double-glazed balcony sliders & windows',
+      'Private biometric elevator foyers & 10.6–11.6 ft clear ceilings',
+      '100% EV-ready subterranean parking + VRV AC provisions',
+    ],
+    deepDiveSections: [
+      {
+        heading: 'Engineered Quietness Along the Mula Riverfront',
+        body: 'Acoustic double-glazing filters exterior city sound while framing 270° views of the Mula River bend and 78% landscaped greens.',
+      },
+      {
+        heading: 'Sustainable IGBC-Aligned Building Systems',
+        body: 'Rainwater harvesting courts, solar common lighting, and organic waste composting lower recurring society maintenance.',
+      },
+    ],
+    faqIndices: [13, 15, 19],
+    articleIndices: [10, 13, 17],
+    ctaLabel: 'Download Technical Specification Dossier',
+  },
+  {
+    slug: 'faq/krisala-riverside-wakad-central-pricing-rera',
+    h1Eyebrow: 'Verified FAQ Hub · Pricing, Carpet & MahaRERA',
+    h1Headline: 'Pricing, Carpet Area &',
+    h1Accent: 'MahaRERA FAQs · Central Wakad.',
+    title: 'Krisala Riverside Wakad Central Pricing, Carpet & MahaRERA FAQs',
+    description:
+      'Verified answers to buyer FAQs on Krisala Riverside Wakad Central pricing (₹1.85–₹3.35 Cr*), RERA carpet areas, home loans, NRI FEMA rules & payment plans.',
+    focusSummary:
+      'Structured FAQ hub answering every financial, legal, carpet-area, and milestone payment question for Krisala Riverside, Central Wakad.',
+    keyHighlights: [
+      '3 BHK ₹1.85 Cr*+, 3.5 BHK ₹2.28 Cr*+, 4 BHK Sky Villa ₹3.35 Cr*+',
+      'Transparent RERA carpet + cantilevered sky deck dimensions',
+      'HDFC, SBI, ICICI & Axis Bank pre-approved milestone payment plans',
+      'Dedicated FEMA NRE/NRO & Power-of-Attorney desk for NRIs',
+    ],
+    deepDiveSections: [
+      {
+        heading: 'MahaRERA Governance & Cost Sheet Clarity',
+        body: 'All pricing is backed by MahaRERA escrow protection and construction-linked milestone schedules with itemized floor-rise and parking details.',
+      },
+      {
+        heading: 'Direct Concierge & Sample Residence Verification',
+        body: 'Book a private walkthrough at Survey No. 114, Central Wakad to verify unit-wise cost sheets directly.',
+      },
+    ],
+    faqIndices: [0, 5, 6, 9, 17, 23, 24, 31],
+    articleIndices: [6, 12, 3],
+    ctaLabel: 'Request Verified Cost Sheet',
+  },
+  {
+    slug: 'faq/krisala-riverside-wakad-central-connectivity-amenities',
+    h1Eyebrow: 'Verified FAQ Hub · Location, Schools & Sky Club',
+    h1Headline: 'Connectivity, Amenities &',
+    h1Accent: 'Lifestyle FAQs · Central Wakad.',
+    title: 'Krisala Riverside Wakad Connectivity, Schools & Amenities FAQs',
+    description:
+      'Answers to FAQs on Krisala Riverside Central Wakad location, Hinjewadi commute, Metro Line 3, 32nd-level Horizon Sky Club, 450m promenade & EV parking.',
+    focusSummary:
+      'Verified buyer Q&As covering Bhujbal Chowk coordinates, Indira National & EuroSchool distances, Jupiter Hospital, and 40+ riverfront & rooftop amenities.',
+    keyHighlights: [
+      '4 mins Wakad Chowk Metro, 5 mins Expressway, 7 mins Hinjewadi Ph 1',
+      '32nd-level heated Horizon Sky Club infinity pool & stargazing deck',
+      '450m private Mula Riverfront promenade, zen courts & pet spa',
+      '100% vehicle-free 4.5-acre podium with EV-ready basement parking',
+    ],
+    deepDiveSections: [
+      {
+        heading: 'Every Essential Landmark Within 4 to 9 Minutes',
+        body: 'Schools, hospitals, Phoenix Mall of the Millennium, and Balewadi High Street surround Central Wakad without sacrificing riverfront peace.',
+      },
+      {
+        heading: 'Three-Zone Wellness & Club Architecture',
+        body: 'Combines rooftop Horizon Sky Club hospitality, Technogym & indoor squash/badminton courts, and ground-level riverside trails.',
+      },
+    ],
+    faqIndices: [1, 4, 12, 15, 16, 28, 29, 30],
+    articleIndices: [4, 9, 23],
+    ctaLabel: 'Book Guided Site & Club Tour',
+  },
+  {
+    slug: 'artifacts/krisala-riverside-wakad-central-architectural-dossier',
+    h1Eyebrow: 'Official Architectural Artifact · Wakad Central',
+    h1Headline: 'Architectural & Floor Plan',
+    h1Accent: 'Dossier · Krisala Riverside.',
+    title: 'Krisala Riverside Architectural, Floor Plan & Spec Artifact 2026',
+    description:
+      'Complete architectural artifact for Krisala Riverside Central Wakad: twin 32-storey towers, 2–4 homes/floor, Vastu layouts, Aluform & 2D floor plans.',
+    focusSummary:
+      'Reference architectural artifact compiling tower elevations, 4.5-acre site masterplan ratios (78% open greens), and wing-wise 3, 3.5 & 4 BHK specifications.',
+    keyHighlights: [
+      '4.5-acre Mula Riverfront site with 78% open landscaped greens',
+      'Twin 32-storey Aluform towers with private biometric lift foyers',
+      '10.6–11.6 ft ceiling heights & 165–340 sq.ft. cantilevered decks',
+      'Vastu-aligned East/North entry options & acoustic double-glazing',
+    ],
+    deepDiveSections: [
+      {
+        heading: 'Masterplan & Sun-Path Orientation',
+        body: 'Towers are angled along the Mula River bend to maximize natural cross-ventilation, morning daylight, and unobstructed 270° waterfront views.',
+      },
+      {
+        heading: 'Wing-Wise Spatial Allocation',
+        body: 'The Atelier (4/floor), The Promenade (3/floor), and The Sovereign (2/floor) ensure low-density tranquility at every elevation.',
+      },
+    ],
+    faqIndices: [12, 13, 19, 28, 30, 31],
+    articleIndices: [10, 6, 23],
+    ctaLabel: 'Download Complete Architectural Dossier',
+  },
+  {
+    slug: 'artifacts/krisala-riverside-wakad-central-investment-dossier',
+    h1Eyebrow: 'Official Investment Artifact · West Pune 2026',
+    h1Headline: 'West Pune & Central Wakad',
+    h1Accent: 'Investment Dossier 2026.',
+    title: 'Krisala Riverside Wakad Investment & West Pune Benchmark Artifact',
+    description:
+      '2026 investment artifact for Krisala Riverside Central Wakad: 7-market West Pune matrix, Wakad competitor table, 54% appreciation & NRI FEMA playbook.',
+    focusSummary:
+      'Comprehensive investor dossier benchmarking Central Wakad against Baner, Balewadi, Aundh, Hinjewadi, Pimple Nilakh, Pimple Saudagar, and rival Wakad towers.',
+    keyHighlights: [
+      '54% 5-year prime Wakad appreciation & 4.2%–4.8% executive yields',
+      '20–30% larger usable carpet area vs. Baner & Pimple Nilakh peers',
+      '7-market West Pune & 6-project Wakad competitive comparison',
+      'FEMA NRE/NRO compliance & GCC tenant demand near Hinjewadi',
+    ],
+    deepDiveSections: [
+      {
+        heading: 'Why Waterfront Scarcity Protects Capital Value',
+        body: 'Only a finite stretch of Central Wakad fronts the Mula River, giving Krisala Riverside structural scarcity over inland apartment launches.',
+      },
+      {
+        heading: 'Exit Liquidity Across End-Users & NRIs',
+        body: 'Large 3 & 4 BHK formats near Metro Line 3 and Phoenix Mall attract both upgrading Pune families and global corporate buyers.',
+      },
+    ],
+    faqIndices: [3, 8, 10, 14, 18, 20],
+    articleIndices: [2, 3, 8, 14],
+    ctaLabel: 'Request Investor Benchmark Dossier',
+  },
 ];
 
 const overridesMap = geminiOverrides as Record<

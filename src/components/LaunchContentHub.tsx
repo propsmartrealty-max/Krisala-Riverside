@@ -171,14 +171,22 @@ export function LaunchContentHub({ onOpenInquiry }: LaunchContentHubProps) {
                       </li>
                     ))}
                   </ul>
-                  <button
-                    type="button"
-                    onClick={() => onOpenInquiry(`Blog Dossier — ${article.headline}`)}
-                    className="inline-flex items-center gap-1.5 min-h-[28px] py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#0E1619] hover:text-[#855F18] transition-colors cursor-pointer"
-                  >
-                    Request Full Market Dossier
-                    <ArrowUpRight className="w-3.5 h-3.5 text-[#855F18]" />
-                  </button>
+                  <div className="flex flex-wrap items-center justify-between gap-3">
+                    <button
+                      type="button"
+                      onClick={() => onOpenInquiry(`Blog Dossier — ${article.headline}`)}
+                      className="inline-flex items-center gap-1.5 min-h-[28px] py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#0E1619] hover:text-[#855F18] transition-colors cursor-pointer"
+                    >
+                      Request Full Market Dossier
+                      <ArrowUpRight className="w-3.5 h-3.5 text-[#855F18]" />
+                    </button>
+                    <a
+                      href="/krisala-riverside-central-wakad-blogs-articles/"
+                      className="text-[11px] uppercase tracking-[0.16em] text-[#7A591C] hover:text-[#0E1619] font-semibold"
+                    >
+                      Read Blog Hub →
+                    </a>
+                  </div>
                 </div>
               </article>
             ))}

@@ -10,8 +10,7 @@ if (!apiKey) {
 
 const MODELS = [
   process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite',
-  'gemini-2.5-flash-lite',
-  'gemini-2.0-flash',
+  'gemini-3.8-flash',
 ];
 const SERVER_ENTRY = path.resolve(process.cwd(), 'dist-ssr/entry-server.js');
 const OVERRIDES_PATH = path.resolve(process.cwd(), 'src/data/geminiInjectedOverrides.json');
@@ -199,12 +198,19 @@ async function main() {
   const overrides = fs.existsSync(OVERRIDES_PATH)
     ? JSON.parse(fs.readFileSync(OVERRIDES_PATH, 'utf-8'))
     : {};
-  const seenTitles = new Set();
-  const seenDescriptions = new Set();
+  const seenTitles = new Set(
+    Object.values(overrides).map((o) => String(o.title || '').toLowerCase()).filter(Boolean)
+  );
+  const seenDescriptions = new Set(
+    Object.values(overrides).map((o) => String(o.description || '').toLowerCase()).filter(Boolean)
+  );
+  const pendingRoutes = process.env.FORCE_SEO_REFRESH
+    ? PROGRAMMATIC_ROUTES
+    : PROGRAMMATIC_ROUTES.filter((r) => !overrides[r.slug]);
   const batchSize = 6;
 
-  for (let i = 0; i < PROGRAMMATIC_ROUTES.length; i += batchSize) {
-    const batch = PROGRAMMATIC_ROUTES.slice(i, i + batchSize);
+  for (let i = 0; i < pendingRoutes.length; i += batchSize) {
+    const batch = pendingRoutes.slice(i, i + batchSize);
     console.log(`Hardening batch ${Math.floor(i / batchSize) + 1} (${batch.length} routes)...`);
     const items = await generateBatch(batch, gscSignals);
 

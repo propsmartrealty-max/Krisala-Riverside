@@ -49,6 +49,18 @@ export function SiteFooter() {
               { label: '41 Zillenia, Estera & Rizz', href: '/krisala-41-zillenia-estera-rizz-punawale/' },
               { label: '41 Evoke & 41 Magia', href: '/krisala-41-evoke-magia-ravet-kiwale/' },
               { label: 'Krisala Zoy+ & West World', href: '/krisala-zoy-plus-west-world-hinjewadi-balewadi/' },
+              { label: 'Blog: 3 BHK Launch Wakad', href: '/blog/krisala-riverside-wakad-central-3-bhk-new-launch/' },
+              { label: 'Blog: 4 BHK Sky Villa', href: '/blog/krisala-riverside-4-bhk-sky-villa-pune-west/' },
+              { label: 'Blog: vs Wakad Projects', href: '/blog/krisala-riverside-vs-austin-aurus-broadway-luxton/' },
+              { label: 'Blog: Wakad vs Baner ROI', href: '/blog/wakad-central-mula-riverfront-roi-vs-baner/' },
+              { label: 'Blog: Carpet & Price Guide', href: '/blog/krisala-riverside-carpet-area-price-guide/' },
+              { label: 'Blog: Krisala 41 Ecosystem', href: '/blog/krisala-developers-41-series-wakad-ecosystem/' },
+              { label: 'Blog: Metro & Phoenix Mall', href: '/blog/wakad-chowk-metro-phoenix-mall-corridor/' },
+              { label: 'Blog: Aluform & Lift Specs', href: '/blog/aluform-engineering-private-lift-foyer-specs/' },
+              { label: 'FAQs: Pricing & MahaRERA', href: '/faq/krisala-riverside-wakad-central-pricing-rera/' },
+              { label: 'FAQs: Location & Sky Club', href: '/faq/krisala-riverside-wakad-central-connectivity-amenities/' },
+              { label: 'Artifact: Architectural Dossier', href: '/artifacts/krisala-riverside-wakad-central-architectural-dossier/' },
+              { label: 'Artifact: Investment Dossier', href: '/artifacts/krisala-riverside-wakad-central-investment-dossier/' },
               { label: 'Digital E-Brochure', href: '/krisala-riverside-wakad-brochure.html' },
             ].map((item) => (
               <a
