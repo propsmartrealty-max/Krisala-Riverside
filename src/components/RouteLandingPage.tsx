@@ -22,6 +22,10 @@ export function RouteLandingPage({ route, onOpenInquiry }: RouteLandingPageProps
 
   // Build contextual topic-cluster spoke links (excluding current route) for in-body link equity
   const relatedRoutes = PROGRAMMATIC_ROUTES.filter((r) => r.slug !== route.slug).slice(0, 6);
+  const routeSearchTerms = (route.keywords || '')
+    .split(',')
+    .map((t) => t.trim())
+    .filter(Boolean);
 
   return (
     <div className="bg-[#F7F5F0] text-[#0E1619]">
@@ -270,7 +274,27 @@ export function RouteLandingPage({ route, onOpenInquiry }: RouteLandingPageProps
 
       {/* Contextual Topic-Cluster Internal Links (Hub & Spoke) */}
       <section className="py-14 bg-white border-b border-[#E2DDD3]">
-        <div className="max-w-7xl mx-auto px-6 lg:px-10 space-y-6">
+        <div className="max-w-7xl mx-auto px-6 lg:px-10 space-y-8">
+          {routeSearchTerms.length > 0 && (
+            <div className="p-6 rounded-2xl bg-[#F7F5F0] border border-[#E2DDD3] space-y-3">
+              <div className="text-[11px] uppercase tracking-[0.2em] text-[#7A591C] font-semibold">
+                Buyer Search &amp; Configuration Coverage · {route.h1Eyebrow}
+              </div>
+              <div className="flex flex-wrap gap-2">
+                {routeSearchTerms.map((term) => (
+                  <button
+                    key={term}
+                    type="button"
+                    onClick={() => onOpenInquiry(term)}
+                    className="px-3.5 py-2 min-h-[32px] rounded-full bg-white border border-[#E2DDD3] hover:border-[#C5A059] text-xs text-[#3D494C] hover:text-[#0E1619] transition-colors cursor-pointer"
+                  >
+                    {term}
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
+
           <div className="flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-[#7A591C] font-semibold">
             <Compass className="w-4 h-4" />
             Explore Related Krisala Riverside &amp; Central Wakad Guides

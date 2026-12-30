@@ -131,6 +131,8 @@ export const WEST_PUNE_3_4_BHK_MATRIX: KeywordClusterGroup[] = [
       '3 BHK Luxury Apartments Baner–Wakad Belt',
       '3 BHK Vastu Compliant Flats Pune West',
       '3 BHK Corner Luxury Homes Tathawade–Wakad',
+      'RERA Approved 3 BHK Wakad & PCMC',
+      'New Launch 3 BHK Wakad Pune',
     ],
   },
   {
@@ -145,6 +147,8 @@ export const WEST_PUNE_3_4_BHK_MATRIX: KeywordClusterGroup[] = [
       '4 BHK Luxury Homes Near Balewadi High Street',
       '4 BHK Private-Foyer Residences Pune',
       '4 BHK NRI Investment Homes Pune West',
+      'RERA Approved 4 BHK Tathawade & Wakad',
+      'High-End 4 BHK Flats in Wakad & Pune West',
     ],
   },
   {
@@ -187,6 +191,8 @@ export const WEST_PUNE_3_4_BHK_MATRIX: KeywordClusterGroup[] = [
       'Krisala Developers New Launch Wakad Pune',
       'Krisala Wakad, Tathawade & Punawale Projects',
       'Krisala Riverside Reviews & Possession',
+      'Krisala Wakad Riverside Pimpri-Chinchwad',
+      'Krisala Central Wakad New Launch Project',
     ],
   },
   {
