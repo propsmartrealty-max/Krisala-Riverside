@@ -75,6 +75,26 @@ async function pingWebSub() {
   }
 }
 
+async function inspectUrl(url, headers) {
+  try {
+    const res = await fetchWithRetry('https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', {
+      method: 'POST',
+      headers,
+      body: JSON.stringify({ inspectionUrl: url, siteUrl: SITE_URL }),
+    });
+    const data = await res.json();
+    const idx = data.inspectionResult?.indexStatusResult;
+    if (!idx) return { url, verdict: 'UNKNOWN', coverage: 'Inspection error' };
+    return {
+      url,
+      verdict: idx.verdict || 'UNKNOWN',
+      coverage: idx.coverageState || 'Unknown',
+    };
+  } catch {
+    return { url, verdict: 'UNKNOWN', coverage: 'Inspection failed' };
+  }
+}
+
 async function main() {
   await pingWebSub();
 
@@ -101,28 +121,45 @@ async function main() {
     console.log(`GSC Sitemap ${sm} -> ${res.status}`);
   }
 
+  // Inspect all URLs in batches of 5 to prioritize unindexed URLs for the Indexing API
+  const results = [];
+  for (let i = 0; i < INDEX_URLS.length; i += 5) {
+    const batch = INDEX_URLS.slice(i, i + 5);
+    const batchRes = await Promise.all(batch.map((u) => inspectUrl(u, headers)));
+    results.push(...batchRes);
+  }
+
+  const indexed = results.filter((r) => r.verdict === 'PASS');
+  const needsIndexing = results.filter((r) => r.verdict !== 'PASS');
+  console.log(`GSC Inspection: ${indexed.length}/${results.length} indexed (PASS), ${needsIndexing.length} pending.`);
+  for (const r of indexed) {
+    console.log(`  [INDEXED] ${r.url} (${r.coverage})`);
+  }
+
   let published = 0;
   let quotaStopped = false;
-  for (const url of INDEX_URLS) {
+  for (const item of needsIndexing) {
     const idxRes = await fetchWithRetry('https://indexing.googleapis.com/v3/urlNotifications:publish', {
       method: 'POST',
       headers,
-      body: JSON.stringify({ url, type: 'URL_UPDATED' }),
+      body: JSON.stringify({ url: item.url, type: 'URL_UPDATED' }),
     });
     if (idxRes.ok) {
       published++;
-      console.log(`Google Indexing API ${url} -> ${idxRes.status}`);
+      console.log(`Google Indexing API [QUEUED] ${item.url} (${item.coverage}) -> ${idxRes.status}`);
     } else if (idxRes.status === 429) {
       quotaStopped = true;
-      console.log(`Google Indexing API daily quota reached (429) at ${url}; remaining URLs covered via GSC Sitemaps.`);
+      console.log(
+        `Google Indexing API daily quota reached (429) after ${published} submissions; remaining ${needsIndexing.length - published} URLs covered via GSC Sitemaps.`
+      );
       break;
     } else {
-      console.warn(`Google Indexing API ${url} -> ${idxRes.status}`);
+      console.warn(`Google Indexing API ${item.url} -> ${idxRes.status}`);
     }
   }
 
   console.log(
-    `GSC Notify Summary: sitemaps=${sitemapsOk}/${SITEMAPS.length}, indexingPublished=${published}/${INDEX_URLS.length}, quotaLimited=${quotaStopped}`
+    `GSC Notify Summary: sitemaps=${sitemapsOk}/${SITEMAPS.length}, alreadyIndexed=${indexed.length}/${results.length}, indexingPublished=${published}/${needsIndexing.length}, quotaLimited=${quotaStopped}`
   );
 }
 
